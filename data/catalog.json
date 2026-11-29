@@ -32,8 +32,8 @@
       "topic": "quantum",
       "title": "The Quantum Signal — 2026-W48",
       "week": "2026-W48",
-      "date": "2026-11-28",
-      "summary": "Launch preview: error correction, logical performance, and engineering milestones in quantum computing.",
+      "date": "2026-11-29",
+      "summary": "The week was defined by a convergence of breakthroughs in error correction and significant policy shifts in post-quantum cryptography.",
       "url": "quantum/reports/2026-W48/index.html",
       "minutes": 7,
       "status": "published"
@@ -52,11 +52,13 @@
     {
       "number": 48,
       "title": "The Quantum Signal #48 — 2026-W48",
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "url": "quantum/podcast/signal_2026-W48.mp3",
       "topics": [
         "quantum"
-      ]
+      ],
+      "summary": "The week was defined by a convergence of breakthroughs in error correction and significant policy shifts in post-quantum cryptography.",
+      "reportUrl": "quantum/reports/2026-W48/index.html"
     }
   ],
   "reportMetrics": {
