@@ -1,8 +1,9 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.6 (2026-11-29)
+// Version: 2.7 (2026-11-29)
 //
 // Changelog:
+//   v2.7  2026-11-29  Added "Covers: " prefix to topic tagline.
 //   v2.6  2026-11-29  Added data-topic-logo filler (topic page hero image).
 //   v2.5  2026-11-29  Topic auto-detection from URL path. Dynamic kicker,
 //                     name, tagline. Dynamic topics grid. Sources count.
@@ -118,9 +119,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.textContent = topicName(detectedTopic) || '';
   });
 
-  // v2.5: Dynamic topic tagline
+  // v2.7: Dynamic topic tagline (with "Covers: " prefix)
   document.querySelectorAll('[data-topic-tagline]').forEach((el) => {
-    el.textContent = (catalog.topicFocus || {})[detectedTopic] || '';
+    const focus = (catalog.topicFocus || {})[detectedTopic] || '';
+    el.textContent = focus ? 'Covers: ' + focus : '';
   });
 
   // v2.6: Dynamic topic logo (topic page hero)
