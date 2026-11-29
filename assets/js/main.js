@@ -1,8 +1,11 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.13 (2026-11-29)
+// Version: 2.14 (2026-11-29)
 //
 // Changelog:
+//   v2.14 2026-11-29 Added .episode-content class to middle div in
+//                    episodeCard so CSS can control flex sizing.
+//                    Fixes first episode wrapping to multiple rows.
 //   v2.13 2026-11-29 Archive entries: wrapped row-top + summary in
 //                    .archive-content div for proper alignment.
 //   v2.12 2026-11-29 Added Spotify + Amazon platform links on podcast
@@ -105,11 +108,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   // --- Renderers ---
   const reportCard = (report) => `<article class="report-card">${logoImg(report.logo)}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
 
+  // v2.14: Added class="episode-content" to middle div for flex sizing
   const episodeCard = (ep) => {
     const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
-    // v2.10: Listen links to topic page (has embedded player)
     const listenHref = topic !== 'default' ? topic + '/index.html' : (ep.url || 'podcast/index.html');
-    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
+    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
   };
 
   // v2.12: Platform links helper
@@ -231,7 +234,6 @@ document.addEventListener('DOMContentLoaded', async () => {
           audio.src = siteUrl(ep.url);
           row.appendChild(audio);
         }
-        // v2.12: Platform links
         const links = document.createElement('div');
         links.innerHTML = platformLinks();
         row.appendChild(links);
