@@ -1,3 +1,19 @@
+/* =============================================================================
+   Tokens at Work — Site Stylesheet
+   Version: 2.2 (2026-11-29)
+
+   Changelog:
+     v2.2  2026-11-29  Added .archive-entry, .archive-row-top, .archive-title,
+                       .archive-summary for archive page with descriptions.
+                       Split .archive-row from .episode-row (archive row now
+                       lives in v2.2 block with different layout).
+     v2.1  2026-11-29  Added .card-title-link, .card-arrow. Compact badge
+                       layout for topic page metrics.
+     v2.0  2026-11-27  Added .report-metrics, .expanding, .platform-links,
+                       .tag-quantum, responsive tweaks.
+     v1.0  2026-11-22  Initial release.
+   ============================================================================= */
+
 @charset "UTF-8";
 
 :root {
@@ -286,7 +302,7 @@ a:hover { color: var(--accent); }
   border-top: 1px solid var(--soft);
 }
 
-.archive-row,
+/* v2.2: .archive-row split from .episode-row (different layout) */
 .episode-row {
   display: flex;
   align-items: center;
@@ -325,18 +341,20 @@ a:hover { color: var(--accent); }
   margin-top: 1rem;
 }
 
-/* --- Per-report metrics --- */
+/* --- Per-report metrics (v2.1: compact badge for single metric) --- */
 .report-metrics {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  display: flex;
+  justify-content: center;
   gap: 1rem;
   margin: 1.5rem 0 2rem;
-  padding: 1rem 1.25rem;
+}
+.report-metric {
+  text-align: center;
+  padding: 1rem 1.5rem;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 8px;
 }
-.report-metric { text-align: center; }
 .report-metric strong {
   display: block;
   font-size: 1.3rem;
@@ -350,6 +368,76 @@ a:hover { color: var(--accent); }
   letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+/* --- v2.1: Card title links (clickable report/episode titles) --- */
+.card-title-link {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+.card-title-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* --- v2.1: Bigger circular arrow on report cards --- */
+.card-arrow {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  transition: background 0.2s, border-color 0.2s;
+  flex-shrink: 0;
+}
+.card-arrow:hover {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+
+/* --- v2.2: Archive entries with summary --- */
+.archive-entry {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--soft);
+}
+.archive-entry:last-child { border-bottom: none; }
+
+.archive-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0;
+}
+.archive-row-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.archive-title {
+  font-weight: 600;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.archive-summary {
+  margin: 8px 0 0;
+  padding-left: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 680px;
 }
 
 /* --- Responsive --- */
@@ -369,4 +457,8 @@ a:hover { color: var(--accent); }
   .topics-grid { grid-template-columns: 1fr; }
   .footer-main { align-items: flex-start; flex-direction: column; }
   .section { padding-block: 48px; }
+  .card-arrow { width: 1.75rem; height: 1.75rem; font-size: 1.2rem; }
+  .archive-row-top { gap: 8px; }
+  .archive-title { font-size: 13px; }
+  .archive-summary { max-width: 100%; }
 }   

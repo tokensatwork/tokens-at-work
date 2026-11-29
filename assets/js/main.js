@@ -1,8 +1,18 @@
 // =============================================================================
-// Tokens at Work — Homepage
-// Version: 2.0 (2026-11-27)
+// Tokens at Work — Site Scripts
+// Version: 2.2 (2026-11-29)
 //
 // Changelog:
+//   v2.2  2026-11-29  Archive entries now show report summary (auto-populated
+//                     by Update Catalog from Executive Summary). Restructured
+//                     archive row to include .archive-entry wrapper and
+//                     .archive-summary paragraph. Uses .card-arrow for the
+//                     link indicator (consistent with report cards).
+//   v2.1  2026-11-29  Report card title clickable (links to article).
+//                     Episode card title clickable (links to reportUrl).
+//                     Episode link text changed to "Listen ↗".
+//                     Topic page metrics reduced to "Articles Reviewed" only.
+//                     Added .card-title-link and .card-arrow classes.
 //   v2.0  2026-11-27  Aligned with multi-report config. Removed dead code
 //                     (platforms, preview/draft status checks). Made tagClass
 //                     generic. Topics derived from catalog.topics map.
@@ -71,9 +81,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
   // --- Renderers ---
-  const reportCard = (report) => `<article class="report-card"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3>${escapeHtml(report.title)}</h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
+  const reportCard = (report) => `<article class="report-card"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
 
-  const episodeCard = (ep) => `<article class="episode-row"><span class="mono">${escapeHtml(ep.date || '')}</span><div><h3>${escapeHtml(ep.title)}</h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(ep.url))}">Episode details ↗</a>` : ''}</article>`;
+    const episodeCard = (ep) => {
+    const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
+    return `<article class="episode-row"><span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(ep.url))}">Listen ↗</a>` : ''}</article>`;
+  };   
 
   // --- Metrics ---
   document.querySelectorAll('[data-metric]').forEach((el) => {
@@ -81,17 +94,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (catalog.metrics && catalog.metrics[key] !== undefined) el.textContent = String(catalog.metrics[key]);
   });
 
-// --- Per-report metrics (topic pages) ---
+  // --- Per-report metrics (topic pages) — public: articles only ---
   document.querySelectorAll('[data-report-metrics]').forEach((el) => {
     const topic = el.dataset.reportMetrics;
     const rm = catalog.reportMetrics && catalog.reportMetrics[topic];
     if (!rm) { el.innerHTML = ''; return; }
     el.innerHTML =
       '<div class="report-metrics">' +
-        '<div class="report-metric"><strong>' + (rm.articlesCollected || 0).toLocaleString() + '</strong><span>ARTICLES COLLECTED</span></div>' +
-        '<div class="report-metric"><strong>' + (rm.sourcesSuccessful || 0) + ' / ' + (rm.sourcesConfigured || 0) + '</strong><span>SOURCES SUCCESSFUL</span></div>' +
-        '<div class="report-metric"><strong>' + (rm.healthScore || 0) + '/100</strong><span>HEALTH SCORE</span></div>' +
-        '<div class="report-metric"><strong>' + (rm.otherPercentage || 0) + '%</strong><span>OTHER CATEGORY</span></div>' +
+        '<div class="report-metric"><strong>' + (rm.articlesCollected || 0).toLocaleString() + '</strong><span>ARTICLES REVIEWED</span></div>' +
       '</div>';
   });
 
@@ -108,7 +118,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = items.length ? `<div class="report-grid">${items.map(reportCard).join('')}</div>` : '<p class="empty-state">The first topic reports are in preparation.</p>';
   });
 
-  // --- Archive (grouped by year → week) ---
+  // --- Archive (grouped by year → week, with summaries) ---
   const archive = document.querySelector('[data-archive]');
   if (archive) {
     const years = new Map();
@@ -124,7 +134,16 @@ document.addEventListener('DOMContentLoaded', async () => {
       ? [...years.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([year, weeks]) =>
           `<section class="archive-year"><h2>${escapeHtml(year)}</h2>${[...weeks.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([week, items]) =>
             `<div class="week-group"><h3>${escapeHtml(week)}</h3>${items.map((r) =>
-              `<a class="archive-row" href="${escapeHtml(siteUrl(r.url))}"><span class="topic-tag ${tagClass(r.topic)}">${escapeHtml(topicName(r.topic))}</span><span class="archive-title">${escapeHtml(r.title)}</span><span aria-hidden="true">↗</span></a>`
+              `<div class="archive-entry">
+                <a class="archive-row" href="${escapeHtml(siteUrl(r.url))}">
+                  <span class="archive-row-top">
+                    <span class="topic-tag ${tagClass(r.topic)}">${escapeHtml(topicName(r.topic))}</span>
+                    <span class="archive-title">${escapeHtml(r.title)}</span>
+                  </span>
+                  <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                ${r.summary ? `<p class="archive-summary">${escapeHtml(r.summary)}</p>` : ''}
+              </div>`
             ).join('')}</div>`
           ).join('')}</section>`
         ).join('')
