@@ -1,8 +1,10 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 2.5 (2026-11-29)
+   Version: 2.6 (2026-11-29)
 
    Changelog:
+     v2.6  2026-11-29  Report metrics badge: left-aligned, compact,
+                       inline layout (no longer centered block).
      v2.5  2026-11-29  Topic tiles now flex layout with logo image (.topic-tile-img).
      v2.4  2026-11-29  Hero visual: removed fixed height + overflow:hidden
                        (image no longer truncated). Card logo doubled to 96px.
@@ -325,29 +327,29 @@ a:hover { color: var(--accent); }
   margin-top: 1rem;
 }
 
-/* --- Per-report metrics (v2.1: compact badge for single metric) --- */
+/* --- v2.6: Per-report metrics — small left-aligned badge --- */
 .report-metrics {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 1rem;
-  margin: 1.5rem 0 2rem;
+  margin: 0 0 1.5rem;
 }
 .report-metric {
-  text-align: center;
-  padding: 1rem 1.5rem;
+  text-align: left;
+  padding: .5rem 1rem;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 4px;
 }
 .report-metric strong {
-  display: block;
-  font-size: 1.3rem;
+  display: inline;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--text);
-  margin-bottom: .25rem;
+  margin-right: .5rem;
 }
 .report-metric span {
-  font-size: .65rem;
+  font-size: .6rem;
   font-family: var(--mono);
   letter-spacing: .08em;
   text-transform: uppercase;
