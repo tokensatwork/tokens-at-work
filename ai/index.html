@@ -1,8 +1,9 @@
 <!--
-  Version: 1.1 (2026-11-29)
+  Version: 1.2 (2026-11-29)
   Changelog:
-    v1.1  2026-11-29  Moved data-report-metrics badge above reports grid
-                       (left-aligned, compact).
+    v1.2  2026-11-29  Removed duplicate report-grid class from
+                       data-topic-reports (JS adds its own wrapper).
+    v1.1  2026-11-29  Moved data-report-metrics badge above reports grid.
     v1.0  2026-11-25  Initial stable release
 -->
 <!doctype html>
@@ -46,7 +47,7 @@
           <h2>Latest and previous reports</h2>
         </div>
         <div data-report-metrics="ai"></div>
-        <div class="report-grid" data-topic-reports="ai"><p>Loading reports…</p></div>
+        <div data-topic-reports="ai"><p>Loading reports…</p></div>
       </div>
     </section>
 
