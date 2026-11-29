@@ -18,7 +18,7 @@
   "reports": [
     {
       "id": "ai-2026-W48",
-      "topic": "ai",
+      "topic": "ai", "logo": "assets/images/ai-logo.png",
       "title": "The AI Infrastructure Signal — 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
@@ -29,7 +29,7 @@
     },
     {
       "id": "quantum-2026-W48",
-      "topic": "quantum",
+      "topic": "quantum", "logo": "assets/images/quantum-logo.png",
       "title": "The Quantum Signal — 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
