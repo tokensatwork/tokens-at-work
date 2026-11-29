@@ -90,5 +90,9 @@
   "topicIndex": {
     "ai": 1,
     "quantum": 2
+  },
+  "topicReportName": {
+    "ai": "The AI Infrastructure Signal",
+    "quantum": "The Quantum Signal"
   }
 }
