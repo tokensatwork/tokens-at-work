@@ -1,8 +1,18 @@
+<!--
+  Version: 1.2 (2026-11-29)
+  Changelog:
+    v1.2  2026-11-29  Replaced hero grid with generic.png. Added
+                       menu-toggle. Aligned with homepage v1.4 style.
+    v1.1  2026-11-29  Added menu-toggle button (mobile nav).
+    v1.0  2026-11-27  Initial release.
+-->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Tokens at Work — independent technology intelligence project.">
+  <meta name="theme-color" content="#0b1017">
   <title>About — Tokens at Work</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script src="../assets/js/main.js" defer></script>
@@ -12,15 +22,17 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="../index.html"><span class="brand-mark">T.</span><span>tokens <span class="brand-at">at</span> work</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span></span><span></span></button>
       <nav class="primary-nav" id="primary-nav">
         <a href="../ai/index.html">AI Infrastructure</a>
         <a href="../quantum/index.html">Quantum</a>
         <a href="../archive/index.html">Archive</a>
         <a href="../podcast/index.html">Podcast</a>
-        <a href="../about/index.html">About</a>
+        <a href="index.html">About</a>
       </nav>
     </div>
   </header>
+
   <main id="main">
     <section class="hero container">
       <div>
@@ -29,34 +41,33 @@
         <p class="hero-lede">A disciplined view of the technologies changing how the world works.</p>
       </div>
       <div class="hero-visual">
-        <div class="visual-grid"></div>
-        <div class="visual-core">T<span>.</span></div>
-        <span class="signal signal-a">01 / AI INFRASTRUCTURE</span>
-        <span class="signal signal-b">02 / QUANTUM</span>
+        <img src="../assets/images/generic.png" alt="Tokens at Work">
       </div>
     </section>
+
     <section class="section container">
       <div class="report-document">
-        <p class="body-large">A disciplined view of the technologies changing how the world works.</p>
+        <p class="body-large">Less noise. More signal.</p>
         <p>We monitor curated sources, connect developments across the week, and publish grounded intelligence for readers who need context—not another stream of headlines.</p>
         <p>AI-assisted collection. Human-reviewed analysis. Published weekly.</p>
         <p class="sample-note">Tokens at Work is an independent technology intelligence project built using automation, curated source monitoring, AI-assisted analysis, and human oversight.</p>
       </div>
     </section>
   </main>
+
   <footer class="site-footer">
-  <div class="container footer-main">
-    <a class="brand" href="../index.html">TOKENS AT WORK</a>
-    <div class="footer-links">
-      <a href="../about/index.html">About</a>
-      <a href="../archive/index.html">Archive</a>
-      <a href="../podcast/index.html">Podcast</a>
-      <a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify</a>
-      <a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon</a>
-      <a href="https://media.rss.com/tokens-at-work/feed.xml" target="_blank" rel="noopener">RSS</a>
+    <div class="container footer-main">
+      <a class="brand" href="../index.html">TOKENS AT WORK</a>
+      <div class="footer-links">
+        <a href="index.html">About</a>
+        <a href="../archive/index.html">Archive</a>
+        <a href="../podcast/index.html">Podcast</a>
+        <a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon</a>
+        <a href="https://media.rss.com/tokens-at-work/feed.xml" target="_blank" rel="noopener">RSS</a>
+      </div>
     </div>
-  </div>
-  <div class="container footer-bottom">© <span data-year>2026</span> TOKENS AT WORK</div>
-</footer>   
+    <div class="container footer-bottom">© <span data-year>2026</span> TOKENS AT WORK</div>
+  </footer>
 </body>
 </html>   
