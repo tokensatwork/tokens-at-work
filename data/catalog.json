@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "2",
     "episodes": "2",
-    "articles": "3444"
+    "articles": "3379"
   },
   "reports": [
     {
@@ -23,7 +23,7 @@
       "title": "The AI Infrastructure Signal Report · 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
-      "summary": "The week was defined by a sharp market correction driven by export control tightening and regulatory scrutiny, yet underpinned by resilient physical AI revenue growth.",
+      "summary": "The week was defined by a sharp divergence between hardware performance and market sentiment.",
       "url": "ai/reports/2026-W48/index.html",
       "minutes": 8,
       "status": "published"
@@ -50,7 +50,7 @@
       "topics": [
         "ai"
       ],
-      "summary": "The week was defined by a sharp market correction driven by export control tightening and regulatory scrutiny, yet underpinned by resilient physical AI revenue growth.",
+      "summary": "The week was defined by a sharp divergence between hardware performance and market sentiment.",
       "reportUrl": "ai/reports/2026-W48/index.html",
       "logo": "assets/images/ai-logo.png"
     },
@@ -69,11 +69,11 @@
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2518,
+      "articlesCollected": 2453,
       "sourcesConfigured": 136,
-      "sourcesSuccessful": 134,
-      "healthScore": 73,
-      "otherPercentage": 10.84
+      "sourcesSuccessful": 133,
+      "healthScore": 72,
+      "otherPercentage": 10.88
     },
     "quantum": {
       "articlesCollected": 926,
