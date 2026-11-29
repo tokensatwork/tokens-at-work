@@ -1,7 +1,9 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 3.6 (2026-11-29)
+   Version: 3.7 (2026-11-29)
    Changelog:
+     v3.7  2026-11-29  Indented .archive-summary to align under title
+                       (past logo). Mobile margin adjusted.
      v3.6  2026-11-29  Added flex-wrap:wrap to .episode-row so audio
                        player and platform links wrap below content.
      v3.5  2026-11-29  Added .episode-platforms (Spotify/Amazon links).
@@ -107,7 +109,8 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .archive-row .card-arrow{margin-left:auto}
 .archive-row-top{display:flex;align-items:center;gap:12px;min-width:0}
 .archive-title{font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.archive-summary{margin:8px 0 0;padding-left:0;color:var(--muted);font-size:13px;line-height:1.5;max-width:680px}
+/* v3.7: Indent summary past logo (96px + 16px gap) */
+.archive-summary{margin:8px 0 0 112px;padding-left:0;color:var(--muted);font-size:13px;line-height:1.5;max-width:680px}
 .card-logo{width:96px;height:96px;object-fit:cover;border-radius:4px;border:1px solid var(--line);flex-shrink:0}
 .report-card .card-logo{margin-bottom:.5rem}
 .episode-row .card-logo{margin-right:.75rem;align-self:flex-start}
@@ -122,5 +125,5 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .topics-grid{grid-template-columns:1fr}.footer-main{align-items:flex-start;flex-direction:column}
 .section{padding-block:40px}.card-arrow{width:1.75rem;height:1.75rem;font-size:1.2rem}
 .card-logo{width:64px;height:64px}.topic-tile-img{width:48px;height:48px}
-.archive-row-top{gap:8px}.archive-title{font-size:14px}.archive-summary{max-width:100%}
+.archive-row-top{gap:8px}.archive-title{font-size:14px}.archive-summary{max-width:100%;margin-left:80px}
 }   
