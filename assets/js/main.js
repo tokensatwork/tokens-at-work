@@ -1,8 +1,11 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.11 (2026-11-29)
+// Version: 2.12 (2026-11-29)
 //
 // Changelog:
+//   v2.12 2026-11-29 Added Spotify + Amazon platform links on podcast
+//                    and topic pages (replaces "Listen ↗" when player
+//                    is inline).
 //   v2.11 2026-11-29 Added inline audio players on podcast page
 //                    (data-podcast-player flag on episode list).
 //   v2.10 2026-11-29 "Listen ↗" in episode cards now links to topic page
@@ -107,6 +110,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
   };
 
+  // v2.12: Platform links helper
+  const platformLinks = () => `<div class="episode-platforms"><a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon ↗</a></div>`;
+
   // --- Metrics ---
   document.querySelectorAll('[data-metric]').forEach((el) => {
     const key = el.dataset.metric;
@@ -208,7 +214,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       ? `<div class="episode-list">${episodes.map(episodeCard).join('')}</div>`
       : '<p class="empty-state">The first weekly podcast briefings are in preparation.</p>';
 
-    // v2.11: Inject inline audio players (podcast page only)
+    // v2.11: Inject inline audio players + v2.12: platform links (podcast page only)
     if (episodeList.hasAttribute('data-podcast-player')) {
       const rows = episodeList.querySelectorAll('.episode-row');
       rows.forEach((row, idx) => {
@@ -221,6 +227,10 @@ document.addEventListener('DOMContentLoaded', async () => {
           audio.src = siteUrl(ep.url);
           row.appendChild(audio);
         }
+        // v2.12: Platform links
+        const links = document.createElement('div');
+        links.innerHTML = platformLinks();
+        row.appendChild(links);
       });
     }
   }
@@ -249,13 +259,13 @@ document.addEventListener('DOMContentLoaded', async () => {
       : `<div class="episode-preview"><strong>First topic briefing in preparation</strong><p>Opening briefings cover ${Object.values(topics).join(' and ')}.</p><a class="text-link" href="${escapeHtml(siteUrl('archive/index.html'))}">View published episodes →</a></div>`;
   });
 
-  // v2.9: Inline audio player (topic pages)
+  // v2.9: Inline audio player + v2.12: platform links (topic pages)
   document.querySelectorAll('[data-topic-audio]').forEach((el) => {
     const topic = el.dataset.topicAudio || detectedTopic;
     if (!topic) return;
     const episode = episodes.find((ep) => (Array.isArray(ep.topics) ? ep.topics : []).includes(topic));
     if (episode && episode.url) {
-      el.innerHTML = `<audio controls preload="metadata" class="topic-audio" src="${escapeHtml(siteUrl(episode.url))}"></audio>`;
+      el.innerHTML = `<audio controls preload="metadata" class="topic-audio" src="${escapeHtml(siteUrl(episode.url))}"></audio>` + platformLinks();
     }
   });
 
