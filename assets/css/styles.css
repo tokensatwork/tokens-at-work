@@ -1,481 +1,97 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 2.8 (2026-11-29)
-
+   Version: 2.9 (2026-11-29)
    Changelog:
-     v2.8  2026-11-29  Archive rows: left-justified (title next to logo),
-                       larger font (16px title, 11px tag).
-     v2.7  2026-11-29  Report grid uses auto-fit (single card full width).
-     v2.6  2026-11-29  Report metrics badge: left-aligned, compact,
-                       inline layout (no longer centered block).
-     v2.5  2026-11-29  Topic tiles now flex layout with logo image (.topic-tile-img).
-     v2.4  2026-11-29  Hero visual: removed fixed height + overflow:hidden
-                       (image no longer truncated). Card logo doubled to 96px.
+     v2.9  2026-11-29  Episode rows left-justified. Compact CSS formatting.
+     v2.8  2026-11-29  Archive rows left-justified, larger fonts.
+     v2.7  2026-11-29  Report grid auto-fit.
+     v2.6  2026-11-29  Report metrics badge left-aligned, compact.
+     v2.5  2026-11-29  Topic tiles with logo image.
+     v2.4  2026-11-29  Hero visual no truncation. Card logo 96px.
      v2.3  2026-11-29  Added .card-logo, removed dead hero grid CSS.
-     v2.2  2026-11-29  Added .archive-entry, .archive-row-top, .archive-title,
-                       .archive-summary for archive page with descriptions.
-     v2.1  2026-11-29  Added .card-title-link, .card-arrow. Compact badge
-                       layout for topic page metrics.
-     v2.0  2026-11-27  Added .report-metrics, .expanding, .platform-links,
-                       .tag-quantum, responsive tweaks.
+     v2.2  2026-11-29  Archive entries with summary.
+     v2.1  2026-11-29  Card title links, card-arrow, metrics badge.
+     v2.0  2026-11-27  Report metrics, expanding, tag-quantum, responsive.
      v1.0  2026-11-22  Initial release.
    ============================================================================= */
-
 @charset "UTF-8";
-
-:root {
-  color-scheme: dark;
-  --bg: #0b1017;
-  --surface: #101720;
-  --line: #25313d;
-  --soft: #1b2631;
-  --text: #e9eef2;
-  --muted: #9aa8b5;
-  --accent: #9ce7c1;
-  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
-  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
-  --max: 1120px;
-}
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 15px/1.7 var(--sans);
-}
-
-a { color: inherit; text-decoration: none; }
-a:hover { color: var(--accent); }
-
-.container {
-  width: min(var(--max), calc(100% - 48px));
-  margin: auto;
-}
-
-.skip-link {
-  position: absolute;
-  top: -100px;
-  left: 1rem;
-  background: var(--accent);
-  color: #07110d;
-  padding: .5rem;
-}
-.skip-link:focus { top: 1rem; }
-
-.site-header { border-bottom: 1px solid var(--soft); }
-
-.nav-wrap {
-  min-height: 70px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.brand { font-weight: 750; letter-spacing: .04em; }
-.brand-mark { color: var(--accent); padding-right: 8px; }
-.brand-at { color: var(--muted); }
-
-.primary-nav,
-.footer-links {
-  display: flex;
-  gap: 22px;
-}
-
-.primary-nav a,
-.footer-links a {
-  font-size: 12px;
-  color: #aab5bf;
-}
-
-.menu-toggle { display: none; }
-
-.hero {
-  min-height: 470px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.hero h1,
-.page-hero h1 {
-  font-size: clamp(2.8rem, 6vw, 4.7rem);
-  line-height: 1.05;
-  letter-spacing: -.05em;
-}
-
-.accent-text { color: var(--accent); }
-
-.hero-lede {
-  max-width: 620px;
-  color: var(--muted);
-  font-size: 17px;
-}
-
-.eyebrow,
-.section-kicker,
-.mono,
-.metric-card span {
-  font: 10px var(--mono);
-  letter-spacing: .12em;
-  color: #8da09c;
-}
-
-.button {
-  display: inline-block;
-  margin-top: 18px;
-  padding: 12px 16px;
-  background: var(--accent);
-  color: #07110d;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.section { padding-block: 70px; }
-
-.section-border,
-.metrics-section {
-  border-block: 1px solid var(--line);
-  background: #0e151c;
-}
-
-.mission-content,
-.split-section {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  margin-top: 22px;
-}
-
-.mission-content h2,
-.section h2 { line-height: 1.15; }
-
-.muted { color: #74818c; }
-.body-large { font-size: 19px; color: #d5dde1; }
-
-.metrics-section { padding: 30px 0; }
-
-.metrics-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  margin-top: 16px;
-  border: 1px solid var(--line);
-}
-
-.metric-card {
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  border-right: 1px solid var(--line);
-}
-.metric-card:last-child { border-right: 0; }
-.metric-card strong { font-size: 28px; color: var(--accent); }
-
-.section-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.text-link {
-  color: var(--accent);
-  font-size: 12px;
-  font-weight: 650;
-}
-
-/* v2.7: Report grid auto-fit (single card full width) */
-.report-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 14px;
-}
-
-.report-card,
-.episode-preview {
-  padding: 22px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-
-.card-topline,
-.card-footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-/* v2.8: Topic tag slightly larger */
-.topic-tag { font: 11px var(--mono); color: var(--accent); }
-.tag-quantum { color: #c3a6ff; }
-
-.report-card p,
-.episode-row p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.card-footer {
-  border-top: 1px solid var(--soft);
-  padding-top: 12px;
-  font: 10px var(--mono);
-  color: #9aa8b5;
-}
-
-.topics-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  margin-top: 22px;
-}
-
-/* v2.5: Topic tiles with logo image */
-.topic-tile {
-  padding: 17px;
-  border: 1px solid var(--line);
-  color: #dce4e7;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.topic-tile-img {
-  width: 64px;
-  height: 64px;
-  object-fit: cover;
-  border-radius: 4px;
-  border: 1px solid var(--line);
-  flex-shrink: 0;
-}
-
-/* v2.4: Hero visual — auto height, no truncation */
-.hero-visual {
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-.hero-visual img {
-  width: 100%;
-  height: auto;
-}
-
-.site-footer {
-  border-top: 1px solid var(--line);
-  padding: 26px 0;
-}
-
-.footer-main,
-.footer-bottom {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  align-items: center;
-}
-
-.footer-bottom {
-  margin-top: 22px;
-  border-top: 1px solid var(--soft);
-  padding-top: 14px;
-  font: 9px var(--mono);
-  color: #82909b;
-}
-
-.page-hero { padding-block: 70px; }
-
-.archive-year {
-  padding: 15px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.week-group {
-  padding: 12px;
-  border-top: 1px solid var(--soft);
-}
-
-/* v2.2: .archive-row split from .episode-row (different layout) */
-.episode-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 10px 0;
-}
-
-.empty-state {
-  padding: 16px;
-  border: 1px solid var(--line);
-  color: var(--muted);
-}
-
-.platform-links {
-  display: flex;
-  gap: 15px;
-  flex-wrap: wrap;
-  padding: 16px 0;
-}
-.platform-links a {
-  border: 1px solid var(--line);
-  padding: 10px;
-}
-
-.report-document { max-width: 800px; }
-.report-document li { margin: .5rem 0; }
-.sample-note { font-size: 12px; color: var(--muted); }
-
-/* --- Expanding topics line (v1.0, kept for other pages) --- */
-.expanding {
-  text-align: center;
-  font-size: .85rem;
-  color: var(--muted);
-  font-style: italic;
-  margin-top: 1rem;
-}
-
-/* --- v2.6: Per-report metrics — small left-aligned badge --- */
-.report-metrics {
-  display: flex;
-  justify-content: flex-start;
-  gap: 1rem;
-  margin: 0 0 1.5rem;
-}
-.report-metric {
-  text-align: left;
-  padding: .5rem 1rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-}
-.report-metric strong {
-  display: inline;
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text);
-  margin-right: .5rem;
-}
-.report-metric span {
-  font-size: .6rem;
-  font-family: var(--mono);
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-/* --- v2.1: Card title links (clickable report/episode titles) --- */
-.card-title-link {
-  color: inherit;
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s, color 0.2s;
-}
-.card-title-link:hover {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
-}
-
-/* --- v2.1: Bigger circular arrow on report cards --- */
-.card-arrow {
-  font-size: 1.4rem;
-  font-weight: 700;
-  color: var(--accent);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  transition: background 0.2s, border-color 0.2s;
-  flex-shrink: 0;
-}
-.card-arrow:hover {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
-}
-
-/* --- v2.2: Archive entries with summary --- */
-.archive-entry {
-  padding: 12px 0;
-  border-bottom: 1px solid var(--soft);
-}
-.archive-entry:last-child { border-bottom: none; }
-
-/* v2.8: Archive rows left-justified, larger fonts */
-.archive-row {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 16px;
-  padding: 0;
-}
-.archive-row .card-arrow {
-  margin-left: auto;
-}
-.archive-row-top {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-.archive-title {
-  font-weight: 600;
-  font-size: 16px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.archive-summary {
-  margin: 8px 0 0;
-  padding-left: 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.5;
-  max-width: 680px;
-}
-
-/* --- v2.4: Card logo thumbnail (96px) --- */
-.card-logo {
-  width: 96px;
-  height: 96px;
-  object-fit: cover;
-  border-radius: 4px;
-  border: 1px solid var(--line);
-  flex-shrink: 0;
-}
-.report-card .card-logo {
-  margin-bottom: 0.5rem;
-}
-.episode-row .card-logo {
-  margin-right: 0.75rem;
-  align-self: flex-start;
-}
-.archive-row .card-logo {
-  margin-right: 0.75rem;
-  align-self: center;
-}
-
-/* --- Responsive --- */
-@media (max-width: 720px) {
-  .container { width: calc(100% - 32px); }
-  .hero { grid-template-columns: 1fr; padding-block: 45px; }
-  .primary-nav { gap: 10px; flex-wrap: wrap; }
-  .primary-nav a { font-size: 10px; }
-  .mission-content,
-  .split-section { grid-template-columns: 1fr; gap: 15px; }
-  .report-grid { grid-template-columns: 1fr; }
-  .metrics-grid { grid-template-columns: 1fr 1fr; }
-  .metric-card { border-bottom: 1px solid var(--line); }
-  .metric-card:nth-child(even) { border-right: 0; }
-  .metric-card:nth-last-child(-n+2) { border-bottom: 0; }
-  .topics-grid { grid-template-columns: 1fr; }
-  .footer-main { align-items: flex-start; flex-direction: column; }
-  .section { padding-block: 48px; }
-  .card-arrow { width: 1.75rem; height: 1.75rem; font-size: 1.2rem; }
-  .card-logo { width: 64px; height: 64px; }
-  .topic-tile-img { width: 48px; height: 48px; }
-  .archive-row-top { gap: 8px; }
-  .archive-title { font-size: 14px; }
-  .archive-summary { max-width: 100%; }
+:root{color-scheme:dark;--bg:#0b1017;--surface:#101720;--line:#25313d;--soft:#1b2631;--text:#e9eef2;--muted:#9aa8b5;--accent:#9ce7c1;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;--max:1120px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 var(--sans)}
+a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
+.container{width:min(var(--max),calc(100% - 48px));margin:auto}
+.skip-link{position:absolute;top:-100px;left:1rem;background:var(--accent);color:#07110d;padding:.5rem}.skip-link:focus{top:1rem}
+.site-header{border-bottom:1px solid var(--soft)}
+.nav-wrap{min-height:70px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:750;letter-spacing:.04em}.brand-mark{color:var(--accent);padding-right:8px}.brand-at{color:var(--muted)}
+.primary-nav,.footer-links{display:flex;gap:22px}
+.primary-nav a,.footer-links a{font-size:12px;color:#aab5bf}
+.menu-toggle{display:none}
+.hero{min-height:470px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1,.page-hero h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:1.05;letter-spacing:-.05em}
+.accent-text{color:var(--accent)}
+.hero-lede{max-width:620px;color:var(--muted);font-size:17px}
+.eyebrow,.section-kicker,.mono,.metric-card span{font:10px var(--mono);letter-spacing:.12em;color:#8da09c}
+.button{display:inline-block;margin-top:18px;padding:12px 16px;background:var(--accent);color:#07110d;font-size:12px;font-weight:700}
+.section{padding-block:70px}
+.section-border,.metrics-section{border-block:1px solid var(--line);background:#0e151c}
+.mission-content,.split-section{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:22px}
+.mission-content h2,.section h2{line-height:1.15}
+.muted{color:#74818c}.body-large{font-size:19px;color:#d5dde1}
+.metrics-section{padding:30px 0}
+.metrics-grid{display:grid;grid-template-columns:repeat(5,1fr);margin-top:16px;border:1px solid var(--line)}
+.metric-card{padding:18px;display:flex;flex-direction:column;border-right:1px solid var(--line)}.metric-card:last-child{border-right:0}.metric-card strong{font-size:28px;color:var(--accent)}
+.section-heading{display:flex;justify-content:space-between;align-items:center}
+.text-link{color:var(--accent);font-size:12px;font-weight:650}
+.report-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.report-card,.episode-preview{padding:22px;border:1px solid var(--line);background:var(--surface)}
+.card-topline,.card-footer{display:flex;justify-content:space-between;gap:10px}
+.topic-tag{font:11px var(--mono);color:var(--accent)}.tag-quantum{color:#c3a6ff}
+.report-card p,.episode-row p{color:var(--muted);font-size:13px}
+.card-footer{border-top:1px solid var(--soft);padding-top:12px;font:10px var(--mono);color:#9aa8b5}
+.topics-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.topic-tile{padding:17px;border:1px solid var(--line);color:#dce4e7;display:flex;align-items:center;gap:14px}
+.topic-tile-img{width:64px;height:64px;object-fit:cover;border-radius:4px;border:1px solid var(--line);flex-shrink:0}
+.hero-visual{display:grid;place-items:center;border:1px solid var(--line);background:var(--surface)}
+.hero-visual img{width:100%;height:auto}
+.site-footer{border-top:1px solid var(--line);padding:26px 0}
+.footer-main,.footer-bottom{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.footer-bottom{margin-top:22px;border-top:1px solid var(--soft);padding-top:14px;font:9px var(--mono);color:#82909b}
+.page-hero{padding-block:70px}
+.archive-year{padding:15px 0;border-bottom:1px solid var(--line)}
+.week-group{padding:12px;border-top:1px solid var(--soft)}
+.episode-row{display:flex;align-items:center;justify-content:flex-start;gap:16px;padding:10px 0}
+.episode-row .text-link{margin-left:auto;flex-shrink:0}
+.empty-state{padding:16px;border:1px solid var(--line);color:var(--muted)}
+.platform-links{display:flex;gap:15px;flex-wrap:wrap;padding:16px 0}.platform-links a{border:1px solid var(--line);padding:10px}
+.report-document{max-width:800px}.report-document li{margin:.5rem 0}.sample-note{font-size:12px;color:var(--muted)}
+.expanding{text-align:center;font-size:.85rem;color:var(--muted);font-style:italic;margin-top:1rem}
+.report-metrics{display:flex;justify-content:flex-start;gap:1rem;margin:0 0 1.5rem}
+.report-metric{text-align:left;padding:.5rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:4px}
+.report-metric strong{display:inline;font-size:1rem;font-weight:700;color:var(--text);margin-right:.5rem}
+.report-metric span{font-size:.6rem;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card-title-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.card-title-link:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.card-arrow{font-size:1.4rem;font-weight:700;color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;border:1px solid var(--line);transition:background .2s,border-color .2s;flex-shrink:0}
+.card-arrow:hover{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.archive-entry{padding:12px 0;border-bottom:1px solid var(--soft)}.archive-entry:last-child{border-bottom:none}
+.archive-row{display:flex;align-items:center;justify-content:flex-start;gap:16px;padding:0}
+.archive-row .card-arrow{margin-left:auto}
+.archive-row-top{display:flex;align-items:center;gap:12px;min-width:0}
+.archive-title{font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.archive-summary{margin:8px 0 0;padding-left:0;color:var(--muted);font-size:13px;line-height:1.5;max-width:680px}
+.card-logo{width:96px;height:96px;object-fit:cover;border-radius:4px;border:1px solid var(--line);flex-shrink:0}
+.report-card .card-logo{margin-bottom:.5rem}
+.episode-row .card-logo{margin-right:.75rem;align-self:flex-start}
+.archive-row .card-logo{margin-right:.75rem;align-self:center}
+@media(max-width:720px){
+.container{width:calc(100% - 32px)}.hero{grid-template-columns:1fr;padding-block:45px}
+.primary-nav{gap:10px;flex-wrap:wrap}.primary-nav a{font-size:10px}
+.mission-content,.split-section{grid-template-columns:1fr;gap:15px}
+.report-grid{grid-template-columns:1fr}.metrics-grid{grid-template-columns:1fr 1fr}
+.metric-card{border-bottom:1px solid var(--line)}.metric-card:nth-child(even){border-right:0}.metric-card:nth-last-child(-n+2){border-bottom:0}
+.topics-grid{grid-template-columns:1fr}.footer-main{align-items:flex-start;flex-direction:column}
+.section{padding-block:48px}.card-arrow{width:1.75rem;height:1.75rem;font-size:1.2rem}
+.card-logo{width:64px;height:64px}.topic-tile-img{width:48px;height:48px}
+.archive-row-top{gap:8px}.archive-title{font-size:14px}.archive-summary{max-width:100%}
 }   
