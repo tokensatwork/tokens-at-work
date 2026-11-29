@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "2",
     "episodes": "2",
-    "articles": "3379"
+    "articles": "3348"
   },
   "reports": [
     {
@@ -23,7 +23,7 @@
       "title": "The AI Infrastructure Signal Report · 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
-      "summary": "The week was defined by a sharp market correction as major AI infrastructure stocks, led by NVIDIA, AMD, and Broadcom, faced significant selling pressure following reports of halted server shipments to Southeast Asia due to new US export controls.",
+      "summary": "The week was defined by a sharp divergence between Nvidia’s aggressive export control enforcement and the broader market's volatility, with major chip stocks (Nvidia, Broadcom, AMD) tumbling before rebounding on renewed optimism.",
       "url": "ai/reports/2026-W48/index.html",
       "minutes": 8,
       "status": "published"
@@ -50,7 +50,7 @@
       "topics": [
         "ai"
       ],
-      "summary": "The week was defined by a sharp market correction as major AI infrastructure stocks, led by NVIDIA, AMD, and Broadcom, faced significant selling pressure following reports of halted server shipments to Southeast Asia due to new US export controls.",
+      "summary": "The week was defined by a sharp divergence between Nvidia’s aggressive export control enforcement and the broader market's volatility, with major chip stocks (Nvidia, Broadcom, AMD) tumbling before rebounding on renewed optimism.",
       "reportUrl": "ai/reports/2026-W48/index.html",
       "logo": "assets/images/ai-logo.png"
     },
@@ -69,11 +69,11 @@
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2453,
+      "articlesCollected": 2422,
       "sourcesConfigured": 136,
-      "sourcesSuccessful": 133,
-      "healthScore": 72,
-      "otherPercentage": 10.88
+      "sourcesSuccessful": 130,
+      "healthScore": 63,
+      "otherPercentage": 11.07
     },
     "quantum": {
       "articlesCollected": 926,
