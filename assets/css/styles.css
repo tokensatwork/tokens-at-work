@@ -1,7 +1,9 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 3.1 (2026-11-29)
+   Version: 3.2 (2026-11-29)
    Changelog:
+     v3.2  2026-11-29  Reduced section/page-hero padding 70px → 48px.
+                       Mobile 48px → 40px.
      v3.1  2026-11-29  Added .topic-tile-text, .topic-tile-focus,
                        .topic-tile-meta for dynamic coverage tiles.
      v3.0  2026-11-29  Page-hero now 2-column grid (text + logo image).
@@ -37,7 +39,7 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .hero-lede{max-width:620px;color:var(--muted);font-size:17px}
 .eyebrow,.section-kicker,.mono,.metric-card span{font:10px var(--mono);letter-spacing:.12em;color:#8da09c}
 .button{display:inline-block;margin-top:18px;padding:12px 16px;background:var(--accent);color:#07110d;font-size:12px;font-weight:700}
-.section{padding-block:70px}
+.section{padding-block:48px}
 .section-border,.metrics-section{border-block:1px solid var(--line);background:#0e151c}
 .mission-content,.split-section{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:22px}
 .mission-content h2,.section h2{line-height:1.15}
@@ -63,7 +65,7 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .hero-visual{display:grid;place-items:center;border:1px solid var(--line);background:var(--surface)}
 .hero-visual img{width:100%;height:auto}
 /* v3.0: Page hero 2-column (text + logo) */
-.page-hero{padding-block:70px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.page-hero{padding-block:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .page-hero-visual{display:grid;place-items:center}
 .page-hero-visual img{width:100%;max-width:320px;height:auto;border:1px solid var(--line)}
 .site-footer{border-top:1px solid var(--line);padding:26px 0}
@@ -103,7 +105,7 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .report-grid{grid-template-columns:1fr}.metrics-grid{grid-template-columns:1fr 1fr}
 .metric-card{border-bottom:1px solid var(--line)}.metric-card:nth-child(even){border-right:0}.metric-card:nth-last-child(-n+2){border-bottom:0}
 .topics-grid{grid-template-columns:1fr}.footer-main{align-items:flex-start;flex-direction:column}
-.section{padding-block:48px}.card-arrow{width:1.75rem;height:1.75rem;font-size:1.2rem}
+.section{padding-block:40px}.card-arrow{width:1.75rem;height:1.75rem;font-size:1.2rem}
 .card-logo{width:64px;height:64px}.topic-tile-img{width:48px;height:48px}
 .archive-row-top{gap:8px}.archive-title{font-size:14px}.archive-summary{max-width:100%}
 }   
