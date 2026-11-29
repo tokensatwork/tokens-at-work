@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.7 (2026-11-29)
+// Version: 2.8 (2026-11-29)
 //
 // Changelog:
+//   v2.8  2026-11-29  Topics grid shows topic name, "Covers:" focus line,
+//                     and metadata (sources, articles, report count).
 //   v2.7  2026-11-29  Added "Covers: " prefix to topic tagline.
 //   v2.6  2026-11-29  Added data-topic-logo filler (topic page hero image).
 //   v2.5  2026-11-29  Topic auto-detection from URL path. Dynamic kicker,
@@ -223,17 +225,25 @@ document.addEventListener('DOMContentLoaded', async () => {
       : `<div class="episode-preview"><strong>First topic briefing in preparation</strong><p>Opening briefings cover ${Object.values(topics).join(' and ')}.</p><a class="text-link" href="${escapeHtml(siteUrl('archive/index.html'))}">View published episodes →</a></div>`;
   });
 
-  // v2.5: Dynamic topics grid (homepage coverage section)
+  // v2.8: Dynamic topics grid with metadata
   const topicsGrid = document.querySelector('[data-topics-grid]');
   if (topicsGrid) {
     const topicFocus = catalog.topicFocus || {};
+    const reportMetrics = catalog.reportMetrics || {};
     const topicKeys = Object.keys(topics);
     topicsGrid.innerHTML = topicKeys.map((key) => {
       const name = topicName(key);
       const focus = topicFocus[key] || '';
+      const rm = reportMetrics[key] || {};
+      const reportCount = reports.filter((r) => r.topic === key).length;
       const logo = 'assets/images/' + key + '-logo.png';
       const href = key + '/index.html';
-      return `<a class="topic-tile" href="${escapeHtml(href)}"><img class="topic-tile-img" src="${escapeHtml(logo)}" alt="${escapeHtml(name)}"><span>${escapeHtml(focus)} ↗</span></a>`;
+      const meta = [
+        rm.sourcesConfigured ? 'From ' + rm.sourcesConfigured + ' sources' : null,
+        rm.articlesCollected ? rm.articlesCollected + ' articles this week' : null,
+        reportCount ? reportCount + ' reports' : null
+      ].filter(Boolean).join(' · ');
+      return `<a class="topic-tile" href="${escapeHtml(href)}"><img class="topic-tile-img" src="${escapeHtml(logo)}" alt="${escapeHtml(name)}"><div class="topic-tile-text"><strong>${escapeHtml(name)}</strong><span class="topic-tile-focus">Covers: ${escapeHtml(focus)}</span>${meta ? `<span class="topic-tile-meta">${escapeHtml(meta)}</span>` : ''}</div></a>`;
     }).join('');
   }
 });   

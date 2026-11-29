@@ -1,6 +1,8 @@
 <!--
-  Version: 1.5 (2026-11-29)
+  Version: 1.6 (2026-11-29)
   Changelog:
+    v1.6  2026-11-29  Replaced hardcoded coverage tiles with
+                       data-topics-grid (dynamic from catalog).
     v1.5  2026-11-29  Replaced hardcoded "90+" with dynamic
                        data-sources-count. Podcast section now shows
                        latest episode per topic (up to 2).
@@ -85,10 +87,7 @@
     <section class="section section-border">
       <div class="container">
         <h2>Coverage</h2>
-        <div class="topics-grid">
-          <a class="topic-tile" href="ai/index.html"><img class="topic-tile-img" src="assets/images/ai-logo.png" alt="AI Infrastructure"><span>↗</span></a>
-          <a class="topic-tile" href="quantum/index.html"><img class="topic-tile-img" src="assets/images/quantum-logo.png" alt="Quantum Computing"><span>↗</span></a>
-        </div>
+        <div class="topics-grid" data-topics-grid><p>Loading coverage…</p></div>
       </div>
     </section>
   </main>
