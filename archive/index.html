@@ -1,18 +1,18 @@
-<!-- ============================================================
-     Report Archive — Tokens at Work
-     Version: 1.1 (2026-11-29)
-
-     Changelog:
-       v1.1  2026-11-29  Fixed: proper brand markup, added menu-toggle,
-                         id="primary-nav", full footer with data-year.
-       v1.0  2026-11-27  Initial release.
-     ============================================================ -->   
+<!--
+  Version: 1.2 (2026-11-29)
+  Changelog:
+    v1.2  2026-11-29  Added generic.png on right side of page-hero
+                       (same 2-column layout as topic/podcast pages).
+    v1.1  2026-11-29  Added menu-toggle button (mobile nav).
+    v1.0  2026-11-27  Initial release.
+-->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Report Archive — Tokens at Work</title>
+  <meta name="theme-color" content="#0b1017">
+  <title>Archive — Tokens at Work</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script src="../assets/js/main.js" defer></script>
 </head>
@@ -33,10 +33,20 @@
     </div>
   </header>
 
-  <main id="main" class="container section">
-    <p class="eyebrow">THE RESEARCH LIBRARY</p>
-    <h1>Weekly report archive</h1>
-    <div data-archive><p>Loading archive…</p></div>
+  <main id="main">
+    <section class="page-hero container">
+      <div>
+        <p class="eyebrow">THE RESEARCH LIBRARY</p>
+        <h1>Weekly report archive</h1>
+      </div>
+      <div class="page-hero-visual">
+        <img src="../assets/images/generic.png" alt="Tokens at Work Archive">
+      </div>
+    </section>
+
+    <section class="section container">
+      <div data-archive><p>Loading archive…</p></div>
+    </section>
   </main>
 
   <footer class="site-footer">
