@@ -1,8 +1,9 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 2.6 (2026-11-29)
+   Version: 2.7 (2026-11-29)
 
    Changelog:
+     v2.7  2026-11-29  Report grid uses auto-fit (single card goes full width).
      v2.6  2026-11-29  Report metrics badge: left-aligned, compact,
                        inline layout (no longer centered block).
      v2.5  2026-11-29  Topic tiles now flex layout with logo image (.topic-tile-img).
@@ -182,9 +183,10 @@ a:hover { color: var(--accent); }
   font-weight: 650;
 }
 
+/* v2.7: Report grid auto-fit (single card full width) */
 .report-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 14px;
 }
 
