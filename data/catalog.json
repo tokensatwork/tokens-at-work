@@ -18,7 +18,8 @@
   "reports": [
     {
       "id": "ai-2026-W48",
-      "topic": "ai", "logo": "assets/images/ai-logo.png",
+      "topic": "ai",
+      "logo": "assets/images/ai-logo.png",
       "title": "The AI Infrastructure Signal — 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
@@ -29,7 +30,8 @@
     },
     {
       "id": "quantum-2026-W48",
-      "topic": "quantum", "logo": "assets/images/quantum-logo.png",
+      "topic": "quantum",
+      "logo": "assets/images/quantum-logo.png",
       "title": "The Quantum Signal — 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
@@ -49,7 +51,8 @@
         "ai"
       ],
       "summary": "The week was defined by a sharp market correction driven by export control tightening and regulatory scrutiny, yet underpinned by resilient physical AI revenue growth.",
-      "reportUrl": "ai/reports/2026-W48/index.html"
+      "reportUrl": "ai/reports/2026-W48/index.html",
+      "logo": "assets/images/ai-logo.png"
     },
     {
       "number": 48,
@@ -60,7 +63,8 @@
         "quantum"
       ],
       "summary": "The week was defined by a convergence of breakthroughs in error correction and significant policy shifts in post-quantum cryptography.",
-      "reportUrl": "quantum/reports/2026-W48/index.html"
+      "reportUrl": "quantum/reports/2026-W48/index.html",
+      "logo": "assets/images/quantum-logo.png"
     }
   ],
   "reportMetrics": {
