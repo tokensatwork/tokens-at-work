@@ -21,8 +21,8 @@
       "topic": "ai",
       "title": "The AI Infrastructure Signal — 2026-W48",
       "week": "2026-W48",
-      "date": "2026-11-28",
-      "summary": "Launch preview: power availability, advanced packaging, and inference economics in AI infrastructure.",
+      "date": "2026-11-29",
+      "summary": "The week was defined by a sharp market correction driven by export control tightening and regulatory scrutiny, yet underpinned by resilient physical AI revenue growth.",
       "url": "ai/reports/2026-W48/index.html",
       "minutes": 8,
       "status": "published"
@@ -43,11 +43,13 @@
     {
       "number": 48,
       "title": "The AI Infrastructure Signal #48 — 2026-W48",
-      "date": "2026-11-24",
+      "date": "2026-11-29",
       "url": "ai/podcast/signal_2026-W48.mp3",
       "topics": [
         "ai"
-      ]
+      ],
+      "summary": "The week was defined by a sharp market correction driven by export control tightening and regulatory scrutiny, yet underpinned by resilient physical AI revenue growth.",
+      "reportUrl": "ai/reports/2026-W48/index.html"
     },
     {
       "number": 48,
