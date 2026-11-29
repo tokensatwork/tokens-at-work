@@ -1,9 +1,11 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 2.7 (2026-11-29)
+   Version: 2.8 (2026-11-29)
 
    Changelog:
-     v2.7  2026-11-29  Report grid uses auto-fit (single card goes full width).
+     v2.8  2026-11-29  Archive rows: left-justified (title next to logo),
+                       larger font (16px title, 11px tag).
+     v2.7  2026-11-29  Report grid uses auto-fit (single card full width).
      v2.6  2026-11-29  Report metrics badge: left-aligned, compact,
                        inline layout (no longer centered block).
      v2.5  2026-11-29  Topic tiles now flex layout with logo image (.topic-tile-img).
@@ -204,7 +206,8 @@ a:hover { color: var(--accent); }
   gap: 10px;
 }
 
-.topic-tag { font: 9px var(--mono); color: var(--accent); }
+/* v2.8: Topic tag slightly larger */
+.topic-tag { font: 11px var(--mono); color: var(--accent); }
 .tag-quantum { color: #c3a6ff; }
 
 .report-card p,
@@ -399,12 +402,16 @@ a:hover { color: var(--accent); }
 }
 .archive-entry:last-child { border-bottom: none; }
 
+/* v2.8: Archive rows left-justified, larger fonts */
 .archive-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 16px;
   padding: 0;
+}
+.archive-row .card-arrow {
+  margin-left: auto;
 }
 .archive-row-top {
   display: flex;
@@ -414,7 +421,7 @@ a:hover { color: var(--accent); }
 }
 .archive-title {
   font-weight: 600;
-  font-size: 14px;
+  font-size: 16px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -469,6 +476,6 @@ a:hover { color: var(--accent); }
   .card-logo { width: 64px; height: 64px; }
   .topic-tile-img { width: 48px; height: 48px; }
   .archive-row-top { gap: 8px; }
-  .archive-title { font-size: 13px; }
+  .archive-title { font-size: 14px; }
   .archive-summary { max-width: 100%; }
 }   
