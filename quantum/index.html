@@ -1,8 +1,10 @@
 <!--
-  Version: 1.2 (2026-11-29)
+  Version: 1.3 (2026-11-29)
   Changelog:
-    v1.2  2026-11-29  Removed duplicate report-grid class from
-                       data-topic-reports (JS adds its own wrapper).
+    v1.3  2026-11-29  Renamed "Latest and previous reports" to "Reports".
+                       Moved articles-reviewed badge under tagline.
+                       Tagline now dynamic (data-topic-tagline).
+    v1.2  2026-11-29  Removed duplicate report-grid class.
     v1.1  2026-11-29  Moved data-report-metrics badge above reports grid.
     v1.0  2026-11-25  Initial stable release
 -->
@@ -38,15 +40,15 @@
     <section class="page-hero container">
       <p class="section-kicker">COVERAGE AREA / 02</p>
       <h1>Quantum</h1>
-      <p class="hero-lede">Quantum hardware, error correction, and post-quantum cryptography.</p>
+      <p class="hero-lede" data-topic-tagline="quantum"></p>
+      <div data-report-metrics="quantum"></div>
     </section>
 
     <section class="section section-border">
       <div class="container">
         <div class="section-heading">
-          <h2>Latest and previous reports</h2>
+          <h2>Reports</h2>
         </div>
-        <div data-report-metrics="quantum"></div>
         <div data-topic-reports="quantum"><p>Loading reports…</p></div>
       </div>
     </section>
