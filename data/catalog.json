@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "2",
     "episodes": "2",
-    "articles": "3193"
+    "articles": "3226"
   },
   "reports": [
     {
@@ -35,7 +35,7 @@
       "title": "The Quantum Signal Report · 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
-      "summary": "This week's quantum landscape is defined by a convergence of hardware milestones and urgent policy deadlines.",
+      "summary": "This week's quantum landscape is defined by a surge in fault-tolerance milestones and significant policy shifts regarding post-quantum cryptography.",
       "url": "quantum/reports/2026-W48/index.html",
       "minutes": 7,
       "status": "published"
@@ -62,18 +62,18 @@
       "topics": [
         "quantum"
       ],
-      "summary": "This week's quantum landscape is defined by a convergence of hardware milestones and urgent policy deadlines.",
+      "summary": "This week's quantum landscape is defined by a surge in fault-tolerance milestones and significant policy shifts regarding post-quantum cryptography.",
       "reportUrl": "quantum/reports/2026-W48/index.html",
       "logo": "assets/images/quantum-logo.png"
     }
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2422,
+      "articlesCollected": 2455,
       "sourcesConfigured": 136,
-      "sourcesSuccessful": 130,
-      "healthScore": 63,
-      "otherPercentage": 11.07
+      "sourcesSuccessful": 133,
+      "healthScore": 71,
+      "otherPercentage": 11.65
     },
     "quantum": {
       "articlesCollected": 771,
