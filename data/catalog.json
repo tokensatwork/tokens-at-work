@@ -23,7 +23,7 @@
       "title": "The AI Infrastructure Signal Report · 2026-W48",
       "week": "2026-W48",
       "date": "2026-11-29",
-      "summary": "The week was defined by a volatile \"sell-off\" narrative as Nvidia fell over 8% and CoreWeave plunged more than 10%, driven by reports of halted server shipments to Southeast Asia and new US export controls.",
+      "summary": "The week was defined by a sharp divergence between hardware supply chain constraints and surging demand for physical AI infrastructure.",
       "url": "ai/reports/2026-W48/index.html",
       "minutes": 8,
       "status": "published"
@@ -50,7 +50,7 @@
       "topics": [
         "ai"
       ],
-      "summary": "The week was defined by a volatile \"sell-off\" narrative as Nvidia fell over 8% and CoreWeave plunged more than 10%, driven by reports of halted server shipments to Southeast Asia and new US export controls.",
+      "summary": "The week was defined by a sharp divergence between hardware supply chain constraints and surging demand for physical AI infrastructure.",
       "reportUrl": "ai/reports/2026-W48/index.html",
       "logo": "assets/images/ai-logo.png"
     },
