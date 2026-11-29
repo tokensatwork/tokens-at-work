@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.8 (2026-11-29)
+// Version: 2.9 (2026-11-29)
 //
 // Changelog:
+//   v2.9  2026-11-29  Added inline audio player on topic pages
+//                     (data-topic-audio).
 //   v2.8  2026-11-29  Topics grid shows topic name, "Covers:" focus line,
 //                     and metadata (sources, articles, report count).
 //   v2.7  2026-11-29  Added "Covers: " prefix to topic tagline.
@@ -223,6 +225,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = episode
       ? episodeCard(episode)
       : `<div class="episode-preview"><strong>First topic briefing in preparation</strong><p>Opening briefings cover ${Object.values(topics).join(' and ')}.</p><a class="text-link" href="${escapeHtml(siteUrl('archive/index.html'))}">View published episodes →</a></div>`;
+  });
+
+  // v2.9: Inline audio player (topic pages)
+  document.querySelectorAll('[data-topic-audio]').forEach((el) => {
+    const topic = el.dataset.topicAudio || detectedTopic;
+    if (!topic) return;
+    const episode = episodes.find((ep) => (Array.isArray(ep.topics) ? ep.topics : []).includes(topic));
+    if (episode && episode.url) {
+      el.innerHTML = `<audio controls preload="metadata" class="topic-audio" src="${escapeHtml(siteUrl(episode.url))}"></audio>`;
+    }
   });
 
   // v2.8: Dynamic topics grid with metadata
