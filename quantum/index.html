@@ -1,8 +1,8 @@
 <!--
-  Version: 1.4 (2026-11-29)
+  Version: 1.5 (2026-11-29)
   Changelog:
-    v1.4  2026-11-29  Topic auto-detected from URL path. Single
-                       template shared with ai/index.html.
+    v1.5  2026-11-29  Added topic logo on right side of page-hero.
+    v1.4  2026-11-29  Topic auto-detected from URL path. Single template.
     v1.3  2026-11-29  Renamed to "Reports". Badge under tagline.
     v1.2  2026-11-29  Removed duplicate report-grid class.
     v1.1  2026-11-29  Moved data-report-metrics badge.
@@ -37,10 +37,15 @@
 
   <main id="main">
     <section class="page-hero container">
-      <p class="section-kicker" data-topic-kicker></p>
-      <h1 data-topic-name></h1>
-      <p class="hero-lede" data-topic-tagline></p>
-      <div data-report-metrics></div>
+      <div>
+        <p class="section-kicker" data-topic-kicker></p>
+        <h1 data-topic-name></h1>
+        <p class="hero-lede" data-topic-tagline></p>
+        <div data-report-metrics></div>
+      </div>
+      <div class="page-hero-visual">
+        <img data-topic-logo alt="">
+      </div>
     </section>
 
     <section class="section section-border">

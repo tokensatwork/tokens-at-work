@@ -1,14 +1,13 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.5 (2026-11-29)
+// Version: 2.6 (2026-11-29)
 //
 // Changelog:
-//   v2.5  2026-11-29  Topic auto-detection from URL path. Single template
-//                     for all topic pages. Dynamic kicker, name, tagline.
-//                     Dynamic topics grid (homepage). Dynamic sources count.
+//   v2.6  2026-11-29  Added data-topic-logo filler (topic page hero image).
+//   v2.5  2026-11-29  Topic auto-detection from URL path. Dynamic kicker,
+//                     name, tagline. Dynamic topics grid. Sources count.
 //                     data-latest-episodes (one per topic, up to 2).
 //   v2.4  2026-11-29  Replaced data-latest-episode with data-latest-episodes.
-//                     Added data-sources-count.
 //   v2.3  2026-11-29  Added report/episode logo (from catalog .logo field).
 //   v2.2  2026-11-29  Archive entries show report summary.
 //   v2.1  2026-11-29  Report/episode card titles clickable.
@@ -46,7 +45,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (!scriptElement) return;
   const siteRoot = new URL('../../', scriptElement.src);
 
-  // v2.5: Auto-detect topic from URL path (e.g. /ai/index.html → "ai")
+  // v2.5: Auto-detect topic from URL path
   const pathParts = window.location.pathname.split('/').filter(Boolean);
   const detectedTopic = pathParts.length >= 2 ? pathParts[0] : null;
 
@@ -71,7 +70,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     ? `<img class="card-logo" src="${escapeHtml(siteUrl(logoPath))}" alt="" width="96" height="96">`
     : '';
 
-  // Topics map from catalog
   const topics = catalog.topics || {};
   const topicName = (key) => topics[key] || key;
   const tagClass = (topic) => 'tag-' + (topic || 'default');
@@ -123,6 +121,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   // v2.5: Dynamic topic tagline
   document.querySelectorAll('[data-topic-tagline]').forEach((el) => {
     el.textContent = (catalog.topicFocus || {})[detectedTopic] || '';
+  });
+
+  // v2.6: Dynamic topic logo (topic page hero)
+  document.querySelectorAll('[data-topic-logo]').forEach((el) => {
+    if (detectedTopic) {
+      el.src = siteUrl('assets/images/' + detectedTopic + '-logo.png');
+      el.alt = topicName(detectedTopic);
+    }
   });
 
   // v2.5: Per-report metrics (topic pages)
