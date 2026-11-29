@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.9 (2026-11-29)
+// Version: 2.10 (2026-11-29)
 //
 // Changelog:
+//   v2.10 2026-11-29 "Listen ↗" in episode cards now links to topic page
+//                    (has embedded player) instead of raw MP3.
 //   v2.9  2026-11-29  Added inline audio player on topic pages
 //                     (data-topic-audio).
 //   v2.8  2026-11-29  Topics grid shows topic name, "Covers:" focus line,
@@ -98,7 +100,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const episodeCard = (ep) => {
     const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
-    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(ep.url))}">Listen ↗</a>` : ''}</article>`;
+    // v2.10: Listen links to topic page (has embedded player)
+    const listenHref = topic !== 'default' ? topic + '/index.html' : (ep.url || 'podcast/index.html');
+    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
   };
 
   // --- Metrics ---
