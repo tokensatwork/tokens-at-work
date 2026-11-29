@@ -1,25 +1,21 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.2 (2026-11-29)
+// Version: 2.3 (2026-11-29)
 //
 // Changelog:
-//   v2.2  2026-11-29  Archive entries now show report summary (auto-populated
-//                     by Update Catalog from Executive Summary). Restructured
-//                     archive row to include .archive-entry wrapper and
-//                     .archive-summary paragraph. Uses .card-arrow for the
-//                     link indicator (consistent with report cards).
-//   v2.1  2026-11-29  Report card title clickable (links to article).
-//                     Episode card title clickable (links to reportUrl).
-//                     Episode link text changed to "Listen ↗".
-//                     Topic page metrics reduced to "Articles Reviewed" only.
-//                     Added .card-title-link and .card-arrow classes.
-//   v2.0  2026-11-27  Aligned with multi-report config. Removed dead code
-//                     (platforms, preview/draft status checks). Made tagClass
-//                     generic. Topics derived from catalog.topics map.
+//   v2.3  2026-11-29  Added report/episode logo (from catalog .logo field)
+//                     to report cards, episode cards, and archive entries.
+//                     Logo rendered as small square thumbnail (48px).
+//   v2.2  2026-11-29  Archive entries show report summary. Restructured
+//                     archive row with .archive-entry wrapper.
+//   v2.1  2026-11-29  Report/episode card titles clickable. Topic page
+//                     metrics reduced. Added .card-title-link, .card-arrow.
+//   v2.0  2026-11-27  Aligned with multi-report config. Removed dead code.
 //   v1.0  2026-11-22  Initial release.
 //
 // Depends on: /data/tokens-at-work/data/catalog.json
 //   Required fields: topics, reports[], episodes[], metrics{}
+//   New in v2.3: reports[].logo, episodes[].logo (relative path from site root)
 // =============================================================================
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -66,7 +62,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   const siteUrl = (path) => new URL(String(path || '').replace(/^\//, ''), siteRoot).href;
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
-  // Topics map from catalog (e.g. { "ai": "AI Infrastructure", "quantum": "Quantum Computing" })
+  // v2.3: Logo helper — returns <img> tag or empty string
+  const logoImg = (logoPath) => logoPath
+    ? `<img class="card-logo" src="${escapeHtml(siteUrl(logoPath))}" alt="" width="48" height="48">`
+    : '';
+
+  // Topics map from catalog
   const topics = catalog.topics || {};
   const topicName = (key) => topics[key] || key;
   const tagClass = (topic) => 'tag-' + (topic || 'default');
@@ -81,12 +82,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
   // --- Renderers ---
-  const reportCard = (report) => `<article class="report-card"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
+  const reportCard = (report) => `<article class="report-card">${logoImg(report.logo)}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
 
-    const episodeCard = (ep) => {
+  const episodeCard = (ep) => {
     const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
-    return `<article class="episode-row"><span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(ep.url))}">Listen ↗</a>` : ''}</article>`;
-  };   
+    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(ep.url))}">Listen ↗</a>` : ''}</article>`;
+  };
 
   // --- Metrics ---
   document.querySelectorAll('[data-metric]').forEach((el) => {
@@ -94,7 +95,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (catalog.metrics && catalog.metrics[key] !== undefined) el.textContent = String(catalog.metrics[key]);
   });
 
-  // --- Per-report metrics (topic pages) — public: articles only ---
+  // --- Per-report metrics (topic pages) ---
   document.querySelectorAll('[data-report-metrics]').forEach((el) => {
     const topic = el.dataset.reportMetrics;
     const rm = catalog.reportMetrics && catalog.reportMetrics[topic];
@@ -118,7 +119,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = items.length ? `<div class="report-grid">${items.map(reportCard).join('')}</div>` : '<p class="empty-state">The first topic reports are in preparation.</p>';
   });
 
-  // --- Archive (grouped by year → week, with summaries) ---
+  // --- Archive (grouped by year → week, with summaries + logos) ---
   const archive = document.querySelector('[data-archive]');
   if (archive) {
     const years = new Map();
@@ -136,6 +137,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             `<div class="week-group"><h3>${escapeHtml(week)}</h3>${items.map((r) =>
               `<div class="archive-entry">
                 <a class="archive-row" href="${escapeHtml(siteUrl(r.url))}">
+                  ${logoImg(r.logo)}
                   <span class="archive-row-top">
                     <span class="topic-tag ${tagClass(r.topic)}">${escapeHtml(topicName(r.topic))}</span>
                     <span class="archive-title">${escapeHtml(r.title)}</span>
