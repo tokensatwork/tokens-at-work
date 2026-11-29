@@ -1,21 +1,19 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.3 (2026-11-29)
+// Version: 2.4 (2026-11-29)
 //
 // Changelog:
-//   v2.3  2026-11-29  Added report/episode logo (from catalog .logo field)
-//                     to report cards, episode cards, and archive entries.
-//                     Logo rendered as small square thumbnail (48px).
-//   v2.2  2026-11-29  Archive entries show report summary. Restructured
-//                     archive row with .archive-entry wrapper.
-//   v2.1  2026-11-29  Report/episode card titles clickable. Topic page
-//                     metrics reduced. Added .card-title-link, .card-arrow.
-//   v2.0  2026-11-27  Aligned with multi-report config. Removed dead code.
+//   v2.4  2026-11-29  Replaced data-latest-episode with data-latest-episodes
+//                     (shows latest per topic, up to 2). Added
+//                     data-sources-count dynamic fill.
+//   v2.3  2026-11-29  Added report/episode logo (from catalog .logo field).
+//   v2.2  2026-11-29  Archive entries show report summary.
+//   v2.1  2026-11-29  Report/episode card titles clickable.
+//   v2.0  2026-11-27  Aligned with multi-report config.
 //   v1.0  2026-11-22  Initial release.
 //
 // Depends on: /data/tokens-at-work/data/catalog.json
 //   Required fields: topics, reports[], episodes[], metrics{}
-//   New in v2.3: reports[].logo, episodes[].logo (relative path from site root)
 // =============================================================================
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -51,7 +49,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
     catalog = await response.json();
   } catch (error) {
-    document.querySelectorAll('[data-report-list], [data-archive], [data-topic-reports], [data-episode-list], [data-latest-episode], [data-topic-episode]').forEach((el) => {
+    document.querySelectorAll('[data-report-list], [data-archive], [data-topic-reports], [data-episode-list], [data-latest-episodes], [data-topic-episode]').forEach((el) => {
       el.innerHTML = '<p class="empty-state">The publication index is temporarily unavailable.</p>';
     });
     console.error('Tokens at Work catalog could not be loaded.', error);
@@ -61,10 +59,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   // --- Helpers ---
   const siteUrl = (path) => new URL(String(path || '').replace(/^\//, ''), siteRoot).href;
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-
-  // v2.3: Logo helper — returns <img> tag or empty string
   const logoImg = (logoPath) => logoPath
-    ? `<img class="card-logo" src="${escapeHtml(siteUrl(logoPath))}" alt="" width="48" height="48">`
+    ? `<img class="card-logo" src="${escapeHtml(siteUrl(logoPath))}" alt="" width="96" height="96">`
     : '';
 
   // Topics map from catalog
@@ -95,6 +91,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (catalog.metrics && catalog.metrics[key] !== undefined) el.textContent = String(catalog.metrics[key]);
   });
 
+  // v2.4: Dynamic sources count in podcast section
+  document.querySelectorAll('[data-sources-count]').forEach((el) => {
+    el.textContent = catalog.metrics && catalog.metrics.sources ? catalog.metrics.sources + '+' : '';
+  });
+
   // --- Per-report metrics (topic pages) ---
   document.querySelectorAll('[data-report-metrics]').forEach((el) => {
     const topic = el.dataset.reportMetrics;
@@ -119,7 +120,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = items.length ? `<div class="report-grid">${items.map(reportCard).join('')}</div>` : '<p class="empty-state">The first topic reports are in preparation.</p>';
   });
 
-  // --- Archive (grouped by year → week, with summaries + logos) ---
+  // --- Archive ---
   const archive = document.querySelector('[data-archive]');
   if (archive) {
     const years = new Map();
@@ -160,11 +161,18 @@ document.addEventListener('DOMContentLoaded', async () => {
       : '<p class="empty-state">The first weekly podcast briefings are in preparation.</p>';
   }
 
-  // --- Latest episode (hero) ---
-  const latestEpisode = document.querySelector('[data-latest-episode]');
-  if (latestEpisode) {
-    latestEpisode.innerHTML = episodes.length
-      ? episodeCard(episodes[0])
+  // v2.4: Latest episodes (one per topic, up to 2)
+  const latestEpisodes = document.querySelector('[data-latest-episodes]');
+  if (latestEpisodes) {
+    const seen = new Set();
+    const latest = episodes.filter((ep) => {
+      const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
+      if (seen.has(topic)) return false;
+      seen.add(topic);
+      return true;
+    }).slice(0, 2);
+    latestEpisodes.innerHTML = latest.length
+      ? latest.map(episodeCard).join('')
       : '<p class="empty-state">Our first topic briefings are in preparation.</p>';
   }
 
