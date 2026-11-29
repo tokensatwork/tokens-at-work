@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.10 (2026-11-29)
+// Version: 2.11 (2026-11-29)
 //
 // Changelog:
+//   v2.11 2026-11-29 Added inline audio players on podcast page
+//                    (data-podcast-player flag on episode list).
 //   v2.10 2026-11-29 "Listen ↗" in episode cards now links to topic page
 //                    (has embedded player) instead of raw MP3.
 //   v2.9  2026-11-29  Added inline audio player on topic pages
@@ -205,6 +207,22 @@ document.addEventListener('DOMContentLoaded', async () => {
     episodeList.innerHTML = episodes.length
       ? `<div class="episode-list">${episodes.map(episodeCard).join('')}</div>`
       : '<p class="empty-state">The first weekly podcast briefings are in preparation.</p>';
+
+    // v2.11: Inject inline audio players (podcast page only)
+    if (episodeList.hasAttribute('data-podcast-player')) {
+      const rows = episodeList.querySelectorAll('.episode-row');
+      rows.forEach((row, idx) => {
+        const ep = episodes[idx];
+        if (ep && ep.url) {
+          const audio = document.createElement('audio');
+          audio.controls = true;
+          audio.preload = 'none';
+          audio.className = 'topic-audio';
+          audio.src = siteUrl(ep.url);
+          row.appendChild(audio);
+        }
+      });
+    }
   }
 
   // v2.4: Latest episodes (homepage, one per topic, up to 2)
