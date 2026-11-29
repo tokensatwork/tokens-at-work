@@ -1,11 +1,14 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.4 (2026-11-29)
+// Version: 2.5 (2026-11-29)
 //
 // Changelog:
-//   v2.4  2026-11-29  Replaced data-latest-episode with data-latest-episodes
-//                     (shows latest per topic, up to 2). Added
-//                     data-sources-count dynamic fill.
+//   v2.5  2026-11-29  Topic auto-detection from URL path. Single template
+//                     for all topic pages. Dynamic kicker, name, tagline.
+//                     Dynamic topics grid (homepage). Dynamic sources count.
+//                     data-latest-episodes (one per topic, up to 2).
+//   v2.4  2026-11-29  Replaced data-latest-episode with data-latest-episodes.
+//                     Added data-sources-count.
 //   v2.3  2026-11-29  Added report/episode logo (from catalog .logo field).
 //   v2.2  2026-11-29  Archive entries show report summary.
 //   v2.1  2026-11-29  Report/episode card titles clickable.
@@ -14,6 +17,7 @@
 //
 // Depends on: /data/tokens-at-work/data/catalog.json
 //   Required fields: topics, reports[], episodes[], metrics{}
+//   Optional: topicFocus{}, topicIndex{}, reportMetrics{}
 // =============================================================================
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -42,6 +46,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (!scriptElement) return;
   const siteRoot = new URL('../../', scriptElement.src);
 
+  // v2.5: Auto-detect topic from URL path (e.g. /ai/index.html → "ai")
+  const pathParts = window.location.pathname.split('/').filter(Boolean);
+  const detectedTopic = pathParts.length >= 2 ? pathParts[0] : null;
+
   // --- Load catalog ---
   let catalog;
   try {
@@ -68,6 +76,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   const topicName = (key) => topics[key] || key;
   const tagClass = (topic) => 'tag-' + (topic || 'default');
 
+  // v2.5: Dynamic page title
+  if (detectedTopic && topicName(detectedTopic)) {
+    document.title = topicName(detectedTopic) + ' — Tokens at Work';
+  }
+
   // --- Data ---
   const reports = [...(Array.isArray(catalog.reports) ? catalog.reports : [])]
     .filter((r) => r && r.week && r.url && r.title)
@@ -91,14 +104,30 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (catalog.metrics && catalog.metrics[key] !== undefined) el.textContent = String(catalog.metrics[key]);
   });
 
-  // v2.4: Dynamic sources count in podcast section
+  // v2.4: Dynamic sources count
   document.querySelectorAll('[data-sources-count]').forEach((el) => {
     el.textContent = catalog.metrics && catalog.metrics.sources ? catalog.metrics.sources + '+' : '';
   });
 
-  // --- Per-report metrics (topic pages) ---
+  // v2.5: Dynamic topic kicker
+  document.querySelectorAll('[data-topic-kicker]').forEach((el) => {
+    const idx = (catalog.topicIndex || {})[detectedTopic] || 1;
+    el.textContent = 'COVERAGE AREA / ' + String(idx).padStart(2, '0');
+  });
+
+  // v2.5: Dynamic topic name
+  document.querySelectorAll('[data-topic-name]').forEach((el) => {
+    el.textContent = topicName(detectedTopic) || '';
+  });
+
+  // v2.5: Dynamic topic tagline
+  document.querySelectorAll('[data-topic-tagline]').forEach((el) => {
+    el.textContent = (catalog.topicFocus || {})[detectedTopic] || '';
+  });
+
+  // v2.5: Per-report metrics (topic pages)
   document.querySelectorAll('[data-report-metrics]').forEach((el) => {
-    const topic = el.dataset.reportMetrics;
+    const topic = el.dataset.reportMetrics || detectedTopic;
     const rm = catalog.reportMetrics && catalog.reportMetrics[topic];
     if (!rm) { el.innerHTML = ''; return; }
     el.innerHTML =
@@ -107,16 +136,17 @@ document.addEventListener('DOMContentLoaded', async () => {
       '</div>';
   });
 
-  // --- Latest reports grid ---
+  // --- Latest reports grid (homepage) ---
   document.querySelectorAll('[data-report-list]').forEach((el) => {
     const limit = Number(el.dataset.limit) || reports.length;
     const items = reports.slice(0, limit);
     el.innerHTML = items.length ? items.map(reportCard).join('') : '<p class="empty-state">The first weekly reports are in preparation.</p>';
   });
 
-  // --- Per-topic report sections ---
+  // v2.5: Per-topic reports (topic pages, auto-detected)
   document.querySelectorAll('[data-topic-reports]').forEach((el) => {
-    const items = reports.filter((r) => r.topic === el.dataset.topicReports);
+    const topic = el.dataset.topicReports || detectedTopic;
+    const items = reports.filter((r) => r.topic === topic);
     el.innerHTML = items.length ? `<div class="report-grid">${items.map(reportCard).join('')}</div>` : '<p class="empty-state">The first topic reports are in preparation.</p>';
   });
 
@@ -153,7 +183,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       : '<p class="empty-state">No reports have been published yet.</p>';
   }
 
-  // --- Episode list ---
+  // --- Episode list (podcast page) ---
   const episodeList = document.querySelector('[data-episode-list]');
   if (episodeList) {
     episodeList.innerHTML = episodes.length
@@ -161,7 +191,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       : '<p class="empty-state">The first weekly podcast briefings are in preparation.</p>';
   }
 
-  // v2.4: Latest episodes (one per topic, up to 2)
+  // v2.4: Latest episodes (homepage, one per topic, up to 2)
   const latestEpisodes = document.querySelector('[data-latest-episodes]');
   if (latestEpisodes) {
     const seen = new Set();
@@ -176,11 +206,26 @@ document.addEventListener('DOMContentLoaded', async () => {
       : '<p class="empty-state">Our first topic briefings are in preparation.</p>';
   }
 
-  // --- Per-topic episode (hero section) ---
+  // v2.5: Per-topic episode (topic pages, auto-detected)
   document.querySelectorAll('[data-topic-episode]').forEach((el) => {
-    const episode = episodes.find((ep) => (Array.isArray(ep.topics) ? ep.topics : []).includes(el.dataset.topicEpisode));
+    const topic = el.dataset.topicEpisode || detectedTopic;
+    const episode = episodes.find((ep) => (Array.isArray(ep.topics) ? ep.topics : []).includes(topic));
     el.innerHTML = episode
       ? episodeCard(episode)
       : `<div class="episode-preview"><strong>First topic briefing in preparation</strong><p>Opening briefings cover ${Object.values(topics).join(' and ')}.</p><a class="text-link" href="${escapeHtml(siteUrl('archive/index.html'))}">View published episodes →</a></div>`;
   });
+
+  // v2.5: Dynamic topics grid (homepage coverage section)
+  const topicsGrid = document.querySelector('[data-topics-grid]');
+  if (topicsGrid) {
+    const topicFocus = catalog.topicFocus || {};
+    const topicKeys = Object.keys(topics);
+    topicsGrid.innerHTML = topicKeys.map((key) => {
+      const name = topicName(key);
+      const focus = topicFocus[key] || '';
+      const logo = 'assets/images/' + key + '-logo.png';
+      const href = key + '/index.html';
+      return `<a class="topic-tile" href="${escapeHtml(href)}"><img class="topic-tile-img" src="${escapeHtml(logo)}" alt="${escapeHtml(name)}"><span>${escapeHtml(focus)} ↗</span></a>`;
+    }).join('');
+  }
 });   

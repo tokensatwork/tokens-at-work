@@ -1,11 +1,11 @@
 <!--
-  Version: 1.3 (2026-11-29)
+  Version: 1.4 (2026-11-29)
   Changelog:
-    v1.3  2026-11-29  Renamed "Latest and previous reports" to "Reports".
-                       Moved articles-reviewed badge under tagline.
-                       Tagline now dynamic (data-topic-tagline).
+    v1.4  2026-11-29  Topic auto-detected from URL path. Single
+                       template shared with ai/index.html.
+    v1.3  2026-11-29  Renamed to "Reports". Badge under tagline.
     v1.2  2026-11-29  Removed duplicate report-grid class.
-    v1.1  2026-11-29  Moved data-report-metrics badge above reports grid.
+    v1.1  2026-11-29  Moved data-report-metrics badge.
     v1.0  2026-11-25  Initial stable release
 -->
 <!doctype html>
@@ -13,9 +13,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quantum computing intelligence: quantum hardware, error correction, and post-quantum cryptography.">
   <meta name="theme-color" content="#0b1017">
-  <title>Quantum — Tokens at Work</title>
+  <title>Topic — Tokens at Work</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script src="../assets/js/main.js" defer></script>
 </head>
@@ -38,10 +37,10 @@
 
   <main id="main">
     <section class="page-hero container">
-      <p class="section-kicker">COVERAGE AREA / 02</p>
-      <h1>Quantum</h1>
-      <p class="hero-lede" data-topic-tagline="quantum"></p>
-      <div data-report-metrics="quantum"></div>
+      <p class="section-kicker" data-topic-kicker></p>
+      <h1 data-topic-name></h1>
+      <p class="hero-lede" data-topic-tagline></p>
+      <div data-report-metrics></div>
     </section>
 
     <section class="section section-border">
@@ -49,13 +48,13 @@
         <div class="section-heading">
           <h2>Reports</h2>
         </div>
-        <div data-topic-reports="quantum"><p>Loading reports…</p></div>
+        <div data-topic-reports><p>Loading reports…</p></div>
       </div>
     </section>
 
     <section class="section container">
       <div class="section-kicker">LATEST PODCAST BRIEFING</div>
-      <div data-topic-episode="quantum"><p>Loading latest episode…</p></div>
+      <div data-topic-episode><p>Loading latest episode…</p></div>
       <a class="text-link" href="../podcast/index.html">All episodes →</a>
     </section>
   </main>
