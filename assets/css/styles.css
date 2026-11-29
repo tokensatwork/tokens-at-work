@@ -1,8 +1,9 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 2.4 (2026-11-29)
+   Version: 2.5 (2026-11-29)
 
    Changelog:
+     v2.5  2026-11-29  Topic tiles now flex layout with logo image (.topic-tile-img).
      v2.4  2026-11-29  Hero visual: removed fixed height + overflow:hidden
                        (image no longer truncated). Card logo doubled to 96px.
      v2.3  2026-11-29  Added .card-logo, removed dead hero grid CSS.
@@ -222,10 +223,22 @@ a:hover { color: var(--accent); }
   margin-top: 22px;
 }
 
+/* v2.5: Topic tiles with logo image */
 .topic-tile {
   padding: 17px;
   border: 1px solid var(--line);
   color: #dce4e7;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.topic-tile-img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
 }
 
 /* v2.4: Hero visual — auto height, no truncation */
@@ -303,7 +316,7 @@ a:hover { color: var(--accent); }
 .report-document li { margin: .5rem 0; }
 .sample-note { font-size: 12px; color: var(--muted); }
 
-/* --- Expanding topics line --- */
+/* --- Expanding topics line (v1.0, kept for other pages) --- */
 .expanding {
   text-align: center;
   font-size: .85rem;
@@ -411,7 +424,7 @@ a:hover { color: var(--accent); }
   max-width: 680px;
 }
 
-/* --- v2.4: Card logo thumbnail (doubled to 96px) --- */
+/* --- v2.4: Card logo thumbnail (96px) --- */
 .card-logo {
   width: 96px;
   height: 96px;
@@ -450,6 +463,7 @@ a:hover { color: var(--accent); }
   .section { padding-block: 48px; }
   .card-arrow { width: 1.75rem; height: 1.75rem; font-size: 1.2rem; }
   .card-logo { width: 64px; height: 64px; }
+  .topic-tile-img { width: 48px; height: 48px; }
   .archive-row-top { gap: 8px; }
   .archive-title { font-size: 13px; }
   .archive-summary { max-width: 100%; }
