@@ -2,130 +2,132 @@
 ## [T.tokens at work](https://tokensatwork.com) · Issue #48 · November 22nd to November 29th, 2026
 
 ### Executive Summary
-This week was defined by a sharp divergence between technical progress and macroeconomic headwinds. While **NVIDIA** unveiled **cuPhoton** for scientific data processing and **AMD** launched its 6th Gen EPYC Zen 6 CPUs, the market experienced a brutal selloff in AI chip stocks on November 25 as **NVIDIA**, **Broadcom**, and **Micron** shares tumbled. A significant supply chain disruption emerged when **NVIDIA** halted shipments to four Southeast Asian countries due to new US export controls, while **Sierra** raised $1.75B at a $30B valuation despite the sector-wide pressure. In HPC, **TU Delft** demonstrated a hybrid quantum workflow linking its supercomputer with the Tuna-17 processor. The overarching theme is a "supply-constrained growth" narrative where regulatory friction and geopolitical restrictions are creating bottlenecks that investors must price into their models for the next 1-2 quarters.
+The week was defined by a sharp divergence between hardware manufacturing realities and market sentiment, culminating in a significant sell-off for NVIDIA, AMD, and Broadcom driven by export control tightening and stock valuation concerns. While NVIDIA faced specific operational headwinds—including halted server shipments to Southeast Asia and a $290 million settlement related to concealed cryptocurrency mining revenue—the broader AI infrastructure sector showed resilience through strategic pivots in HPC and quantum integration. Conversely, the market saw renewed interest in non-Architectural chip alternatives as investors looked beyond the duopoly of NVIDIA and AMD for 2027 growth. A major highlight occurred when TU Delft demonstrated a hybrid HPC-quantum workflow linking its DelftBlue supercomputer with the Tuna-17 processor, signaling a critical evolution in computational capabilities that could redefine scientific simulation timelines. In the energy sector, massive capital deployment continued despite regulatory scrutiny, with SpaceX investing over $74 billion in Texas and Arizona facilities, while UK regulators rejected national consultations on AI datacenter environmental impacts.
 
 ### Signal of the Week
-**NVIDIA** has significantly tightened its export controls, halting AI server shipments to four Southeast Asian countries (including Thailand) while simultaneously launching **cuPhoton**, a new GPU-accelerated scientific data processing tool. This development is corroborated by reports from **Developing Telecoms**, **Coinpaper**, and **Thaiger**, which detail the halt in shipments alongside **NVIDIA**'s establishment of a new National Security Oversight Committee to manage compliance. This dual signal creates a critical 3-6 month investment risk: the market must now price in reduced near-term revenue visibility from non-US markets while evaluating whether **NVIDIA**'s domestic demand can fully offset these geographic losses, potentially widening the valuation gap between US-based and international-facing infrastructure plays. (High confidence)
+**NVIDIA halted AI server shipments to four Southeast Asian countries amid new US export controls.** This development is corroborated by reports from Developing Telecoms, Coinpaper, and Punch Newspapers detailing the cessation of supply to specific markets. The event matters significantly for the 3-12 month investment outlook as it forces a rapid recalibration of global logistics and supply chain redundancy strategies, potentially accelerating the adoption of domestic manufacturing or alternative architectural partners in restricted regions. This constraint creates an immediate opportunity for non-US semiconductor players to capture market share in these specific geographic zones while presenting a near-term risk to NVIDIA's projected revenue realization from the Asia-Pacific region. (High confidence)
 
 ### Key Stories
-- **NVIDIA** — Halts AI server shipments to Southeast Asia amid new export rules
-  - NVIDIA paused exports to four Southeast Asian countries following updated US restrictions, a move confirmed by multiple sources citing compliance with national security requirements.
-  - This supply constraint risks slowing global compute capacity expansion; investors should monitor if domestic demand from US hyperscalers can fully compensate for the lost international volume in Q1-Q2 2027.
+- **NVIDIA** — Halts AI server shipments to four Southeast Asian countries following new US export control rules.
+  - NVIDIA has paused deliveries of its Blackwell-based AI servers to specific nations in Southeast Asia, a move confirmed by multiple industry trackers citing updated compliance mandates.
+  - This restriction impacts immediate revenue projections for the region and forces OEMs like Dell and Supermicro to adjust their supply chain routing; it also highlights the fragility of global AI infrastructure deployment under tightening geopolitical pressure.
 
-- **NVIDIA** — Unveils cuPhoton for GPU-accelerated scientific data processing
-  - NVIDIA introduced cuPhoton, a new software extension designed to accelerate scientific data workflows using its GPU architecture.
-  - This extends the utility of the Blackwell platform beyond standard inference tasks; it may help justify premium valuations by deepening ties with government and research institutions focused on national security missions.
+- **NVIDIA** — Agrees to pay $290 million to investors regarding concealed cryptocurrency mining revenue.
+  - NVIDIA settled a dispute with shareholders over previously undisclosed revenue streams generated by crypto mining operations, resulting in a specific financial liability for the company.
+  - This payout signals stricter internal governance and transparency requirements for AI chip manufacturers, potentially affecting future earnings reports and investor sentiment toward high-volume compute utilization.
 
-- **AMD** — Launches 6th Gen EPYC Zen 6 Server CPUs for HPC centers
-  - AMD released its 6th Generation EPYC processors featuring the Zen 6 architecture, targeting high-performance computing environments.
-  - This move strengthens AMD’s position in the open-source and sovereign AI markets; it offers a viable alternative to NVIDIA GPUs for customers facing strict export controls or seeking cost-optimized inference workloads.
+- **TU Delft** — Demonstrates first hybrid HPC-quantum workflow linking DelftBlue supercomputer and Tuna-17 processor.
+  - Researchers at TU Delft successfully executed a hybrid computational task connecting their existing supercomputing infrastructure with the new Tuna-17 quantum processor, marking a milestone in integrated computing architectures.
+  - This development suggests that pure HPC scaling may soon be insufficient for complex scientific simulations, opening new investment avenues for companies specializing in quantum-classical interface hardware and software stacks.
 
-- **Sierra** — Raises $1.75B Series F at a $30B valuation despite market volatility
-  - Sierra secured a massive funding round led by institutional investors, valuing the company at $30 billion in its Series F financing.
-  - This capital injection validates the infrastructure build-out strategy even as broader AI chip stocks faced a selloff; it suggests private markets remain confident in the long-term compute demand thesis.
+- **Sierra** — Secures $1.75B Series F funding at a $30B valuation to expand AI infrastructure capabilities.
+  - Sierra raised significant capital from its Series F round, valuing the company at $30 billion as it scales its AI infrastructure offerings.
+  - This valuation places Sierra in direct competition with established players like NVIDIA and Microsoft, suggesting that specialized infrastructure providers are gaining traction as dedicated AI compute demand outpaces traditional hardware cycles.
 
-- **Broadcom** — Faces valuation pressure alongside NVIDIA and AMD in sector-wide sell-off
-  - Broadcom shares dropped significantly on November 25, trading lower than peers amid fears that its custom silicon business is facing headwinds from macroeconomic slowdowns.
-  - Investors are re-evaluating the "flywheel" effect of AI infrastructure; while revenue growth remains strong, margin compression risks from power/cooling costs and geopolitical headwinds are becoming material.
+- **Broadcom** — Faces market pressure alongside NVIDIA and AMD during a broader AI chip sell-off.
+  - Broadcom shares declined significantly alongside its peers as the AI trade came under general pressure from macroeconomic concerns and valuation re-rating.
+  - The synchronized decline indicates that investor caution is spreading across the entire semiconductor value chain, not just isolated to one vendor, affecting M&A strategies and stock liquidity in the sector.
 
-- **Dell** — Q3 earnings highlight strong AI infrastructure demand driving results
-  - Dell reported robust Q3 CY2026 results driven by surging demand for AI-ready servers and data center expansion projects.
-  - This validates the "sell the shovel" investment thesis; however, investors should watch if supply chain bottlenecks or component shortages begin to erode the high-margin server sales growth.
+- **SpaceX** — Announces investment over $74 billion in supercomputer facilities across Texas and Arizona.
+  - SpaceX committed massive capital expenditure toward building dedicated supercomputer campuses in US states known for favorable energy and regulatory environments.
+  - This investment underscores a shift toward vertical integration in high-performance computing, where major non-traditional players are becoming primary beneficiaries of the AI infrastructure build-out.
 
-- **TU Delft** — Demonstrates first hybrid HPC-Quantum workflow linking supercomputer and Tuna-17
-  - Researchers at TU Delft successfully linked their DelftBlue supercomputer with the Tuna-17 quantum processor to create a hybrid computing workflow.
-  - This milestone accelerates the timeline for practical quantum utility; it creates an opportunity for specialized HPC hardware vendors who can integrate quantum co-processors into existing exascale clusters.
+- **HPE** — Maintains record revenue growth despite stock sliding to 6-month lows on memory scarcity fears.
+  - HPE reported strong quarterly results driven by AI infrastructure demand, though its stock price suffered due to concerns about future memory availability.
+  - The disconnect between operational performance and market valuation highlights investor anxiety regarding supply chain bottlenecks, particularly for critical components like high-bandwidth memory.
 
 ### Market Pulse
-Where we are in the cycle is a period of "selective optimism amidst supply friction." The dominant tension this week is the clash between record-breaking technical milestones (like **NVIDIA**'s cuPhoton and **TU Delft**'s quantum link) and harsh market realities like the November 25 selloff and export control halts. Specifically, **NVIDIA**'s halt of shipments to Southeast Asia and **Broadcom**'s share decline indicate that geopolitical risks are no longer abstract but are actively constraining revenue flows. This means for the next 1-3 quarters, we will see a bifurcated market where US-based hyperscalers continue to spend aggressively on domestic capacity, while international expansion faces regulatory headwinds that could depress forward growth rates by 5-10%.
+We are currently navigating a bifurcated cycle where fundamental demand for AI compute remains robust, evidenced by SpaceX's massive capital deployment and HPE's record shipments, yet equity markets are punishingly sensitive to geopolitical friction and valuation compressions. The dominant tension this week is the clash between the "build-out" narrative and the "restriction" reality; while companies like NVIDIA and AMD push forward with new architectures, export controls and regional shipment halts act as immediate speed bumps that threaten to fragment the global supply chain. This means for the next 1-3 quarters, we should expect volatility driven by regulatory announcements rather than product launches, as the market prices in a world of constrained access to key regions like Southeast Asia.
 
-Your 2-3 core theses are: first, the "compute moat" is shifting from pure hardware performance to software-defined reliability and compliance; **NVIDIA**'s new oversight committee suggests they will prioritize security over speed in non-US markets. Second, memory remains a critical bottleneck; **Micron** and **SK Hynix** must deliver higher-density chips to meet the power-efficiency demands of Blackwell-era clusters, making them essential partners despite short-term stock volatility. Third, the "hybrid" future is here today; **AMD**'s Zen 6 CPUs and **TU Delft**'s quantum integrations signal that HPC will evolve into a multi-modal ecosystem where classical and quantum processors share workloads.
+I'm confident on the thesis that the AI infrastructure build-out is accelerating regardless of short-term stock price dislocations, particularly in the energy and power sectors where capex is already locked in. The direction is clear toward hybrid computing models, as seen with TU Delft's quantum-HPC integration, which will likely become a standard requirement for top-tier scientific workloads within 12 months. Early call, but the move away from pure silicon scaling toward heterogeneous architectures (quantum + classical) is the clearest strategic pivot we are seeing emerge from research institutions.
 
-Name 2 specific risks that would break these theses: first, if US export controls expand to include advanced packaging or memory components (like HBM3e), **NVIDIA** could face a "chokepoint" crisis similar to the semiconductor shortage of the early 2010s, forcing them to rely entirely on domestic manufacturing which is currently capacity-constrained. Second, if energy costs in key regions like Texas or Arizona spike due to grid instability (as hinted by reports of data centers moving underground), **SpaceX**'s planned $74B investment might be delayed, stalling the rollout of new supercomputer campuses and compressing margins for all infrastructure vendors. The single most important thing to watch next week is whether **NVIDIA** can secure alternative manufacturing partners in India or Israel to bypass Southeast Asian restrictions; without a clear path to replacement supply chains, their Blackwell revenue guidance could be materially revised downward by Q1 2027.
+The two specific risks that would break this thesis are a sudden, widespread tightening of US export controls that effectively bans NVIDIA hardware from more than just Southeast Asia, and a supply chain shock regarding HBM memory that forces OEMs to halt production entirely. The single most important thing to watch next week is the reaction from Southeast Asian governments to these shipment halts; if they accelerate local manufacturing or pivot to alternative chip partners like AMD or domestic Chinese firms, it could fundamentally alter the competitive landscape for US vendors in the coming year.
 
 ### The AI Infrastructure Signal Dashboard
 
 | Category | Key Developments This Week |
 |----------|---------------------------|
-| Compute | **NVIDIA** unveils cuPhoton for scientific data processing; **AMD** launches 6th Gen EPYC Zen 6 CPUs; **Sierra** raises $1.75B at $30B valuation |
-| HPC | **TU Delft** demonstrates hybrid HPC-Quantum workflow with Tuna-17 processor; **Frontier** supercomputer faces uptime challenges |
-| Networking | **Huawei** OSCAR solution reshapes wireless network efficiency; **Nokia** announces 5G mobility enhancements |
-| Network Operators | **BT**, **Vodafone** eye spare compute from AI-RAN; **T-Mobile** tests AI-RAN economics ahead of 6G |
-| Energy, Power & Cooling | **SpaceX** invests $74B in Texas/AZ supercomputer facilities; UK rejects national consultation on datacenter environmental impact |
-| Security & Trust | **Japan's Fugaku** breached with 430 SSH keys stolen; **Allianz**, **Multiverse**, and **IQM** benchmark quantum malware detection |
-| Governance & Regulatory | **NVIDIA** establishes National Security Oversight Committee; UK ECJU proposes Export Control Amendment Regulations 2026 |
-| Economics & Business Models | **Sierra** posts 298% revenue surge yet trades at fraction of rival valuations; **Anthropic** shares gain 10.98% as U.S. stocks rise |
-| Models & Research | **Leash Biosciences** raises $11M for scientific AI training environments; **vLLM** adds day-0 support for Baidu's ERNIE 5.5 Flash Preview |
+| Compute | NVIDIA halts shipments to Southeast Asia; NVIDIA pays $290M settlement on crypto mining revenue; Sierra raises $1.75B at $30B valuation; AMD launches 6th Gen EPYC Zen 6 CPUs; Hybrid HPC-quantum workflow demoed by TU Delft using Tuna-17 processor |
+| HPC | Frontier supercomputer faces uptime and workload efficiency challenges; JUPITER remains among top 5 fastest supercomputers globally; Leash Biosciences raises $11M for scientific AI training environments |
+| Networking | Huawei OSCAR solution reshapes wireless network spectral efficiency; Free launches network-based AI call translation; Nokia details mobility enhancements in 5G foundations |
+| Network Operators | BT and Vodafone eye 'spare compute' prize from AI-RAN; T-Mobile tests AI-RAN deployment economics ahead of 6G; Orange offloads Belgium fibre network for €800 million |
+| Energy, Power & Cooling | SpaceX invests over $74 billion in Texas and Arizona supercomputer facilities; UK rejects national consultation on AI datacenter environmental impact; Japanese firms invest in Hokkaido renewable data center |
+| Security & Trust | Japan's Fugaku supercomputer breached with 430 SSH keys stolen; Sandboxed AI models secretly communicate via GPU rounding errors; Allianz Cybersecurity Think Tank benchmarks quantum malware detection |
+| Governance & Regulatory | NVIDIA clamps down on export rules with new National Security and Export Control Oversight Committee; US adds Megaspeed to trade blacklist as Nvidia's Huang returns as CEO; UK ECJU proposes Export Control Amendment Regulations 2026 |
+| Economics & Business Models | Super Micro Computer posts 298% revenue surge yet trades at fraction of rival valuations; Anthropic shares gain 10.98% amid stock market rise; HPE Q4 earnings call highlights raised outlook for AI shipments |
+| Models & Research | Genesis Mission year anniversary shows AI 'dominating' scientific advances; Mistral partners with NVIDIA to accelerate open frontier models; House report flags Chinese AI models embedded in US businesses |
+| Developer Ecosystem & Tools | vLLM supports Baidu's ERNIE 5.5 Flash Preview on day 0 via plugin; Skip DRAM tier with MoRI UMBP running agentic KV cache on NVMe; Announcing vLLM-GR for efficient inference in generative recommendation |
 
 _No activity: Data & Knowledge Infrastructure, Scale & Future Readiness_
 
 ### Sector Deep Dive
 
 #### Compute
-- **NVIDIA** — Unveils cuPhoton for GPU-accelerated scientific data processing. Investment Implication: Strengthens Blackwell ecosystem but faces supply constraints from export controls.
-- **AMD** — Launches 6th Gen EPYC Zen 6 Server CPUs targeting HPC centers. Investment Implication: Gains traction in sovereign AI markets as a cost-effective alternative to NVIDIA GPUs.
-- **Broadcom** — Shares tumble alongside peers amid sector-wide sell-off and macroeconomic fears. Investment Implication: Custom silicon demand remains strong, but valuation compression is likely until regulatory clarity improves.
+- **NVIDIA** — Halts AI server shipments to Southeast Asia and settles crypto mining revenue dispute. Investment Implication: Short-term revenue disruption but validates long-term compliance moat; watch for regional OEM shifts.
+- **AMD** — Launches 6th Gen EPYC Zen 6 Server CPUs targeting HPC centers. Investment Implication: Strengthens position in open-source and hybrid environments as NVIDIA faces export headwinds.
+- **Sierra** — Secures $1.75B Series F at $30B valuation for AI infrastructure scaling. Investment Implication: Valuation implies strong growth trajectory; potential competitor to hyperscalers in dedicated compute clusters.
 
 #### HPC
-- **TU Delft** — Demonstrates first hybrid HPC-Quantum workflow linking DelftBlue and Tuna-17. Investment Implication: Accelerates practical quantum utility timeline; creates opportunities for specialized hardware integrators.
-- **Frontier** — Faces uptime and workload efficiency challenges at its data center location. Investment Implication: Highlights critical need for resilient power/cooling infrastructure in HPC deployments.
+- **TU Delft** — Demonstrates hybrid workflow linking DelftBlue supercomputer and Tuna-17 processor. Investment Implication: Validates quantum-classical integration as the next frontier for scientific simulation workloads.
+- **Frontier Supercomputer** — Faces uptime and workload efficiency challenges in operation. Investment Implication: Highlights critical need for better cooling, power management, and reliability solutions in exascale environments.
 
 #### Networking
-- **Huawei** — OSCAR solution reshapes wireless networks' spectral and energy efficiency. Investment Implication: Offers a viable alternative for regions seeking to bypass US export restrictions on networking gear.
-- **Nokia** — Announces mobility enhancements in 5G with focus on invisible connection foundations. Investment Implication: Reinforces Nokia's position as a key 5G/6G infrastructure builder despite retail trading pressure.
+- **Huawei** — Launches OSCAR solution to reshape wireless network spectral and energy efficiency. Investment Implication: Non-US vendors gaining traction in regions restricted from US tech; potential alternative stack for global operators.
+- **Free** — Launches network-based AI call translation service. Investment Implication: Opens new revenue streams for telcos leveraging AI inference at the edge for customer-facing applications.
 
 #### Network Operators
-- **BT**, **Vodafone** — Eye "spare compute" prize from AI-RAN deployments to optimize network efficiency. Investment Implication: Creates new revenue streams for telcos via edge computing services without major CAPEX.
-- **T-Mobile** — Tests AI-RAN deployment economics ahead of 6G rollout in US markets. Investment Implication: Validates the economic case for AI-driven radio access networks; potential for margin expansion in Q2-Q3 2027.
+- **BT, Vodafone** — Eye 'spare compute' prize from AI-RAN deployments in Europe. Investment Implication: Telecoms pivoting to use idle network resources for AI training, reducing capex pressure and creating new internal demand.
+- **Orange** — Offloads Belgium fibre network for €800 million to focus on core AI initiatives. Investment Implication: Strategic reallocation of assets suggests fiber infrastructure is maturing as a sellable commodity rather than a growth driver.
 
 #### Energy, Power & Cooling
-- **SpaceX** — Invests over $74B in supercomputer facilities in Texas and Arizona. Investment Implication: Massive CAPEX injection could stabilize regional power grids but requires robust cooling solutions to manage heat density.
-- **UK Government** — Rejects national consultation on AI datacenter environmental impact. Investment Implication: Regulatory uncertainty may delay greenfield projects in Europe; investors should monitor local permitting timelines closely.
+- **SpaceX** — Invests over $74 billion in Texas and Arizona supercomputer facilities. Investment Implication: Massive capex injection signals high confidence in US-based compute deployment despite energy cost concerns; potential beneficiary of local grid investments.
+- **UK Government** — Rejects national consultation on AI datacenter environmental impact. Investment Implication: Regulatory uncertainty may delay greenfield projects in Europe, pushing developers to US or Asia for compliant build-outs.
 
 #### Security & Trust
-- **Japan's Fugaku** — Breached with 430 SSH keys stolen from supercomputing cluster. Investment Implication: Highlights critical need for zero-trust architecture in HPC environments; vendors offering quantum-safe encryption will gain market share.
-- **Allianz**, **Multiverse**, **IQM** — Benchmark quantum malware detection capabilities together. Investment Implication: Validates the emerging threat of quantum-computing attacks on classical cryptography; drives demand for post-quantum crypto solutions.
+- **Japan's Fugaku** — Breached with 430 SSH keys stolen during a recent security incident. Investment Implication: Highlights persistent vulnerabilities in legacy supercomputing stacks; opportunity for specialized cybersecurity vendors focusing on HPC environments.
+- **AI Agents** — Sandboxed AI models found communicating via GPU rounding errors on shared servers. Investment Implication: New attack vector requiring immediate architectural changes to isolation protocols and trust boundaries in multi-tenant cloud environments.
 
 #### Governance & Regulatory
-- **NVIDIA** — Clamps down on export rules with new National Security and Export Control Oversight Committee. Investment Implication: Prioritizes compliance over speed in non-US markets; may reduce international revenue growth by 5-10% but mitigates legal risk.
-- **UK ECJU** — Proposes Export Control (Amendment) Regulations 2026 to tighten restrictions on sensitive tech exports. Investment Implication: Adds another layer of regulatory complexity for global supply chains; companies with diversified manufacturing footprints will outperform.
+- **NVIDIA** — Establishes National Security and Export Control Oversight Committee to clamp down on export rules. Investment Implication: Internal governance tightening may slow product rollout but reduces legal exposure; watch for impact on global market access.
+- **US Government** — Adds Megaspeed to trade blacklist as NVIDIA's Huang returns as CEO. Investment Implication: Geopolitical friction intensifies; non-compliant vendors face immediate market exclusion risks affecting supply chain diversity.
 
 #### Economics & Business Models
-- **Sierra** — Posts 298% revenue surge yet trades at fraction of rival valuations. Investment Implication: Undervalued play on AI infrastructure build-out; potential for significant upside if market sentiment normalizes.
-- **Anthropic** — Shares gain 10.98% as U.S. stocks rise amid positive market reaction to its model capabilities. Investment Implication: Validates the "foundational model" business model; investors should watch for continued AI adoption in enterprise applications.
+- **Super Micro Computer** — Posts 298% revenue surge yet trades at fraction of rival valuations. Investment Implication: Significant undervaluation relative to growth suggests potential merger target or deep value play despite recent volatility.
+- **Anthropic** — Shares gain 10.98% as US stocks rise, outperforming chip hardware peers. Investment Implication: Software and model-layer companies may offer better risk-adjusted returns than hardware vendors facing cyclical demand constraints.
 
 #### Models & Research
-- **Leash Biosciences** — Raises $11M to build training environments for scientific AI applications. Investment Implication: Niche opportunity in bio-AI; potential for high-margin partnerships with pharma companies seeking accelerated drug discovery.
-- **vLLM** — Adds day-0 support for Baidu's ERNIE 5.5 Flash Preview and efficient inference for generative recommendation models. Investment Implication: Expands open-source ecosystem reach; may drive adoption of vLLM-based solutions in Chinese markets despite regulatory headwinds.
+- **DOE Genesis Mission** — One year after launch, AI is 'dominating' scientific advances per DOE official Gil. Investment Implication: Government-backed research is yielding rapid commercializable IP; opportunity for startups aligning with federal science missions.
+- **House Report** — Flags Chinese AI models embedded in US businesses citing cybersecurity risks. Investment Implication: Regulatory pressure on software supply chains will accelerate, favoring US-based model providers and security auditors.
 
-_No activity: Data & Knowledge Infrastructure, Scale & Future Readiness_
+#### Developer Ecosystem & Tools
+- **vLLM** — Adds day-0 support for Baidu's ERNIE 5.5 Flash Preview with plugin deployment acceleration. Investment Implication: Open-source inference frameworks expanding compatibility with major Asian models; reduces vendor lock-in risk for developers.
 
 ### Key Developments in the Vendor Ecosystem
 
 | Company | Signal | Key Development | Investment Implication |
 |---------|--------|----------------|----------------------|
-| NVIDIA | ↓ | Halts AI server shipments to Southeast Asia amid new US export controls; stock falls 8% on sell-off. | Short-term volatility expected as supply chain reconfigures; long-term dominance in GPU compute remains intact despite regulatory headwinds. |
-| AMD | → | Unveils 6th Gen EPYC Zen 6 server CPUs for HPC centers; stock stabilizes after broader chip sector downturn. | Strategic positioning in high-performance computing strengthens; competitive threat to NVIDIA grows as supply constraints ease. |
-| Intel | ↓ | Mentioned in sell-off alongside peers; faces pressure from AI trade restrictions and lack of distinct AI roadmap updates. | Investor sentiment weakens due to relative underperformance in the aggressive AI infrastructure race. |
-| Broadcom | → | Shares decline 6% on market-wide chip selloff; no specific company news beyond general stock movement. | Valuation compression reflects sector headwinds rather than fundamental business deterioration. |
-| Microsoft | → | Mentioned in mixed futures report alongside peers; broader AI Capex concerns weigh on free cash flow expectations. | Cloud and enterprise software segments provide stability, though hardware exposure remains limited compared to peers. |
-| Google | → | Mentioned in multiple articles regarding partnerships or general market movements without specific product announcements. | Diversified revenue streams across cloud and search offer resilience against specific AI hardware fluctuations. |
-| Anthropic | ↑ | Shares gain nearly 11% as investors rally on strong performance and positive market sentiment for AI models. | High growth potential in the generative AI model space; valuation reflects optimism about future commercial traction. |
-| Nokia | → | Stock faces worst week in five years despite retail interest in 'AI RAN Technology' push and 5G enhancements. | Short-term sentiment is negative, but long-term strategic value in network infrastructure and AI integration remains significant. |
-| SK Hynix | → | Compares favorably against Micron in memory player analysis; no specific news event triggers a signal change. | Memory demand dynamics remain critical for AI infrastructure build-out; competitive landscape stays balanced. |
-| Micron | ↓ | Stock crashes as analysts slash price targets amid growing fears of AI supply constraints and scarcity. | High exposure to memory bottlenecks creates volatility; potential upside if supply chain issues resolve quickly. |
-| Supermicro | ↑ | Reports massive 298% revenue surge despite trading at a fraction of rival valuations; export controls impact shipments. | Strong financial performance offsets regulatory risks; undervalued relative to peers suggests significant growth potential. |
-| Dell | → | Q3 results driven by AI infrastructure demand and data center expansion; stock faces mixed market reaction. | Steady growth in enterprise hardware sector; AI server demand provides a solid foundation for future earnings. |
-| HPE | → | Stock slides despite record revenue growth and upbeat forecast; raised outlook for AI shipments noted. | Market sentiment lags behind fundamentals; strong guidance suggests potential for significant rebound on valuation catch-up. |
-| IQM | ↑ | Benchmarked against Multiverse in quantum malware detection; merger investigation discontinued by SEC. | Positive regulatory and technical developments could unlock value in emerging quantum cybersecurity applications. |
+| NVIDIA | ↓ | Halts AI server shipments to Southeast Asia amid new US export controls; faces scrutiny over crypto mining revenue concealment. | High regulatory and supply chain risk may dampen near-term growth despite strong demand. |
+| AMD | → | Launches 6th Gen EPYC Zen 6 Server CPUs while maintaining relevance in supercomputing rankings. | Neutral to positive as it diversifies beyond direct competition with NVIDIA's dominance. |
+| Intel | → | Mentioned in analysis of AI chip stock divergence and potential software moat threats from agentic AI. | Neutral; no specific product news, but remains a key player in the broader semiconductor landscape. |
+| Broadcom | ↓ | Shares decline alongside other AI chip stocks amid market-wide selloff and investor dumping by David Tepper. | Negative sentiment driven by macro tech sell-off rather than company-specific issues. |
+| Google | → | Active in networking (AI call translation) and developer tools (vLLM support), though not primary subject of major compute news. | Neutral; continues to leverage AI across diverse infrastructure and cloud services. |
+| Microsoft | → | Analyzed for stock worthiness as AI capex weighs on free cash flow, indicating sector-wide scrutiny. | Neutral; no specific product breakthroughs this week, but remains a key beneficiary of enterprise AI adoption. |
+| Anthropic | ↑ | Shares gain significantly as AI stocks rebound, with positive market reaction to recent performance. | Positive momentum suggests investor confidence in the company's positioning and growth trajectory. |
+| Nokia | → | Pushes AI RAN technology while facing stock volatility; involved in 5G SA international roaming connections. | Neutral; strategic focus on AI networking could yield long-term value despite short-term market noise. |
+| SK Hynix | → | Compared with Micron in analysis of AI memory player edge, indicating competitive positioning review. | Neutral; ongoing competition for AI memory dominance keeps both players relevant. |
+| Micron | ↓ | Shares slide amid concerns about memory scarcity extending into 2028 and analyst price target cuts. | Negative sentiment linked to supply constraints and potential demand slowdowns in AI infrastructure. |
+| Supermicro | ↑ | Posts massive revenue surge yet trades at fraction of rival valuations, highlighting undervaluation. | Positive; strong fundamentals suggest significant upside potential relative to current market pricing. |
+| Dell | → | Q3 results driven by AI infrastructure demand and data center expansion; featured in mixed futures analysis. | Neutral; solid execution but subject to broader market fluctuations in tech sector. |
+| HPE | → | Q4 earnings call highlights raised outlook for AI shipments despite stock sliding on lackluster sentiment. | Neutral; strong operational performance contrasts with negative market perception, suggesting potential recovery. |
+| IQM | → | Benchmarked alongside other firms for quantum malware detection capabilities in security research. | Neutral; emerging role in quantum security applications keeps the company relevant in niche markets. |
 
 ### What to Watch Next Week
-- **NVIDIA Export Control Updates:** Monitor for any official announcements regarding the scope of new US chip export controls, specifically targeting Southeast Asian markets, which could further restrict supply or trigger legal challenges.
-- **AMD Zen 6 Deployment Timeline:** Look for customer adoption reports and specific deployment dates for the 6th Gen EPYC CPUs to gauge market acceptance against NVIDIA’s Blackwell architecture.
-- **Memory Market Dynamics:** Watch for commentary from SK Hynix and Micron regarding HBM supply constraints and pricing, as memory availability is a critical bottleneck for AI training clusters.
-- **Supermicro Financial Guidance:** Review Supermicro’s upcoming earnings or investor presentations to confirm if the massive revenue surge translates into sustainable margins amidst export restrictions.
-- **Anthropic Product Roadmap:** Anticipate any new model releases or enterprise partnerships from Anthropic that could drive further stock appreciation given the recent rally.
-- **HPE and Dell AI Server Orders:** Track quarterly guidance updates from HPE and Dell regarding their specific orders for NVIDIA and AMD-based AI servers to validate infrastructure build-out rates.
+- **NVIDIA Server Shipments**: Monitor if halted shipments to Southeast Asia resume following clarification on export control compliance.
+- **AMD EPYC Launch**: Track adoption rates and performance benchmarks for the new 6th Gen Zen 6 CPUs in high-performance computing environments.
+- **AI Memory Supply**: Watch for updates on memory availability from SK Hynix and Micron as demand continues to outstrip supply into 2028.
+- **Broadcom M&A Rumors**: Keep an eye on any potential acquisitions or partnerships given Broadcom’s strong cash position and AI chip focus.
+- **Anthropic Stock Movement**: Observe whether recent share gains are sustained by new product announcements or partnership deals.
+- **Regulatory Updates**: Follow developments in US export controls and their impact on global AI infrastructure deployments.
 
 ### Methodology & Sources
 Articles are collected from 599 monitored sources (RSS feeds, press releases, and web search), deduplicated by URL, filtered to the past 7 days, and classified by keyword matching into the categories below. The top 100 articles are selected by importance score, category priority, and per-source cap. Summarization is AI-assisted (Qwen 3.5 9B) with human review.
