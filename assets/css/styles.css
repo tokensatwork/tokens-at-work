@@ -1,15 +1,13 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 2.3 (2026-11-29)
+   Version: 2.4 (2026-11-29)
 
    Changelog:
-     v2.3  2026-11-29  Added .card-logo for report/episode/archive
-                       thumbnail logos. Removed .visual-grid, .visual-core,
-                       .signal-a, .signal-b (hero grid replaced by image).
+     v2.4  2026-11-29  Hero visual: removed fixed height + overflow:hidden
+                       (image no longer truncated). Card logo doubled to 96px.
+     v2.3  2026-11-29  Added .card-logo, removed dead hero grid CSS.
      v2.2  2026-11-29  Added .archive-entry, .archive-row-top, .archive-title,
                        .archive-summary for archive page with descriptions.
-                       Split .archive-row from .episode-row (archive row now
-                       lives in v2.2 block with different layout).
      v2.1  2026-11-29  Added .card-title-link, .card-arrow. Compact badge
                        layout for topic page metrics.
      v2.0  2026-11-27  Added .report-metrics, .expanding, .platform-links,
@@ -230,19 +228,16 @@ a:hover { color: var(--accent); }
   color: #dce4e7;
 }
 
-/* v2.3: Hero visual now holds a single image (grid removed) */
+/* v2.4: Hero visual — auto height, no truncation */
 .hero-visual {
-  height: 320px;
   display: grid;
   place-items: center;
-  overflow: hidden;
   border: 1px solid var(--line);
   background: var(--surface);
 }
 .hero-visual img {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
 }
 
 .site-footer {
@@ -416,10 +411,10 @@ a:hover { color: var(--accent); }
   max-width: 680px;
 }
 
-/* --- v2.3: Card logo thumbnail (report/episode/archive) --- */
+/* --- v2.4: Card logo thumbnail (doubled to 96px) --- */
 .card-logo {
-  width: 48px;
-  height: 48px;
+  width: 96px;
+  height: 96px;
   object-fit: cover;
   border-radius: 4px;
   border: 1px solid var(--line);
@@ -441,7 +436,6 @@ a:hover { color: var(--accent); }
 @media (max-width: 720px) {
   .container { width: calc(100% - 32px); }
   .hero { grid-template-columns: 1fr; padding-block: 45px; }
-  .hero-visual { height: 260px; }
   .primary-nav { gap: 10px; flex-wrap: wrap; }
   .primary-nav a { font-size: 10px; }
   .mission-content,
@@ -455,6 +449,7 @@ a:hover { color: var(--accent); }
   .footer-main { align-items: flex-start; flex-direction: column; }
   .section { padding-block: 48px; }
   .card-arrow { width: 1.75rem; height: 1.75rem; font-size: 1.2rem; }
+  .card-logo { width: 64px; height: 64px; }
   .archive-row-top { gap: 8px; }
   .archive-title { font-size: 13px; }
   .archive-summary { max-width: 100%; }
