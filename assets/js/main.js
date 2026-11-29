@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.12 (2026-11-29)
+// Version: 2.13 (2026-11-29)
 //
 // Changelog:
+//   v2.13 2026-11-29 Archive entries: wrapped row-top + summary in
+//                    .archive-content div for proper alignment.
 //   v2.12 2026-11-29 Added Spotify + Amazon platform links on podcast
 //                    and topic pages (replaces "Listen ↗" when player
 //                    is inline).
@@ -193,13 +195,15 @@ document.addEventListener('DOMContentLoaded', async () => {
               `<div class="archive-entry">
                 <a class="archive-row" href="${escapeHtml(siteUrl(r.url))}">
                   ${logoImg(r.logo)}
-                  <span class="archive-row-top">
-                    <span class="topic-tag ${tagClass(r.topic)}">${escapeHtml(topicName(r.topic))}</span>
-                    <span class="archive-title">${escapeHtml(r.title)}</span>
-                  </span>
+                  <div class="archive-content">
+                    <span class="archive-row-top">
+                      <span class="topic-tag ${tagClass(r.topic)}">${escapeHtml(topicName(r.topic))}</span>
+                      <span class="archive-title">${escapeHtml(r.title)}</span>
+                    </span>
+                    ${r.summary ? `<p class="archive-summary">${escapeHtml(r.summary)}</p>` : ''}
+                  </div>
                   <span class="card-arrow" aria-hidden="true">↗</span>
                 </a>
-                ${r.summary ? `<p class="archive-summary">${escapeHtml(r.summary)}</p>` : ''}
               </div>`
             ).join('')}</div>`
           ).join('')}</section>`
