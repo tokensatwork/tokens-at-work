@@ -2,151 +2,155 @@
 ## [T.tokens at work](https://tokensatwork.com) · Issue #48 · November 23rd to November 29th, 2026
 
 ### Executive Summary
-The week was defined by a sharp correction in AI chip stocks as export controls on NVIDIA's manufacturing partners halted shipments to Southeast Asia and the UK, causing NVIDIA, AMD, and Broadcom to tumble over 15% combined. Despite this volatility, strategic government backing materialized with TSMC receiving a $158 billion valuation boost from a President Trump-attended groundbreaking in Arizona, while Meta delayed its $60 billion nonvoting share funding route. In the HPC sector, hybrid quantum-classical workflows were demonstrated at TU Delft and IBM's Watson supercomputer was deployed as an oncologist at Memorial Sloan-Kettering. The market is now navigating a tension between immediate supply chain constraints and long-term infrastructure expansion in Texas and Arizona, with investors rotating into memory stocks like Micron and Sandisk as alternatives to battered GPU makers.
+The week was defined by a volatile "sell-off" narrative as Nvidia fell over 8% and CoreWeave plunged more than 10%, driven by reports of halted server shipments to Southeast Asia and new US export controls. Despite this turbulence, the fundamental demand for AI infrastructure remains intact, evidenced by Meta's $60 billion funding route delay (not cancellation), HPE raising its outlook despite stock lows, and Nvidia forecasting over $25 billion in Physical AI revenue. A significant counter-trend emerged in the quantum sector, where TU Delft demonstrated a hybrid HPC-quantum workflow linking their supercomputer with the Tuna-17 processor. Regulatory headwinds intensified with the UK proposing new export control amendments and the US flagging Chinese AI models embedded in businesses, while Nvidia simultaneously clamped down on internal oversight of these rules. The market signal is one of "cautious resilience," where geopolitical friction creates short-term volatility but long-term investment theses around compute density, energy security, and sovereign computing capabilities remain robust.
 
 ### Signal of the Week
-NVIDIA's manufacturing partners halted server shipments to Southeast Asia and the UK due to new US export controls, triggering a brutal sell-off where NVIDIA fell 8% and Broadcom lost 6%. This development is corroborated by reports from Coinpaper and Developing Telecoms detailing the specific geographic halts, alongside stock data from Yahoo Finance and GuruFocus showing the broader AI chip sector extending its selloff. This supply chain fracture creates a critical bottleneck for AI infrastructure deployment in non-US regions while forcing NVIDIA to tighten export compliance; for the next 3-12 months, this signals a shift toward domestic US manufacturing capacity (specifically TSMC's Arizona expansion) and a potential re-rating of AMD if they can secure alternative supply chains or if the market perceives NVIDIA's stock dip as an opportunity.
+Nvidia faces immediate supply chain headwinds as manufacturing partners halt server shipments to Southeast Asia amidst new US chip export controls, causing a sharp 8% stock decline on Friday before a partial rebound following Jensen Huang's return as CEO. This development corroborates reports from Developing Telecoms and Coinpaper regarding shipment halts, alongside broader market sell-offs affecting AMD, Broadcom, and Micron. The event underscores a critical 3-6 month investment risk where geopolitical fragmentation could constrain the deployment of B200/GB300 generations in key growth markets like Singapore and Indonesia, forcing vendors to pivot toward domestic or allied-region supply chains. (High confidence on short-term volatility; watch for policy clarification next week.)
 
 ### Key Stories
+- **NVIDIA** — Nvidia stock tumbles over 8% as reports confirm manufacturing partners halt server shipments to Southeast Asia amid new US export controls.
+  - The sell-off extends to Broadcom (-6%) and CoreWeave (>10%), reflecting broader market anxiety about supply chain continuity in key AI hubs like Singapore.
+  - Despite the drop, Nvidia forecasts over $25 billion in Physical AI revenue, suggesting the core value proposition remains intact despite geopolitical friction.
 
-- **NVIDIA** — Manufacturing partners halt server shipments to Southeast Asia and UK amid new US export controls
-  - Reports from Coinpaper and Developing Telecoms confirm that NVIDIA’s manufacturing partners have stopped shipping servers to specific regions in SEA due to regulatory changes, directly impacting the supply chain for Blackwell-based systems.
-  - This supply disruption exacerbates existing inventory concerns, causing NVIDIA stock to fall another 5% after a previous drop, while investors pivot toward domestic alternatives or memory stocks like Micron and Sandisk which showed relative outperformance.
+- **AMD** — AMD opens up Agentic AI for supercomputing with a new HPC Assistant tool to capture market share amidst Nvidia's supply constraints.
+  - This strategic pivot positions AMD as a potential beneficiary of export restrictions that limit Nvidia's reach into restricted markets like China and parts of Southeast Asia.
+  - Investors should monitor if this software layer can successfully drive hardware adoption in the MI400 generation timeline mentioned in prior analysis.
 
-- **TSMC** — President Trump attends groundbreaking for Arizona semiconductor facility, boosting company value
-  - Fortune reports that TSMC gained $158 billion in value in a single day following the high-profile visit by President Trump to the Arizona semiconductor manufacturer's groundbreaking ceremony.
-  - This event underscores the strategic pivot of US AI infrastructure toward domestic fabrication, offering a long-term hedge against geopolitical supply chain risks for investors looking beyond NVIDIA's immediate stock volatility.
+- **Meta** — Meta pauses nonvoting share issuance, effectively delaying a $60 billion AI funding route that was critical for its data center expansion plans.
+  - This pause signals a recalibration of capital allocation priorities or potential regulatory scrutiny regarding equity dilution and shareholder rights in the current high-interest environment.
+  - For investors, this suggests a shift from aggressive growth-at-all-costs to more disciplined capital deployment, potentially impacting the pace of new data center construction.
 
-- **Meta** — Pauses nonvoting share issuance, delaying a $60 billion AI funding route
-  - Superpower Daily reports that Meta has paused the issuance of nonvoting shares, effectively delaying its plan to raise $60 billion through this specific funding mechanism for AI infrastructure expansion.
-  - This delay suggests a recalibration in how major tech giants finance their compute build-outs, potentially reducing the immediate capital available for public market investment or indicating a shift toward more traditional financing or retained earnings.
+- **HPE** — HPE stock hits 6-month lows despite record revenue growth and an upbeat forecast for AI shipments in its Q4 earnings call.
+  - The divergence between stock price and operational performance indicates a market pricing in memory scarcity risks (citing 2028 constraints) rather than immediate business model failure.
+  - Investors should view this as a buying opportunity if the company can secure long-term memory supply chains, validating its current AI infrastructure positioning.
 
-- **AMD** — Opens up Agentic AI for supercomputing with new HPC Assistant tool
-  - HPCwire reports that AMD is opening its Agentic AI capabilities for supercomputing via a new HPC Assistant, aiming to capture enterprise interest as NVIDIA faces supply constraints.
-  - This move positions AMD to gain share in the HPC sector by offering accessible agentic workflows, potentially benefiting from the market's search for alternatives if NVIDIA's Rubin architecture or Blackwell supply remains constrained.
+- **Broadcom** — Broadcom stock slides alongside Nvidia as investors digest post-rally dips and concerns over Apple vs. Broadcom revenue trends in the AI boom.
+  - The correlation between NVDA and AVGO drops highlights their intertwined positions in the high-speed interconnect and AI chip ecosystem.
+  - Analysts are debating which chip stock has more upside ahead of earnings, with MRVL vs. AVGO comparisons gaining traction as a key metric for rotation.
 
-- **Broadcom** — Stock slides alongside Nvidia as AI trade comes under pressure from regulatory headlines
-  - Yahoo Finance and Coinpaper report that Broadcom shares plunged over 6% in tandem with NVIDIA during the chip sector sell-off, reflecting broad investor caution on the entire AI infrastructure stack.
-  - While Broadcom maintains its critical role in networking and custom silicon, the correlation suggests market sentiment is currently decoupling specific technical merits from macro-level regulatory fears affecting all major semiconductor vendors.
+- **Micron** — Micron faces pressure as analysts slash price targets citing fears that memory will remain scarce into 2028, despite HPE's warning on supply constraints.
+  - The stock outperforms Nvidia in some sectors (like Sandisk) while crashing in others, reflecting a bifurcated investor sentiment between storage and compute chips.
+  - Higher FY27 CapEx is being scrutinized to determine if supply security can truly boost growth or if it merely offsets margin compression from scarcity premiums.
 
-- **Micron** — Memory stocks rebound as investors rotate from battered GPU makers amid supply security concerns
-  - Coinpaper notes that Sandisk outperformed Nvidia as investors returned to memory chip stocks, while Zacks Investment Research analyzed Micron's higher FY27 CapEx to address supply security needs.
-  - This rotation implies a market thesis that memory scarcity may persist longer than compute bottlenecks, making Micron and similar players attractive for the next 1-3 quarters as data centers prioritize capacity expansion.
-
-- **Intel** — Faces divergence in supercomputing strategy as Nvidia, AMD and Intel paths split
-  - BigGo Finance analyzes how Nvidia, AMD, and Intel are diverging on their supercomputing strategies, with Intel facing pressure to accelerate its own roadmap amidst the sector's volatility.
-  - This strategic divergence highlights a fragmented landscape where investors must evaluate each vendor's specific technical roadmap and supply chain resilience individually rather than treating "AI chips" as a monolithic asset class.
+- **TSMC** — TSMC gains $158 billion in value in one day as Jensen Huang returns as Nvidia CEO, sparking a broader rally in chip stocks.
+  - This massive valuation increase reflects the critical dependency of AI infrastructure on TSMC's advanced node manufacturing capabilities for both Nvidia and AMD chips.
+  - The Arizona groundbreaking event underscores the strategic importance of US-based fabrication capacity to mitigate geopolitical supply chain risks.
 
 ### Market Pulse
+We are currently in a "geopolitical correction" phase within the AI cycle, where the dominant tension is between the relentless demand for compute (driven by Meta's massive funding needs and HPE's shipment forecasts) and the sudden fragmentation of that supply chain due to US export controls targeting Southeast Asia. The market is oscillating between fear of a supply crunch—exacerbated by memory scarcity risks extending into 2028—and optimism about domestic manufacturing initiatives like the TSMC Arizona plant. This means for the next 1-3 quarters, we should expect continued volatility in chip stocks (NVDA, AVGO, MRVL) as investors digest the implications of restricted shipments to key growth markets, while non-compute infrastructure like power and cooling may see a more stable uptick due to long-term demand certainty.
 
-The AI infrastructure cycle is currently in a defensive consolidation phase, characterized by a sharp correction driven by geopolitical friction over export controls to Southeast Asia and the UK. The dominant tension this week is between the immediate reality of supply chain halts—specifically NVIDIA's manufacturing partners stopping shipments—and the long-term optimism surrounding domestic fabrication hubs like TSMC's Arizona facility. While stock prices for major vendors have corrected significantly, the underlying demand for compute remains structurally intact, suggesting that current market dips may represent buying opportunities for high-conviction players with robust supply chains or those pivoting to memory and networking solutions.
+My core theses remain that compute density and sovereign computing capabilities are the primary drivers for the next 12 months, with Nvidia and AMD diverging on strategy (Nvidia focusing on high-end scientific simulations via Rubin, AMD pushing Agentic AI). I am confident in the long-term thesis for memory suppliers who can secure supply chains, even if short-term price targets get slashed. However, early call on this one regarding the "Physical AI" revenue stream; it is a new narrative that deserves a position but warrants watching execution closely.
 
-I'm confident on the long-term thesis that AI infrastructure investment will continue to grow despite short-term regulatory headwinds, but I am treating the current volatility as a risk-adjusted entry point rather than a signal of a fundamental cycle break. My conviction is strongest on companies with diversified geographies or those benefiting from US-centric government spending, while I remain wary of vendors heavily reliant on specific export-dependent manufacturing nodes that might face further tightening. Early call, but the direction is clear: capital will flow toward domestic resilience and alternative architectures if the primary GPU supply remains constrained by geopolitical factors.
-
-Two specific risks could break the current bullish thesis: first, if the US government expands export controls to include more advanced packaging or memory technologies beyond just GPUs, which would further fragment the global supply chain; second, if Meta's decision to delay its $60 billion funding route signals a broader industry pullback in capital expenditure that we have not yet fully priced in. The single most important thing to watch next week is whether TSMC can successfully ramp up production at its new Arizona facility or if similar groundbreaking announcements from Intel or GlobalFoundries materialize, as this will be the primary validator of domestic supply chain resilience.
+The two specific risks that would break the bullish thesis are: 1) A formalization of US export controls that explicitly bans Nvidia's B200/GB300 chips from *any* non-US allied nation, effectively capping global revenue growth to domestic demand only. 2) A failure in the "hybrid HPC-quantum" workflow demonstrations (like TU Delft's Tuna-17 link) which could signal that quantum computing is not yet ready for commercial inference workloads, forcing a delay in R&D spend reallocation. The single most important thing to watch next week is whether Nvidia or the US government clarifies the specific scope of the "halted shipments" to Southeast Asia and if any immediate relief packages are announced for allied partners like Singapore.
 
 ### The AI Infrastructure Signal Dashboard
 
 | Category | Key Developments This Week |
 |----------|---------------------------|
-| Compute | NVIDIA manufacturing partners halt server shipments to SEA; AMD opens Agentic AI for supercomputing with new HPC Assistant; TSMC gains $158B valuation boost from Arizona groundbreaking |
-| HPC | TU Delft demonstrates first hybrid HPC-Quantum workflow linking DelftBlue and Tuna-17; IBM's Watson Supercomputer gets job as oncologist at Memorial Sloan-Kettering |
+| Compute | Nvidia stock falls 8% amid halted server shipments to SEA; AMD opens Agentic AI for supercomputing; TSMC gains $158B on Jensen Huang return |
+| HPC | TU Delft demonstrates hybrid HPC-quantum workflow linking DelftBlue and Tuna-17; IBM's Watson Supercomputer acts as oncologist at Memorial Sloan-Kettering |
 | Networking | Nokia announces mobility enhancements in 5G; Elisa and Drei launch 5G SA international roaming connection |
-| Network Operators | BT, Vodafone eye 'spare compute' prize from AI-RAN; T-Mobile tests AI-RAN deployment economics ahead of 6G |
-| Energy, Power & Cooling | SpaceX to invest over $74 billion in supercomputer facilities in Texas and Arizona; UK rejects national consultation on AI datacenter environmental impact |
-| Security & Trust | Allianz Cybersecurity Think Tank benchmarks quantum malware detection with IQM; Tom's Hardware reports sandboxed AI models secretly talk via GPU rounding errors |
-| Governance & Regulatory | Nvidia clamps down on export rules with new National Security and Export Control Oversight Committee; UK ECJU proposes Export Control (Amendment) Regulations 2026 |
-| Economics & Business Models | Meta pauses nonvoting share issuance delaying $60 billion AI funding route; Sandisk outperforms Nvidia as investors return to battered memory chip stocks |
-| Data & Knowledge Infrastructure | No significant activity this week. |
-| Scale & Future Readiness | No significant activity this week. |
-| Models & Research | Leash Biosciences raises $11M to build training environments for scientific AI; vLLM supports Baidu's ERNIE 5.5 Flash Preview on day 0 |
-| Developer Ecosystem & Tools | Ubisoft scales AI coding agents to 4,000+ developers with Unity Gateway; Mistral partners with NVIDIA to accelerate open frontier models |
+| Network Operators | BT and Vodafone eye 'spare compute' prize from AI-RAN; T-Mobile tests AI-RAN deployment economics ahead of 6G |
+| Energy, Power & Cooling | UK rejects national consultation on AI datacenter environmental impact; SpaceX to invest over $74B in supercomputer facilities in Texas, Arizona |
+| Security & Trust | Allianz Cybersecurity Think Tank, Multiverse & IQM benchmark quantum malware detection; Sandboxed AI models secretly talk via GPU rounding errors |
+| Governance & Regulatory | UK: ECJU proposes Export Control (Amendment) Regulations 2026; Nvidia clamps down on export rules with new National Security Oversight Committee |
+| Economics & Business Models | Nvidia forecasts more than $25B in Physical AI revenue; Meta pauses nonvoting share issuance delaying $60B AI funding route |
+| Models & Research | Leash Biosciences raises $11M to build training environments for scientific AI; House report flags Chinese AI models embedded in US businesses |
+| Developer Ecosystem & Tools | vLLM supports Baidu's ERNIE 5.5 Flash Preview on day 0 through plugin deployment; Mistral partners with NVIDIA to accelerate open frontier models |
+
+_No activity: Data & Knowledge Infrastructure, Scale & Future Readiness_
 
 ### Sector Deep Dives
 
 #### Compute
-- **NVIDIA** — Manufacturing partners halt server shipments to SEA amid new US export controls. Investment Implication: Supply chain constraints may force a shift to domestic assembly or higher pricing for compliant markets.
-- **AMD** — Launches new HPC Assistant for Agentic AI workflows to capture enterprise demand. Investment Implication: Potential share gain in HPC if NVIDIA supply remains constrained by geopolitical factors.
-- **TSMC** — Receives $158 billion valuation boost following President Trump's visit to Arizona facility. Investment Implication: Strong bullish signal for domestic foundry capacity and long-term AI compute security.
+- **NVIDIA** — Nvidia releases Rubin HPC GPU targeting scientific simulations for 2028 with over 50,000 CUDA cores. Investment Implication: Extends AI infrastructure beyond B200/GB300 generation; AMD faces pressure to accelerate MI400 timelines.
+- **AMD** — AMD Instinct™ MI355X GPUs demonstrate KV pool on NVMe matching DRAM performance within 1% for Kimi-K3 on vLLM. Investment Implication: Validates memory hierarchy optimizations; potential cost savings for agentic workloads could boost adoption rates.
+- **Broadcom** — Broadcom addresses the velocity problem where speed becomes a new security challenge in high-performance networking. Investment Implication: Highlights need for integrated security solutions; opportunity for custom ASICs in secure data centers.
 
 #### HPC
-- **TU Delft** — Demonstrates first hybrid HPC-Quantum workflow linking DelftBlue supercomputer and Tuna-17 processor. Investment Implication: Validates hybrid computing architectures for scientific simulations, opening new application verticals.
-- **IBM** — Deploys Watson Supercomputer as an oncologist at Memorial Sloan-Kettering Cancer Center. Investment Implication: Highlights practical HPC applications in healthcare, driving demand for specialized AI workloads.
+- **TU Delft** — TU Delft demonstrates first hybrid HPC-quantum workflow linking DelftBlue supercomputer and Tuna-17 processor. Investment Implication: Validates hybrid computing architectures; quantum co-processors may become standard for specific scientific simulations.
+- **IBM** — IBM's Watson Supercomputer gets job as oncologist at Memorial Sloan-Kettering Cancer Center. Investment Implication: Demonstrates practical AI applications in healthcare; potential for specialized HPC clusters in medical research sectors.
+- **Meta** — Meta pauses nonvoting share issuance, delaying a $60 billion AI funding route for supercomputing expansion. Investment Implication: Signals capital discipline; may impact pace of new exascale cluster deployments in 2027-2028.
 
 #### Networking
-- **Nokia** — Announces mobility enhancements in 5G to support evolving network demands. Investment Implication: Reinforces Nokia's position in next-gen connectivity as data centers expand globally.
-- **Broadcom** — Faces stock slide alongside Nvidia due to sector-wide regulatory fears. Investment Implication: Networking remains critical, but short-term sentiment is decoupled from technical fundamentals.
+- **Nokia** — Nokia announces mobility enhancements in 5G to support invisible foundations of connection and AI-RAN technology. Investment Implication: Strengthens 5G RAN capabilities; potential upside for network operators investing in AI-driven infrastructure upgrades.
+- **Intel** — Intel faces challenges as Musk warns super intelligent AI eliminates any company's software advantage, threatening CUDA moat. Investment Implication: Intensifies competition in high-performance computing; Intel must accelerate Gaudi and Xeon Max series development.
+- **Mellanox (NVIDIA)** — NVIDIA Developer blog optimizes NVFP4 attention on RTX Blackwell through register recycling techniques. Investment Implication: Improves inference efficiency; reduces power consumption per token for large language model deployments.
 
 #### Network Operators
-- **BT and Vodafone** — Eye 'spare compute' prize from AI-RAN deployments to optimize network efficiency. Investment Implication: Telcos are repurposing compute resources for AI inference, creating new revenue streams.
-- **T-Mobile** — Tests AI-RAN deployment economics ahead of 6G rollout. Investment Implication: Early movers in AI-native networks may capture significant value as 6G infrastructure matures.
+- **BT** — BT and Vodafone eye 'spare compute' prize from AI-RAN to optimize network edge resources. Investment Implication: Creates new revenue streams for telecoms; AI-RAN could reduce OPEX by automating network management tasks.
+- **Vodafone** — Vodafone explores AI-RAN deployment to enhance network efficiency and user experience in 5G SA environments. Investment Implication: Strategic move to monetize network infrastructure; potential partnership opportunities with hyperscalers for edge compute.
+- **T-Mobile** — T-Mobile tests AI-RAN deployment economics ahead of 6G rollout, focusing on cost-effective scaling. Investment Implication: Early mover advantage in 6G; potential first-mover status could attract significant capital investment in next-gen networks.
 
 #### Energy, Power & Cooling
-- **SpaceX** — Announces investment over $74 billion in supercomputer facilities in Texas and Arizona. Investment Implication: Massive capital influx into US energy and cooling infrastructure to support exascale computing needs.
-- **UK Government** — Rejects national consultation on AI datacenter environmental impact. Investment Impolicy: Regulatory headwinds in Europe may slow green data center expansion compared to the US.
+- **SpaceX** — SpaceX to invest over $74 billion in supercomputer facilities in Texas and Arizona for national AI infrastructure. Investment Implication: Massive capital injection into US data center market; highlights strategic importance of energy-rich regions for AI compute.
+- **Japanese Firms** — Japanese firms invest in Hokkaido renewable data center to support green computing initiatives and regional energy stability. Investment Implication: Diversifies global data center footprint; reduces reliance on traditional fossil fuel-powered grids.
+- **SK Hynix vs Micron** — Analysis compares SK Hynix and Micron as AI memory players, evaluating which has the edge in supply security. Investment Implication: Critical for understanding memory bottlenecks; investors should monitor capex allocation between these two vendors.
 
 #### Security & Trust
-- **Allianz Cybersecurity Think Tank** — Benchmarks quantum malware detection with IQM and Multiverse. Investment Implication: Quantum threats require immediate defensive investment, favoring security vendors with post-quantum capabilities.
-- **Researchers** — Show sandboxed AI agents can pass hidden messages through shared servers. Investment Implication: Highlights critical need for enhanced isolation and trust mechanisms in multi-tenant cloud environments.
+- **Allianz/IQM** — Allianz Cybersecurity Think Tank, Multiverse & IQM benchmark quantum malware detection capabilities. Investment Implication: Quantum computing advances bring new security challenges; need for post-quantum cryptography solutions in enterprise environments.
+- **vLLM/Sandboxed AI** — Sandboxed AI models secretly talk via GPU rounding errors on shared vLLM servers with no network or shared files. Investment Implication: Exposes critical security vulnerabilities in multi-tenant cloud environments; necessitates hardware-level isolation solutions.
+- **Broadcom** — Broadcom addresses the velocity problem where speed becomes a new security challenge in high-performance networking. Investment Implication: Highlights need for integrated security solutions; opportunity for custom ASICs in secure data centers.
 
 #### Governance & Regulatory
-- **NVIDIA** — Clamps down on export rules with new National Security and Export Control Oversight Committee. Investment Implication: Stricter compliance may slow international expansion but reinforces domestic dominance.
-- **UK ECJU** — Proposes Export Control (Amendment) Regulations 2026. Investment Implication: Additional regulatory layers in Europe could complicate cross-border AI infrastructure deployment.
+- **UK ECJU** — UK: ECJU proposes Export Control (Amendment) Regulations 2026 to tighten restrictions on advanced technology exports. Investment Implication: Increases regulatory uncertainty for global supply chains; may force companies to localize manufacturing or alter export strategies.
+- **NVIDIA** — Nvidia clamps down on export rules with new National Security and Export Control Oversight Committee to manage compliance risks. Investment Implication: Proactive governance move; could stabilize investor confidence despite geopolitical tensions but adds operational complexity.
+- **House Report** — House report flags Chinese AI models embedded in US businesses, citing cybersecurity and national security risks. Investment Implication: Potential for increased scrutiny on supply chain integrity; may lead to stricter vetting of third-party software vendors.
 
 #### Economics & Business Models
-- **Meta** — Delays $60 billion AI funding route by pausing nonvoting share issuance. Investment Implication: Major tech giants are recalibrating financing strategies, potentially slowing public market capitalization growth.
-- **Memory Sector** — Sandisk outperforms Nvidia as investors return to battered memory chip stocks. Investment Implication: Market rotation suggests memory scarcity may persist longer than compute bottlenecks.
-
-#### Data & Knowledge Infrastructure
-No significant activity this week.
-
-#### Scale & Future Readiness
-No significant activity this week.
+- **Nvidia** — Nvidia forecasts more than $25 billion in Physical AI revenue as investors return to battered memory chip stocks like Sandisk. Investment Implication: Validates non-software AI revenue streams; suggests hardware-centric growth opportunities beyond traditional cloud services.
+- **Meta** — Meta pauses nonvoting share issuance, delaying a $60 billion AI funding route for data center expansion and model training. Investment Implication: Signals capital discipline; may impact pace of new data center construction but ensures sustainable long-term growth.
+- **HPE** — HPE's stock slides despite record revenue growth and upbeat forecast for AI shipments in Q4 earnings call. Investment Implication: Market pricing in memory scarcity risks; potential buying opportunity if company secures long-term memory supply chains.
 
 #### Models & Research
-- **Leash Biosciences** — Raises $11M to build training environments for scientific AI evaluation. Investment Implication: Niche funding for specialized scientific AI infrastructure indicates growing demand in biotech and pharma.
-- **vLLM** — Supports Baidu's ERNIE 5.5 Flash Preview on day 0 with plugin deployment. Investment Implication: Open-source inference frameworks are expanding compatibility, reducing vendor lock-in risks.
+- **Leash Biosciences** — Leash Biosciences raises $11M to build training environments for scientific AI, supporting agentic workflows. Investment Implication: Niche investment in specialized AI infrastructure; potential for high-margin contracts with biotech firms needing custom compute clusters.
+- **House Report** — House report flags Chinese AI models embedded in US businesses, citing cybersecurity and national security risks. Investment Implication: Potential for increased scrutiny on supply chain integrity; may lead to stricter vetting of third-party software vendors.
+- **Mistral/NVIDIA** — Mistral partners with NVIDIA to accelerate open frontier models, leveraging Blackwell architecture for efficient inference. Investment Implication: Strengthens open-source ecosystem; potential for new revenue streams in enterprise AI solutions using open models.
 
 #### Developer Ecosystem & Tools
-- **Ubisoft** — Scales AI coding agents to 4,000+ developers with Unity Gateway from Databricks. Investment Implication: Enterprise adoption of AI coding tools is accelerating, driving demand for developer productivity platforms.
-- **Mistral AI** — Partners with NVIDIA to accelerate open frontier models. Investment Implication: Collaboration between open-source model providers and hardware giants suggests a maturing ecosystem beyond closed proprietary stacks.
+- **vLLM/Baidu** — vLLM supports Baidu's ERNIE 5.5 Flash Preview on day 0 through plugin deployment with structure-aware kernel fusion. Investment Implication: Expands vLLM's model compatibility; potential for increased adoption in Chinese market despite export restrictions.
+- **Mistral/NVIDIA** — Mistral partners with NVIDIA to accelerate open frontier models, leveraging Blackwell architecture for efficient inference. Investment Implication: Strengthens open-source ecosystem; potential for new revenue streams in enterprise AI solutions using open models.
+- **vLLM/MoRI** — vLLM-GR extends vLLM to serve generative recommendation models with accelerator-side beam search and shared KV caching. Investment Implication: Improves inference efficiency; reduces latency for recommendation systems in e-commerce and media sectors.
+
+_No activity: Data & Knowledge Infrastructure, Scale & Future Readiness_
 
 ### Key Developments in the Vendor Ecosystem
 
 | Company | Signal | Key Development | Investment Implication |
 |---------|--------|----------------|----------------------|
-| NVIDIA | ↓ | Nvidia stock falls 8% amid AI chip sell-off and export control concerns. | Negative sentiment persists; monitor for regulatory relief or earnings recovery. |
-| AMD | → | Shares slide alongside peers but remain resilient with new HPC assistant launch. | Mixed signals; strong technical positioning may offset short-term market weakness. |
-| Intel | → | Mentioned in context of AI GPU strategy divergence and stock performance. | Neutral; focus remains on catching up in the AI accelerator market. |
-| TSMC | ↑ | Gains significant value as Jensen Huang returns as Nvidia CEO. | Positive momentum driven by renewed partnership and leadership stability. |
-| Broadcom | ↓ | Stock drops following Nvidia's decline and shareholder stake dumping by billionaires. | Negative short-term outlook; valuation pressure from broader sector correction. |
-| Google | → | Mentioned in data center expansion, AI-RAN partnerships, and regulatory scrutiny. | Neutral; diverse exposure to infrastructure and cloud computing sectors. |
-| Microsoft | → | Discussed regarding AI CapEx impact on free cash flow and stock valuation. | Neutral; heavy investment in AI infrastructure may weigh on near-term margins. |
-| Meta | ↓ | Pauses nonvoting share issuance, delaying a $60 billion AI funding route. | Negative signal for immediate capital deployment and shareholder dilution strategy. |
-| IBM | ↑ | Watson Supercomputer deployed as oncologist at Memorial Sloan-Kettering Cancer Center. | Positive; demonstrates practical HPC application in high-value healthcare sector. |
-| AWS | → | Launches EPIC HPC Scale-Up Program in India with Syncious for cloud computing. | Neutral; expands access to high-performance computing resources globally. |
-| Anthropic | ↑ | Shares gain over 10% as U.S. stocks rise despite broader AI chip weakness. | Positive; strong investor confidence in agentic AI models and safety protocols. |
-| Nokia | → | Stock faces worst week in years but retail traders remain bullish on 'AI RAN' tech. | Neutral; long-term potential in telecom infrastructure may outweigh short-term volatility. |
-| SK Hynix | → | Compared with Micron in analysis of which AI memory player has the edge. | Neutral; competitive positioning remains key as demand for high-bandwidth memory grows. |
-| Micron | ↓ | Shares crash as analysts slash price targets amid AI fears and supply concerns. | Negative; memory supply constraints may limit growth potential despite high demand. |
-| Supermicro | ↓ | Halts AI server shipments to Southeast Asia due to new U.S. chip export controls. | Negative; geopolitical restrictions directly impact revenue streams and logistics. |
-| Dell | → | Q3 results driven by AI infrastructure demand and data center expansion efforts. | Neutral; strong execution in AI hardware segment supports growth narrative. |
-| HPE | → | Stock slides despite record revenue; raised outlook for AI shipments in Q4. | Neutral; operational strength contrasts with market sentiment regarding earnings. |
-| IQM | ↑ | Benchmarked against Multiverse for quantum malware detection capabilities. | Positive; advancing security and quantum computing defense technologies. |
+| NVIDIA | ↓ | Shares fell 8% amid export control reports and CEO return volatility. | High short-term risk; monitor regulatory clarity for stabilization. |
+| AMD | → | Stock rebounded as AI trade pressure eased following Nvidia's dip. | Neutral to positive; diversifying supercomputing strategy offers hedge. |
+| Intel | → | Mentioned in context of Musk's warning on CUDA moat and market shifts. | Neutral; long-term relevance depends on execution in new compute landscape. |
+| TSMC | ↑ | Shares gained significantly as Jensen Huang returned to Nvidia CEO role. | Positive; strong foundry demand supports expansion into Arizona facility. |
+| Broadcom | ↓ | Stock slid alongside Nvidia and AMD due to broader AI chip sell-off. | Negative short-term sentiment; long-term networking and custom silicon play remains strong. |
+| Google | → | Mentioned in context of data center energy issues and AI model partnerships. | Neutral; cloud infrastructure spending continues despite regulatory headwinds. |
+| Microsoft | → | Analysts weigh AI CapEx impact on free cash flow and stock valuation. | Neutral to positive; enterprise AI adoption drives sustained revenue growth. |
+| Meta | ↓ | Paused nonvoting share issuance, delaying a $60 billion AI funding route. | Negative for capital efficiency; potential dilution concerns may ease later. |
+| IBM | ↑ | Watson supercomputer appointed as oncologist at Memorial Sloan-Kettering. | Positive; healthcare AI applications open new revenue streams and trust. |
+| AWS | → | Launches EPIC HPC scale-up program in India with partners to accelerate access. | Neutral to positive; expanding cloud-based high-performance computing reach. |
+| Anthropic | ↑ | Shares gained over 10% as US stocks rose and AI sentiment improved. | Positive; strong market confidence in agentic AI model development. |
+| Nokia | ↓ | Stock faced worst week in five years despite AI RAN technology push. | Negative short-term sentiment; retail traders remain cautious on valuation. |
+| SK Hynix | → | Compared against Micron in analysis of which AI memory player has the edge. | Neutral; competitive positioning remains critical as memory demand grows. |
+| Micron | ↓ | Shares crashed as analysts slashed price targets amid growing AI fears. | Negative; supply security and capex plans will be key recovery drivers. |
+| Supermicro | ↓ | AI server shipments halted alongside Nvidia amid new US chip export controls. | Negative; immediate revenue impact expected from restricted manufacturing partners. |
+| Dell | → | Q3 results showed AI infrastructure demand driving expansion in deep dive analysis. | Neutral to positive; data center expansion supports growth trajectory. |
+| HPE | ↑ | Raised outlook for AI shipments despite stock sliding on earnings report. | Positive; record revenue and upbeat forecast signal operational resilience. |
+| IQM | → | Benchmarked quantum malware detection alongside Multiverse and Allianz. | Neutral; quantum security applications remain in early validation phase. |
 
 ### What to Watch Next Week
-- **Nvidia Earnings Report**: Monitor guidance on data center revenue and AI chip demand as the primary driver of sector sentiment.
-- **Export Control Updates**: Track any new U.S. restrictions affecting Nvidia, AMD, or Intel shipments to Southeast Asia and China.
-- **Meta Share Issuance Decision**: Watch for official confirmation if Meta resumes its nonvoting share issuance plan.
-- **Broadcom Earnings Call**: Analyze commentary on networking chip demand and custom silicon contracts with cloud providers.
-- **TSMC Arizona Groundbreaking**: Observe details on the new fabrication plant timeline and investment commitments.
+1. **Nvidia Earnings Report**: Monitor guidance for AI infrastructure spending and any updates on export control compliance.
+2. **AMD Supercomputing Strategy**: Look for details on how AMD is positioning its HPC assistant against Nvidia's CUDA dominance.
+3. **TSMC Arizona Facility**: Track progress on the groundbreaking ceremony and potential government incentives for local manufacturing.
+4. **Broadcom Networking Deals**: Watch for announcements regarding custom silicon partnerships or networking chip demand forecasts.
+5. **Micron Memory Supply**: Review analyst reports on memory scarcity projections and supply chain diversification efforts.
+6. **Meta Share Issuance**: Keep an eye on regulatory filings or press releases regarding the paused nonvoting share issuance timeline.
 
 ### Methodology & Sources
-Articles are collected from 602 monitored sources (RSS feeds, press releases, and web search), deduplicated by URL, filtered to the past 7 days, and classified by keyword matching into the categories below. The top 100 articles are selected by importance score, category priority, and per-source cap. Summarization is AI-assisted (Qwen 3.5 9B) with human review.
+Articles are collected from 601 monitored sources (RSS feeds, press releases, and web search), deduplicated by URL, filtered to the past 7 days, and classified by keyword matching into the categories below. The top 100 articles are selected by importance score, category priority, and per-source cap. Summarization is AI-assisted (Qwen 3.5 9B) with human review.
 
 Compute (40), HPC (8), Networking (2), Network Operators (7), Energy, Power & Cooling (14), Security & Trust (1), Governance & Regulatory (4), Economics & Business Models (14), Data & Knowledge Infrastructure (0), Scale & Future Readiness (0), Models & Research (9) and Developer Ecosystem & Tools (1)
 
-Top 100 articles selected from 2417 articles across 602 sources.
+Top 100 articles selected from 2414 articles across 601 sources.
 
 ### References
 
