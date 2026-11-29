@@ -1,16 +1,17 @@
-<!-- ============================================================
-     Podcast — Tokens at Work
-     Version: 1.1 (2026-11-29)
-
-     Changelog:
-       v1.1  2026-11-29  Added menu-toggle button (mobile nav).
-       v1.0  2026-11-27  Initial release.
-     ============================================================ -->   
+<!--
+  Version: 1.2 (2026-11-29)
+  Changelog:
+    v1.2  2026-11-29  Added generic.png on right side of page-hero
+                       (same 2-column layout as topic pages).
+    v1.1  2026-11-29  Added menu-toggle button (mobile nav).
+    v1.0  2026-11-27  Initial release.
+-->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1017">
   <title>Podcast — Tokens at Work</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script src="../assets/js/main.js" defer></script>
@@ -26,7 +27,7 @@
         <a href="../ai/index.html">AI Infrastructure</a>
         <a href="../quantum/index.html">Quantum</a>
         <a href="../archive/index.html">Archive</a>
-        <a href="../podcast/index.html">Podcast</a>
+        <a href="index.html">Podcast</a>
         <a href="../about/index.html">About</a>
       </nav>
     </div>
@@ -34,10 +35,16 @@
 
   <main id="main">
     <section class="page-hero container">
-      <p class="eyebrow">PODCAST</p>
-      <h1>Listen.</h1>
-      <p class="hero-lede">Research-driven audio briefings. 15–20 minutes. Zero filler.</p>
+      <div>
+        <p class="eyebrow">PODCAST</p>
+        <h1>Listen.</h1>
+        <p class="hero-lede">Research-driven audio briefings. 15–20 minutes. Zero filler.</p>
+      </div>
+      <div class="page-hero-visual">
+        <img src="../assets/images/generic.png" alt="Tokens at Work Podcast">
+      </div>
     </section>
+
     <section class="section container">
       <div data-episode-list><p>Loading episodes…</p></div>
     </section>
@@ -49,7 +56,7 @@
       <div class="footer-links">
         <a href="../about/index.html">About</a>
         <a href="../archive/index.html">Archive</a>
-        <a href="../podcast/index.html">Podcast</a>
+        <a href="index.html">Podcast</a>
         <a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify</a>
         <a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon</a>
         <a href="https://media.rss.com/tokens-at-work/feed.xml" target="_blank" rel="noopener">RSS</a>
