@@ -82,5 +82,9 @@
       "healthScore": 65,
       "otherPercentage": 32.29
     }
+  },
+  "topicFocus": {
+    "ai": "AI infrastructure, HPC, advanced networking, semiconductors, and quantum computing",
+    "quantum": "quantum computing, quantum hardware, and post-quantum cryptography"
   }
 }
