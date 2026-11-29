@@ -1,8 +1,11 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.14 (2026-11-29)
+// Version: 2.15 (2026-11-29)
 //
 // Changelog:
+//   v2.15 2026-11-29 Topic reports now use reportRow (flat .episode-row
+//                    style) instead of boxed reportCard grid.
+//                    Matches LATEST PODCAST BRIEFING layout.
 //   v2.14 2026-11-29 Added .episode-content class to middle div in
 //                    episodeCard so CSS can control flex sizing.
 //                    Fixes first episode wrapping to multiple rows.
@@ -108,6 +111,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   // --- Renderers ---
   const reportCard = (report) => `<article class="report-card">${logoImg(report.logo)}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
 
+  // v2.15: Flat row style for topic page reports (matches episode-row layout)
+  const reportRow = (report) => `<article class="episode-row">${logoImg(report.logo)}<span class="mono">${escapeHtml(report.week)}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span>${report.minutes ? `<span class="mono">${escapeHtml(report.minutes)} MIN READ</span>` : ''}</div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p></div><a class="text-link" href="${escapeHtml(siteUrl(report.url))}">Read ↗</a></article>`;
+
   // v2.14: Added class="episode-content" to middle div for flex sizing
   const episodeCard = (ep) => {
     const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
@@ -172,11 +178,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = items.length ? items.map(reportCard).join('') : '<p class="empty-state">The first weekly reports are in preparation.</p>';
   });
 
-  // v2.5: Per-topic reports (topic pages, auto-detected)
+  // v2.15: Per-topic reports (topic pages) — now uses reportRow (flat style)
   document.querySelectorAll('[data-topic-reports]').forEach((el) => {
     const topic = el.dataset.topicReports || detectedTopic;
     const items = reports.filter((r) => r.topic === topic);
-    el.innerHTML = items.length ? `<div class="report-grid">${items.map(reportCard).join('')}</div>` : '<p class="empty-state">The first topic reports are in preparation.</p>';
+    el.innerHTML = items.length ? items.map(reportRow).join('') : '<p class="empty-state">The first topic reports are in preparation.</p>';
   });
 
   // --- Archive ---
