@@ -1,23 +1,25 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.15 (2026-11-29)
+// Version: 2.16 (2026-11-30)
 //
 // Changelog:
-//   v2.15 2026-11-29 Topic reports now use reportRow (flat .episode-row
-//                    style) instead of boxed reportCard grid.
-//                    Matches LATEST PODCAST BRIEFING layout.
-//   v2.14 2026-11-29 Added .episode-content class to middle div in
-//                    episodeCard so CSS can control flex sizing.
-//                    Fixes first episode wrapping to multiple rows.
-//   v2.13 2026-11-29 Archive entries: wrapped row-top + summary in
-//                    .archive-content div for proper alignment.
-//   v2.12 2026-11-29 Added Spotify + Amazon platform links on podcast
-//                    and topic pages (replaces "Listen ↗" when player
-//                    is inline).
-//   v2.11 2026-11-29 Added inline audio players on podcast page
-//                    (data-podcast-player flag on episode list).
-//   v2.10 2026-11-29 "Listen ↗" in episode cards now links to topic page
-//                    (has embedded player) instead of raw MP3.
+//   v2.16 2026-11-30  Report card logo is now a link to the short-form video
+//                     when report.videoUrl is present in catalog.json.
+//   v2.15 2026-11-29  Topic reports now use reportRow (flat .episode-row
+//                     style) instead of boxed reportCard grid.
+//                     Matches LATEST PODCAST BRIEFING layout.
+//   v2.14 2026-11-29  Added .episode-content class to middle div in
+//                     episodeCard so CSS can control flex sizing.
+//                     Fixes first episode wrapping to multiple rows.
+//   v2.13 2026-11-29  Archive entries: wrapped row-top + summary in
+//                     .archive-content div for proper alignment.
+//   v2.12 2026-11-29  Added Spotify + Amazon platform links on podcast
+//                     and topic pages (replaces "Listen ↗" when player
+//                     is inline).
+//   v2.11 2026-11-29  Added inline audio players on podcast page
+//                     (data-podcast-player flag on episode list).
+//   v2.10 2026-11-29  "Listen ↗" in episode cards now links to topic page
+//                     (has embedded player) instead of raw MP3.
 //   v2.9  2026-11-29  Added inline audio player on topic pages
 //                     (data-topic-audio).
 //   v2.8  2026-11-29  Topics grid shows topic name, "Covers:" focus line,
@@ -37,6 +39,7 @@
 // Depends on: /data/tokens-at-work/data/catalog.json
 //   Required fields: topics, reports[], episodes[], metrics{}
 //   Optional: topicFocus{}, topicIndex{}, reportMetrics{}
+//   Report optional: videoUrl (path to short-form MP4, relative to site root)
 // =============================================================================
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -109,7 +112,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
   // --- Renderers ---
-  const reportCard = (report) => `<article class="report-card">${logoImg(report.logo)}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
+  // v2.16: Logo links to short-form video when videoUrl is present
+  const reportCard = (report) => {
+    const logo = report.videoUrl
+      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch video teaser">${logoImg(report.logo)}</a>`
+      : logoImg(report.logo);
+    return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" aria-label="Open ${escapeHtml(report.title)}">↗</a></div></article>`;
+  };
 
   // v2.15: Flat row style for topic page reports (matches episode-row layout)
   const reportRow = (report) => `<article class="episode-row">${logoImg(report.logo)}<span class="mono">${escapeHtml(report.week)}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span>${report.minutes ? `<span class="mono">${escapeHtml(report.minutes)} MIN READ</span>` : ''}</div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p></div><a class="text-link" href="${escapeHtml(siteUrl(report.url))}">Read ↗</a></article>`;
