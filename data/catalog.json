@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "4",
     "episodes": "4",
-    "articles": "3176"
+    "articles": "3268"
   },
   "reports": [
     {
@@ -48,7 +48,7 @@
       "week": "2026-W49",
       "title": "The Quantum Signal Report · 2026-W49",
       "date": "2026-11-30",
-      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the quantum error correction (QEC) firm at over $1.2 billion with backing from Nvidia and AMD.",
+      "summary": "This week's dominant theme is the rapid maturation of quantum error correction (QEC), highlighted by Riverlane's successful Series D funding round at a $1.2 billion valuation and its strategic investments from Rigetti, Nvidia, and AMD.",
       "url": "quantum/reports/2026-W49/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
@@ -100,7 +100,7 @@
       "date": "2026-11-30",
       "url": "quantum/podcast/S2026-E4902.mp3",
       "reportUrl": "quantum/reports/2026-W49/index.html",
-      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the quantum error correction (QEC) firm at over $1.2 billion with backing from Nvidia and AMD.",
+      "summary": "This week's dominant theme is the rapid maturation of quantum error correction (QEC), highlighted by Riverlane's successful Series D funding round at a $1.2 billion valuation and its strategic investments from Rigetti, Nvidia, and AMD.",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -128,11 +128,11 @@
       "otherPercentage": 10.93
     },
     "quantum": {
-      "articlesCollected": 743,
+      "articlesCollected": 835,
       "sourcesConfigured": 69,
-      "sourcesSuccessful": 63,
-      "healthScore": 59,
-      "otherPercentage": 31.63
+      "sourcesSuccessful": 57,
+      "healthScore": 41,
+      "otherPercentage": 31.02
     }
   },
   "topicFocus": {
