@@ -22,11 +22,12 @@
       "logo": "assets/images/ai-logo.png",
       "title": "The AI Infrastructure Signal Report · 2026-W48",
       "week": "2026-W48",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "summary": "The week was defined by a sharp divergence between hardware manufacturing realities and market sentiment, culminating in a significant sell-off for NVIDIA, AMD, and Broadcom driven by export control tightening and stock valuation concerns.",
       "url": "ai/reports/2026-W48/index.html",
       "minutes": 8,
-      "status": "published"
+      "status": "published",
+      "videoUrl": "ai/video/S2026-E4801_short.mp4"
     },
     {
       "id": "quantum-2026-W48",
@@ -45,7 +46,7 @@
     {
       "number": 48,
       "title": "The AI Infrastructure Signal Episode · S2026-E4801",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "url": "ai/podcast/S2026-E4801.mp3",
       "topics": [
         "ai"
