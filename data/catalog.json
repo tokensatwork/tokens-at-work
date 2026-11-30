@@ -11,9 +11,9 @@
   "metrics": {
     "sources": "197",
     "topics": "2",
-    "reports": "2",
-    "episodes": "2",
-    "articles": "3226"
+    "reports": "3",
+    "episodes": "3",
+    "articles": "3198"
   },
   "reports": [
     {
@@ -41,6 +41,19 @@
       "minutes": 7,
       "status": "published",
       "videoUrl": "quantum/video/S2026-E4802_short.mp4"
+    },
+    {
+      "id": "quantum-2026-W49",
+      "topic": "quantum",
+      "week": "2026-W49",
+      "title": "The Quantum Signal Report · 2026-W49",
+      "date": "2026-11-30",
+      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the quantum error correction (QEC) firm at over $1.2 billion with backing from Nvidia and AMD.",
+      "url": "quantum/reports/2026-W49/index.html",
+      "logo": "assets/images/quantum-logo.png",
+      "videoUrl": "quantum/video/S2026-E4902_short.mp4",
+      "minutes": 8,
+      "status": "published"
     }
   ],
   "episodes": [
@@ -67,6 +80,18 @@
       "summary": "This week was defined by a significant divergence in quantum hardware trajectories, highlighted by Microsoft's DARPA assessment of its Majorana 2 platform and QuTech's award for integrating spin qubits with cryo-CMOS electronics.",
       "reportUrl": "quantum/reports/2026-W48/index.html",
       "logo": "assets/images/quantum-logo.png"
+    },
+    {
+      "number": 49,
+      "title": "The Quantum Signal Episode · S2026-E4902",
+      "date": "2026-11-30",
+      "url": "quantum/podcast/S2026-E4902.mp3",
+      "reportUrl": "quantum/reports/2026-W49/index.html",
+      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the quantum error correction (QEC) firm at over $1.2 billion with backing from Nvidia and AMD.",
+      "logo": "assets/images/quantum-logo.png",
+      "topics": [
+        "quantum"
+      ]
     }
   ],
   "reportMetrics": {
@@ -78,11 +103,11 @@
       "otherPercentage": 11.65
     },
     "quantum": {
-      "articlesCollected": 771,
+      "articlesCollected": 743,
       "sourcesConfigured": 69,
-      "sourcesSuccessful": 64,
-      "healthScore": 61,
-      "otherPercentage": 33.46
+      "sourcesSuccessful": 63,
+      "healthScore": 59,
+      "otherPercentage": 31.63
     }
   },
   "topicFocus": {
