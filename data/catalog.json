@@ -11,9 +11,9 @@
   "metrics": {
     "sources": "197",
     "topics": "2",
-    "reports": "3",
-    "episodes": "3",
-    "articles": "3198"
+    "reports": "4",
+    "episodes": "4",
+    "articles": "3176"
   },
   "reports": [
     {
@@ -54,6 +54,19 @@
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
       "minutes": 8,
       "status": "published"
+    },
+    {
+      "id": "ai-2026-W49",
+      "topic": "ai",
+      "week": "2026-W49",
+      "title": "The AI Infrastructure Signal Report · 2026-W49",
+      "date": "2026-11-30",
+      "summary": "The week was defined by a sharp correction in AI chip valuations, with NVIDIA shares tumbling over 40% amid CEO controversy and broader sell-offs of AMD, Broadcom, and Intel.",
+      "url": "ai/reports/2026-W49/index.html",
+      "logo": "assets/images/ai-logo.png",
+      "videoUrl": "ai/video/S2026-E4901_short.mp4",
+      "minutes": 8,
+      "status": "published"
     }
   ],
   "episodes": [
@@ -92,15 +105,27 @@
       "topics": [
         "quantum"
       ]
+    },
+    {
+      "number": 49,
+      "title": "The AI Infrastructure Signal Episode · S2026-E4901",
+      "date": "2026-11-30",
+      "url": "ai/podcast/S2026-E4901.mp3",
+      "reportUrl": "ai/reports/2026-W49/index.html",
+      "summary": "The week was defined by a sharp correction in AI chip valuations, with NVIDIA shares tumbling over 40% amid CEO controversy and broader sell-offs of AMD, Broadcom, and Intel.",
+      "logo": "assets/images/ai-logo.png",
+      "topics": [
+        "ai"
+      ]
     }
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2455,
+      "articlesCollected": 2433,
       "sourcesConfigured": 136,
-      "sourcesSuccessful": 133,
-      "healthScore": 71,
-      "otherPercentage": 11.65
+      "sourcesSuccessful": 134,
+      "healthScore": 75,
+      "otherPercentage": 10.93
     },
     "quantum": {
       "articlesCollected": 743,
