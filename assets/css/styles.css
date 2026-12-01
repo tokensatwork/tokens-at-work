@@ -2,9 +2,10 @@
    Tokens at Work — Site Stylesheet
    Version: 4.4 (2026-12-01)
    Changelog:
-     v4.4  (2026-12-01)  Archive top: meta bar above, 2 cards centered.
-                         .button-ghost white bg + black text.
-                         ▶ SHORT badge. Featured cards. About page.
+     v4.4  (2026-12-01)  Archive: h1 title, meta bar above, 3-col grid
+                         (2 reports + sandbox placeholder). .button-ghost
+                         white bg + black text. ▶ SHORT badge. Featured cards.
+                         About page. Tightened archive spacing.
      v4.0  (2026-11-30)  .card-logo-link (logo links to video).
      v3.x  (2026-11-29)  Episode rows. Platform links. Audio. Archive. Tiles.
      v2.x  (2026-11-29)  Report grid. Metrics. Card logo. Archive entries.
@@ -128,11 +129,17 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .featured-topic{font:11px var(--mono);color:var(--accent);letter-spacing:.08em;margin:0}
 .featured-week{font:10px var(--mono);color:var(--muted);margin:0}
 .featured-card .card-read-link{margin-top:4px}
+/* Archive: 3-col grid + placeholder */
+.archive-featured-grid{grid-template-columns:repeat(3,1fr);max-width:720px}
+.featured-placeholder{border-style:dashed;opacity:.7}
+.placeholder-logo{width:100px;height:100px;display:flex;align-items:center;justify-content:center;font-size:2rem;color:var(--muted);border:2px dashed var(--line);border-radius:6px;margin:0 auto}
+.featured-coming{font-size:11px;color:var(--muted);font-style:italic;margin:0}
 /* Archive page top section */
 .archive-top{padding-block:32px}
+.archive-top h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:1.05;letter-spacing:-.05em;margin:0 0 16px}
 .archive-top-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
 .archive-top-meta .button{margin-top:0}
-.archive-top-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:560px}
+.archive-top-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:720px}
 .archive-top-cards .featured-card{padding:18px;gap:8px}
 .archive-top-cards .featured-logo-link .card-logo{width:100px;height:100px}
 .archive-top-cards .featured-badge{font-size:.65rem;padding:3px 8px;bottom:5px}
@@ -157,6 +164,7 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .card-logo-link .video-badge{font-size:.55rem;padding:2px 6px;bottom:3px}
 .featured-grid{grid-template-columns:1fr;max-width:280px}
 .featured-logo-link .card-logo{width:100px;height:100px}
+.archive-featured-grid{grid-template-columns:1fr;max-width:280px}
 .archive-top-cards{grid-template-columns:1fr;max-width:280px}
 .archive-top-meta{flex-direction:column;align-items:flex-start;gap:12px}
 .about-contact-options{flex-direction:column}

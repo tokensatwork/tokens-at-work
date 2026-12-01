@@ -3,16 +3,14 @@
 // Version: 2.21 (2026-12-01)
 //
 // Changelog:
-//   v2.21 (2026-12-01)  ▶ SHORT badge on video thumbnails (report + episode
-//                       cards + archive). "Read report →" / "Read ↗" text links.
-//                       "Listen here ↗". Removed episode date.
-//                       Featured latest cards on archive page (data-latest-featured).
-//   v2.17 (2026-12-01)  Episode sort by .number. Report card logo links to video.
-//   v2.15 (2026-11-29)  Topic reports use flat row style. Episode content class.
-//                       Archive alignment fix. Platform links. Inline audio.
-//   v2.5  (2026-11-29)  Topic auto-detection. Dynamic kicker/name/tagline/logo.
-//                       Topics grid with metadata. Sources count. Latest episodes.
-//   v2.0  (2026-11-27)  Multi-report config aligned.
+//   v2.21 (2026-12-01)  ▶ SHORT badge. "Read report →" / "Listen here ↗".
+//                       Removed episode date. Featured cards (archive).
+//                       Sandbox placeholder (3rd card, dashed border).
+//   v2.17 (2026-12-01)  Episode sort by .number. Logo links to video.
+//   v2.15 (2026-11-29)  Topic reports flat row. Episode content class.
+//                       Archive alignment. Platform links. Inline audio.
+//   v2.5  (2026-11-29)  Topic auto-detection. Dynamic fields. Topics grid.
+//   v2.0  (2026-11-27)  Multi-report config.
 //   v1.0  (2026-11-22)  Initial release.
 //
 // Depends on: /data/tokens-at-work/data/catalog.json
@@ -111,7 +109,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     return `<article class="episode-row">${logo}<div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen here ↗</a>` : ''}</article>`;
   };
 
-  const platformLinks = () => `<div class="episode-platforms"><a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon ↗</a></div>`;
+  const platformLinks = () => `<div class="episode-platforms"><a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.amazon.com/podcasts/a71db7b2-f4b7b2-f4b7b2-f4b7b2/tokens-at-work" target="_blank" rel="noopener">Amazon ↗</a></div>`;
 
   // --- Metrics ---
   document.querySelectorAll('[data-metric]').forEach((el) => {
@@ -162,7 +160,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = items.length ? items.map(reportCard).join('') : '<p class="empty-state">The first weekly reports are in preparation.</p>';
   });
 
-  // --- Featured latest (archive page) ---
+  // --- Featured latest (archive page — 2 reports + sandbox placeholder) ---
   document.querySelectorAll('[data-latest-featured]').forEach((el) => {
     const seen = new Set();
     const latest = reports.filter((r) => {
@@ -171,14 +169,20 @@ document.addEventListener('DOMContentLoaded', async () => {
       return true;
     }).slice(0, 2);
     el.innerHTML = latest.length
-      ? `<div class="featured-grid">${latest.map((r) =>
+      ? `<div class="featured-grid archive-featured-grid">${latest.map((r) =>
           `<div class="featured-card">
             <a href="${escapeHtml(siteUrl(r.videoUrl))}" target="_blank" class="card-logo-link featured-logo-link" aria-label="Watch short video">${logoImg(r.logo)}<span class="video-badge featured-badge">▶ SHORT</span></a>
             <p class="featured-topic">${escapeHtml(topicName(r.topic).toUpperCase())}</p>
             <p class="featured-week mono">${escapeHtml(r.week)}</p>
             <a class="card-read-link" href="${escapeHtml(siteUrl(r.url))}">Read ↗</a>
           </div>`
-        ).join('')}</div>`
+        ).join('')}
+        <div class="featured-card featured-placeholder">
+          <div class="placeholder-logo" aria-hidden="true">+</div>
+          <p class="featured-topic">SANDBOX</p>
+          <p class="featured-week mono">2026-W49</p>
+          <p class="featured-coming">Coming Soon…</p>
+        </div></div>`
       : '<p class="empty-state">No reports published yet.</p>';
   });
 
