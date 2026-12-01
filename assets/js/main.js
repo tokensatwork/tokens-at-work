@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.16 (2026-11-30)
+// Version: 2.17 (2026-12-01)
 //
 // Changelog:
+//   v2.17 2026-12-01  Episode sort: use .number (week) as primary key
+//                     instead of .date (which is always "today" on publish).
 //   v2.16 2026-11-30  Report card logo is now a link to the short-form video
 //                     when report.videoUrl is present in catalog.json.
 //   v2.15 2026-11-29  Topic reports now use reportRow (flat .episode-row
@@ -107,9 +109,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     .filter((r) => r && r.week && r.url && r.title)
     .sort((a, b) => b.week.localeCompare(a.week) || String(a.topic).localeCompare(String(b.topic)));
 
+  // v2.17: Sort by episode number (week) descending, date as tiebreaker
   const episodes = [...(Array.isArray(catalog.episodes) ? catalog.episodes : [])]
     .filter((ep) => ep && ep.title)
-    .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+    .sort((a, b) => (b.number || 0) - (a.number || 0) || String(b.date || '').localeCompare(String(a.date || '')));
 
   // --- Renderers ---
   // v2.16: Logo links to short-form video when videoUrl is present
@@ -127,7 +130,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const episodeCard = (ep) => {
     const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
     const listenHref = topic !== 'default' ? topic + '/index.html' : (ep.url || 'podcast/index.html');
-    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(ep.reportUrl ? siteUrl(ep.reportUrl) : siteUrl(ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
+    return `<article class="episode-row">${logoImg(ep.logo)}<span class="mono">${escapeHtml(ep.date || '')}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
   };
 
   // v2.12: Platform links helper
@@ -161,7 +164,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.textContent = focus ? 'Covers: ' + focus : '';
   });
 
-  // v2.6: Dynamic topic logo (topic page hero)
+  // v2.6: Dynamic topic logo (topic page hero image)
   document.querySelectorAll('[data-topic-logo]').forEach((el) => {
     if (detectedTopic) {
       el.src = siteUrl('assets/images/' + detectedTopic + '-logo.png');
