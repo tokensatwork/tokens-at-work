@@ -1,6 +1,8 @@
 <!--
-  Version: 1.6 (2026-11-29)
+  Version: 1.7 (2026-12-01)
   Changelog:
+    v1.7  2026-12-01  CTA "Read this week's intelligence" now scrolls
+                       to #latest-reports section (was archive link).
     v1.6  2026-11-29  Replaced hardcoded coverage tiles with
                        data-topics-grid (dynamic from catalog).
     v1.5  2026-11-29  Replaced hardcoded "90+" with dynamic
@@ -40,71 +42,4 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero container">
-      <div>
-        <p class="eyebrow">WEEKLY TECHNOLOGY INTELLIGENCE</p>
-        <h1>Make sense of<br>what's <span class="accent-text">next.</span></h1>
-        <p class="hero-lede">Weekly intelligence reports and podcast briefings on AI infrastructure, quantum computing, and emerging technologies.</p>
-        <a class="button button-primary" href="archive/index.html">Read this week's intelligence ↗</a>
-      </div>
-      <div class="hero-visual">
-        <img src="assets/images/generic.png" alt="Tokens at Work">
-      </div>
-    </section>
-
-    <section class="metrics-section">
-      <div class="container">
-        <div class="section-kicker">PLATFORM METRICS</div>
-<div class="metrics-grid">
-  <div class="metric-card"><strong data-metric="sources">—</strong><span>SOURCES MONITORED</span></div>
-  <div class="metric-card"><strong data-metric="articles">—</strong><span>ARTICLES THIS WEEK</span></div>
-  <div class="metric-card"><strong data-metric="topics">—</strong><span>ACTIVE TOPICS</span></div>
-  <div class="metric-card"><strong data-metric="reports">—</strong><span>REPORTS PUBLISHED</span></div>
-  <div class="metric-card"><strong data-metric="episodes">—</strong><span>PODCAST EPISODES</span></div>
-</div>
-      </div>
-    </section>
-
-    <section class="section section-border">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Latest reports</h2>
-          <a class="text-link" href="archive/index.html">Full archive →</a>
-        </div>
-        <div class="report-grid" data-report-list data-limit="2"><p>Loading reports…</p></div>
-      </div>
-    </section>
-
-    <section class="section container">
-      <div class="section-kicker">LISTEN TO OUR PODCASTS</div>
-      <h2>Research-driven. 15–20 minutes. Zero filler.</h2>
-      <p class="hero-lede">Every episode is built from in-depth research across <span data-sources-count></span> curated sources — then distilled into a conversation you can actually listen to on the way to work. The audio companion to each written report.</p>
-      <div data-latest-episodes><p>Loading latest episodes…</p></div>
-      <a class="text-link" href="podcast/index.html">All episodes →</a>
-    </section>
-
-    <section class="section section-border">
-      <div class="container">
-        <h2>Coverage</h2>
-        <div class="topics-grid" data-topics-grid><p>Loading coverage…</p></div>
-      </div>
-    </section>
-  </main>
-
-<footer class="site-footer">
-  <div class="container footer-main">
-    <a class="brand" href="index.html">TOKENS AT WORK</a>
-    <div class="footer-links">
-      <a href="about/index.html">About</a>
-      <a href="archive/index.html">Archive</a>
-      <a href="podcast/index.html">Podcast</a>
-      <a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify</a>
-      <a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon</a>
-      <a href="https://media.rss.com/tokens-at-work/feed.xml" target="_blank" rel="noopener">RSS</a>
-    </div>
-  </div>
-  <div class="container footer-bottom">© <span data-year>2026</span> TOKENS AT WORK</div>
-</footer>   
-</body>
-</html>   
+  <main    
