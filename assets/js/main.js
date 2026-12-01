@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.18 (2026-12-01)
+// Version: 2.19 (2026-12-01)
 //
 // Changelog:
+//   v2.19 2026-12-01  Always-visible ▶ badge on video thumbnail (no hover).
+//                     Replaced circular ↗ with "Read report →" text link.
 //   v2.18 2026-12-01  Play overlay (▶) on report card video thumbnail.
 //                     "Read full report" tooltip on card-arrow.
 //   v2.17 2026-12-01  Episode sort: use .number (week) as primary key
@@ -117,13 +119,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     .sort((a, b) => (b.number || 0) - (a.number || 0) || String(b.date || '').localeCompare(String(a.date || '')));
 
   // --- Renderers ---
-  // v2.16: Logo links to short-form video when videoUrl is present
-  // v2.18: Play overlay on video thumbnail
+  // v2.19: Always-visible ▶ badge + "Read report →" text link
   const reportCard = (report) => {
     const logo = report.videoUrl
-      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="play-overlay" aria-hidden="true">▶</span></a>`
+      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="video-badge" aria-hidden="true">▶</span></a>`
       : logoImg(report.logo);
-    return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-arrow" title="Read full report" aria-label="Read full report: ${escapeHtml(report.title)}">↗</a></div></article>`;
+    return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-read-link">Read report →</a></div></article>`;
   };
 
   // v2.15: Flat row style for topic page reports (matches episode-row layout)
