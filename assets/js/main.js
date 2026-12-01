@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.20 (2026-12-01)
+// Version: 2.21 (2026-12-01)
 //
 // Changelog:
+//   v2.21 2026-12-01  Combined ▶ SHORT badge (bottom-center of video thumbnail).
+//                     "Listen ↗" → "Listen here ↗" for clarity.
 //   v2.20 2026-12-01  Episode cards: ▶ video badge on logo (cross-references
 //                     report.videoUrl via ep.reportUrl).
 //   v2.19 2026-12-01  Always-visible ▶ badge on video thumbnail (no hover).
@@ -122,10 +124,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     .sort((a, b) => (b.number || 0) - (a.number || 0) || String(b.date || '').localeCompare(String(a.date || '')));
 
   // --- Renderers ---
-  // v2.19: Always-visible ▶ badge + "Read report →" text link
+  // v2.21: Combined ▶ SHORT badge + "Listen here ↗"
   const reportCard = (report) => {
     const logo = report.videoUrl
-      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="video-badge" aria-hidden="true">▶</span></a>`
+      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="video-badge">▶ SHORT</span></a>`
       : logoImg(report.logo);
     return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-read-link">Read report →</a></div></article>`;
   };
@@ -133,15 +135,15 @@ document.addEventListener('DOMContentLoaded', async () => {
   // v2.15: Flat row style for topic page reports (matches episode-row layout)
   const reportRow = (report) => `<article class="episode-row">${logoImg(report.logo)}<span class="mono">${escapeHtml(report.week)}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span>${report.minutes ? `<span class="mono">${escapeHtml(report.minutes)} MIN READ</span>` : ''}</div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p></div><a class="text-link" href="${escapeHtml(siteUrl(report.url))}">Read ↗</a></article>`;
 
-  // v2.20: Episode card with ▶ video badge (cross-references report.videoUrl)
+  // v2.21: Episode card with ▶ SHORT badge + "Listen here ↗"
   const episodeCard = (ep) => {
     const topic = (Array.isArray(ep.topics) && ep.topics.length) ? ep.topics[0] : 'default';
     const listenHref = topic !== 'default' ? topic + '/index.html' : (ep.url || 'podcast/index.html');
     const matchReport = reports.find(r => r.url === ep.reportUrl);
     const logo = matchReport && matchReport.videoUrl
-      ? `<a href="${escapeHtml(siteUrl(matchReport.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(ep.logo)}<span class="video-badge" aria-hidden="true">▶</span></a>`
+      ? `<a href="${escapeHtml(siteUrl(matchReport.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(ep.logo)}<span class="video-badge">▶ SHORT</span></a>`
       : logoImg(ep.logo);
-    return `<article class="episode-row">${logo}<span class="mono">${escapeHtml(ep.date || '')}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen ↗</a>` : ''}</article>`;
+    return `<article class="episode-row">${logo}<span class="mono">${escapeHtml(ep.date || '')}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen here ↗</a>` : ''}</article>`;
   };
 
   // v2.12: Platform links helper
