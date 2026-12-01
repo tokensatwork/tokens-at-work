@@ -1,7 +1,10 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 4.0 (2026-11-30)
+   Version: 4.1 (2026-12-01)
    Changelog:
+     v4.1  2026-12-01  Added .play-overlay (▶ fades in on hover over
+                       report card video thumbnail). .card-logo-link
+                       now position:relative to anchor the overlay.
      v4.0  2026-11-30  Added .card-logo-link (report card logo links to
                        short-form video when videoUrl present in catalog).
      v3.9  2026-11-29  Fixed: .episode-content (flex:1;min-width:0) so
@@ -124,8 +127,26 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .card-logo{width:96px;height:96px;object-fit:cover;border-radius:4px;border:1px solid var(--line);flex-shrink:0}
 .report-card .card-logo{margin-bottom:.5rem}
 /* v4.0: Report card logo links to short-form video */
-.card-logo-link{display:inline-block;text-decoration:none}
+.card-logo-link{position:relative;display:inline-block;text-decoration:none}
 .card-logo-link:hover img{border-color:var(--accent);opacity:.85;transition:opacity .2s,border-color .2s}
+/* v4.1: Play overlay on video thumbnail */
+.card-logo-link .play-overlay{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.6rem;
+  color:#fff;
+  background:rgba(0,0,0,.45);
+  border-radius:4px;
+  opacity:0;
+  transition:opacity .2s;
+  pointer-events:none;
+}
+.card-logo-link:hover .play-overlay{
+  opacity:1;
+}
 .episode-row .card-logo{margin-right:.75rem;align-self:flex-start}
 .archive-row .card-logo{margin-right:.75rem;align-self:center}
 @media(max-width:720px){
