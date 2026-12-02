@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.21 (2026-12-01)
+// Version: 2.22 (2026-12-02)
 //
 // Changelog:
+//   v2.22 (2026-12-02)  Fix Amazon URL. Add rel="noopener" to video links.
+//                       SANDBOX placeholder week → "COMING SOON".
 //   v2.21 (2026-12-01)  ▶ SHORT badge. "Read report →" / "Listen here ↗".
 //                       Removed episode date. Featured cards (archive).
 //                       Sandbox placeholder (3rd card, dashed border).
@@ -92,7 +94,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // --- Renderers ---
   const reportCard = (report) => {
     const logo = report.videoUrl
-      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="video-badge">▶ SHORT</span></a>`
+      ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" rel="noopener" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="video-badge">▶ SHORT</span></a>`
       : logoImg(report.logo);
     return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-read-link">Read report →</a></div></article>`;
   };
@@ -104,12 +106,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     const listenHref = topic !== 'default' ? topic + '/index.html' : (ep.url || 'podcast/index.html');
     const matchReport = reports.find(r => r.url === ep.reportUrl);
     const logo = matchReport && matchReport.videoUrl
-      ? `<a href="${escapeHtml(siteUrl(matchReport.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(ep.logo)}<span class="video-badge">▶ SHORT</span></a>`
+      ? `<a href="${escapeHtml(siteUrl(matchReport.videoUrl))}" target="_blank" rel="noopener" class="card-logo-link" aria-label="Watch short video">${logoImg(ep.logo)}<span class="video-badge">▶ SHORT</span></a>`
       : logoImg(ep.logo);
     return `<article class="episode-row">${logo}<div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen here ↗</a>` : ''}</article>`;
   };
 
-  const platformLinks = () => `<div class="episode-platforms"><a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.amazon.com/podcasts/a71db7b2-f4b7b2-f4b7b2-f4b7b2/tokens-at-work" target="_blank" rel="noopener">Amazon ↗</a></div>`;
+  const platformLinks = () => `<div class="episode-platforms"><a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon ↗</a></div>`;
 
   // --- Metrics ---
   document.querySelectorAll('[data-metric]').forEach((el) => {
@@ -171,7 +173,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.innerHTML = latest.length
       ? `<div class="featured-grid archive-featured-grid">${latest.map((r) =>
           `<div class="featured-card">
-            <a href="${escapeHtml(siteUrl(r.videoUrl))}" target="_blank" class="card-logo-link featured-logo-link" aria-label="Watch short video">${logoImg(r.logo)}<span class="video-badge featured-badge">▶ SHORT</span></a>
+            <a href="${escapeHtml(siteUrl(r.videoUrl))}" target="_blank" rel="noopener" class="card-logo-link featured-logo-link" aria-label="Watch short video">${logoImg(r.logo)}<span class="video-badge featured-badge">▶ SHORT</span></a>
             <p class="featured-topic">${escapeHtml(topicName(r.topic).toUpperCase())}</p>
             <p class="featured-week mono">${escapeHtml(r.week)}</p>
             <a class="card-read-link" href="${escapeHtml(siteUrl(r.url))}">Read ↗</a>
@@ -180,7 +182,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="featured-card featured-placeholder">
           <div class="placeholder-logo" aria-hidden="true">+</div>
           <p class="featured-topic">SANDBOX</p>
-          <p class="featured-week mono">2026-W49</p>
+          <p class="featured-week mono">COMING SOON</p>
           <p class="featured-coming">Coming Soon…</p>
         </div></div>`
       : '<p class="empty-state">No reports published yet.</p>';
@@ -212,7 +214,7 @@ document.addEventListener('DOMContentLoaded', async () => {
               `<div class="archive-entry">
                 <div class="archive-row">
                   ${r.videoUrl
-                    ? `<a href="${escapeHtml(siteUrl(r.videoUrl))}" target="_blank" class="card-logo-link" aria-label="Watch short video">${logoImg(r.logo)}<span class="video-badge">▶ SHORT</span></a>`
+                    ? `<a href="${escapeHtml(siteUrl(r.videoUrl))}" target="_blank" rel="noopener" class="card-logo-link" aria-label="Watch short video">${logoImg(r.logo)}<span class="video-badge">▶ SHORT</span></a>`
                     : logoImg(r.logo)}
                   <div class="archive-content">
                     <span class="archive-row-top">
