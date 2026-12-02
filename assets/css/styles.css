@@ -1,7 +1,10 @@
 /* =============================================================================
    Tokens at Work — Site Stylesheet
-   Version: 4.4 (2026-12-01)
+   Version: 4.5 (2026-12-02)
    Changelog:
+     v4.5  (2026-12-02)  Mobile: flex-wrap on card-topline/card-footer,
+                         hide archive read-link, featured max-width 100%,
+                         tighter metrics, 380px breakpoint.
      v4.4  (2026-12-01)  Archive: h1 title, meta bar above, 3-col grid
                          (2 reports + sandbox placeholder). .button-ghost
                          white bg + black text. ▶ SHORT badge. Featured cards.
@@ -157,16 +160,28 @@ a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 .primary-nav{gap:10px;flex-wrap:wrap}.primary-nav a{font-size:10px}
 .mission-content,.split-section{grid-template-columns:1fr;gap:15px}
 .report-grid{grid-template-columns:1fr}.metrics-grid{grid-template-columns:1fr 1fr}
-.metric-card{border-bottom:1px solid var(--line)}.metric-card:nth-child(even){border-right:0}.metric-card:nth-last-child(-n+2){border-bottom:0}
+.metric-card{padding:14px 12px;border-bottom:1px solid var(--line)}.metric-card:nth-child(even){border-right:0}.metric-card:nth-last-child(-n+2){border-bottom:0}
+.metric-card span{font-size:9px;letter-spacing:.08em}
 .topics-grid{grid-template-columns:1fr}.footer-main{align-items:flex-start;flex-direction:column}
 .section{padding-block:40px}.card-arrow{width:1.75rem;height:1.75rem;font-size:1.2rem}
 .card-logo{width:64px;height:64px}.topic-tile-img{width:48px;height:48px}
 .card-logo-link .video-badge{font-size:.55rem;padding:2px 6px;bottom:3px}
-.featured-grid{grid-template-columns:1fr;max-width:280px}
+.card-topline,.card-footer{flex-wrap:wrap}
+.featured-grid{grid-template-columns:1fr;max-width:100%}
 .featured-logo-link .card-logo{width:100px;height:100px}
-.archive-featured-grid{grid-template-columns:1fr;max-width:280px}
-.archive-top-cards{grid-template-columns:1fr;max-width:280px}
+.archive-featured-grid{grid-template-columns:1fr;max-width:100%}
+.archive-top-cards{grid-template-columns:1fr;max-width:100%}
 .archive-top-meta{flex-direction:column;align-items:flex-start;gap:12px}
 .about-contact-options{flex-direction:column}
 .archive-row-top{gap:8px}.archive-title{font-size:14px}.archive-summary{max-width:100%}
+.archive-row .card-read-link{display:none}
+.archive-row{gap:12px}
+.topic-tile-meta{white-space:normal}
+}
+@media(max-width:380px){
+.metrics-grid{grid-template-columns:1fr}
+.metric-card{border-right:0!important;border-bottom:1px solid var(--line)}
+.metric-card:last-child{border-bottom:0}
+.topic-tile-meta{display:none}
+.card-logo{width:52px;height:52px}
 }   
