@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "4",
     "episodes": "4",
-    "articles": "3376"
+    "articles": "3500"
   },
   "reports": [
     {
@@ -47,8 +47,8 @@
       "topic": "quantum",
       "week": "2026-W49",
       "title": "The Quantum Signal Report · 2026-W49",
-      "date": "2026-12-01",
-      "summary": "This week's quantum intelligence is dominated by Riverlane's massive $140 million Series D funding round at a $1.2 billion valuation, signaling strong institutional confidence in real-time error correction technology with backing from Nvidia and AMD.…",
+      "date": "2026-12-02",
+      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the company at over $1.2 billion with backing from NVIDIA and AMD to scale quantum error correction (QEC).",
       "url": "quantum/reports/2026-W49/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
@@ -97,10 +97,10 @@
     {
       "number": 49,
       "title": "The Quantum Signal Episode · S2026-E4902",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "url": "quantum/podcast/S2026-E4902.mp3",
       "reportUrl": "quantum/reports/2026-W49/index.html",
-      "summary": "This week's quantum intelligence is dominated by Riverlane's massive $140 million Series D funding round at a $1.2 billion valuation, signaling strong institutional confidence in real-time error correction technology with backing from Nvidia and AMD.…",
+      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the company at over $1.2 billion with backing from NVIDIA and AMD to scale quantum error correction (QEC).",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -128,11 +128,11 @@
       "otherPercentage": 10.93
     },
     "quantum": {
-      "articlesCollected": 850,
+      "articlesCollected": 974,
       "sourcesConfigured": 69,
-      "sourcesSuccessful": 64,
-      "healthScore": 60,
-      "otherPercentage": 29.76
+      "sourcesSuccessful": 63,
+      "healthScore": 58,
+      "otherPercentage": 28.34
     }
   },
   "topicFocus": {
