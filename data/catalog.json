@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "4",
     "episodes": "4",
-    "articles": "3232"
+    "articles": "3224"
   },
   "reports": [
     {
@@ -47,8 +47,8 @@
       "topic": "quantum",
       "week": "2026-W49",
       "title": "The Quantum Signal Report · 2026-W49",
-      "date": "2026-12-02",
-      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the company at over $1.2 billion with backing from NVIDIA and AMD to scale quantum error correction (QEC).",
+      "date": "2026-12-03",
+      "summary": "This week is defined by a historic leap in fault tolerance as Quantinuum demonstrates real-time GPU-decoded universal computation on its 98-qubit Helios processor, validated by IBM's recent milestone and Rigetti's high-fidelity results.",
       "url": "quantum/reports/2026-W49/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
@@ -97,10 +97,10 @@
     {
       "number": 49,
       "title": "The Quantum Signal Episode · S2026-E4902",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "url": "quantum/podcast/S2026-E4902.mp3",
       "reportUrl": "quantum/reports/2026-W49/index.html",
-      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, valuing the company at over $1.2 billion with backing from NVIDIA and AMD to scale quantum error correction (QEC).",
+      "summary": "This week is defined by a historic leap in fault tolerance as Quantinuum demonstrates real-time GPU-decoded universal computation on its 98-qubit Helios processor, validated by IBM's recent milestone and Rigetti's high-fidelity results.",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -128,11 +128,11 @@
       "otherPercentage": 11.43
     },
     "quantum": {
-      "articlesCollected": 993,
+      "articlesCollected": 985,
       "sourcesConfigured": 71,
       "sourcesSuccessful": 65,
-      "healthScore": 74,
-      "otherPercentage": 20.04
+      "healthScore": 43,
+      "otherPercentage": 21.02
     }
   },
   "topicFocus": {
