@@ -13,7 +13,7 @@
     "topics": "2",
     "reports": "4",
     "episodes": "4",
-    "articles": "3272"
+    "articles": "3330"
   },
   "reports": [
     {
@@ -48,7 +48,7 @@
       "week": "2026-W49",
       "title": "The Quantum Signal Report · 2026-W49",
       "date": "2026-12-03",
-      "summary": "This week is defined by a historic leap in fault tolerance as Quantinuum demonstrates real-time GPU-decoded universal computation on its 98-qubit Helios processor, validated by IBM's recent milestone and Rigetti's high-fidelity results.",
+      "summary": "The week was defined by a historic convergence of fault-tolerance milestones and critical policy shifts.",
       "url": "quantum/reports/2026-W49/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
@@ -100,7 +100,7 @@
       "date": "2026-12-03",
       "url": "quantum/podcast/S2026-E4902.mp3",
       "reportUrl": "quantum/reports/2026-W49/index.html",
-      "summary": "This week is defined by a historic leap in fault tolerance as Quantinuum demonstrates real-time GPU-decoded universal computation on its 98-qubit Helios processor, validated by IBM's recent milestone and Rigetti's high-fidelity results.",
+      "summary": "The week was defined by a historic convergence of fault-tolerance milestones and critical policy shifts.",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -128,11 +128,11 @@
       "otherPercentage": 11.04
     },
     "quantum": {
-      "articlesCollected": 1052,
+      "articlesCollected": 1110,
       "sourcesConfigured": 78,
       "sourcesSuccessful": 67,
-      "healthScore": 57,
-      "otherPercentage": 14.64
+      "healthScore": 54,
+      "otherPercentage": 15.05
     }
   },
   "topicFocus": {
