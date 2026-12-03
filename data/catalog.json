@@ -9,11 +9,11 @@
     "amazon": "https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work"
   },
   "metrics": {
-    "sources": "197",
+    "sources": "201",
     "topics": "2",
     "reports": "4",
     "episodes": "4",
-    "articles": "3500"
+    "articles": "3232"
   },
   "reports": [
     {
@@ -60,8 +60,8 @@
       "topic": "ai",
       "week": "2026-W49",
       "title": "The AI Infrastructure Signal Report · 2026-W49",
-      "date": "2026-12-02",
-      "summary": "The week was dominated by NVIDIA's aggressive expansion into orbital computing with the Vera Rubin NVL72 platform and SpaceX, alongside a significant shift in analyst sentiment favoring Broadcom over NVIDIA as market leaders.",
+      "date": "2026-12-03",
+      "summary": "NVIDIA dominates the week with the launch of its Vera Rubin NVL72 Space Computing Platform and a record $115.8 billion quarterly revenue, signaling robust demand despite regulatory scrutiny over export controls in China.",
       "url": "ai/reports/2026-W49/index.html",
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E4901_short.mp4",
@@ -109,10 +109,10 @@
     {
       "number": 49,
       "title": "The AI Infrastructure Signal Episode · S2026-E4901",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "url": "ai/podcast/S2026-E4901.mp3",
       "reportUrl": "ai/reports/2026-W49/index.html",
-      "summary": "The week was dominated by NVIDIA's aggressive expansion into orbital computing with the Vera Rubin NVL72 platform and SpaceX, alongside a significant shift in analyst sentiment favoring Broadcom over NVIDIA as market leaders.",
+      "summary": "NVIDIA dominates the week with the launch of its Vera Rubin NVL72 Space Computing Platform and a record $115.8 billion quarterly revenue, signaling robust demand despite regulatory scrutiny over export controls in China.",
       "logo": "assets/images/ai-logo.png",
       "topics": [
         "ai"
@@ -121,18 +121,18 @@
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2526,
-      "sourcesConfigured": 136,
-      "sourcesSuccessful": 133,
-      "healthScore": 74,
-      "otherPercentage": 10.93
+      "articlesCollected": 2239,
+      "sourcesConfigured": 137,
+      "sourcesSuccessful": 131,
+      "healthScore": 77,
+      "otherPercentage": 11.43
     },
     "quantum": {
-      "articlesCollected": 974,
-      "sourcesConfigured": 69,
-      "sourcesSuccessful": 63,
-      "healthScore": 58,
-      "otherPercentage": 28.34
+      "articlesCollected": 993,
+      "sourcesConfigured": 71,
+      "sourcesSuccessful": 65,
+      "healthScore": 74,
+      "otherPercentage": 20.04
     }
   },
   "topicFocus": {
