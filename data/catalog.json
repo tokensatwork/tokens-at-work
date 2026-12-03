@@ -9,11 +9,11 @@
     "amazon": "https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work"
   },
   "metrics": {
-    "sources": "201",
+    "sources": "210",
     "topics": "2",
     "reports": "4",
     "episodes": "4",
-    "articles": "3224"
+    "articles": "3272"
   },
   "reports": [
     {
@@ -61,7 +61,7 @@
       "week": "2026-W49",
       "title": "The AI Infrastructure Signal Report · 2026-W49",
       "date": "2026-12-03",
-      "summary": "NVIDIA dominates the week with the launch of its Vera Rubin NVL72 Space Computing Platform and a record $115.8 billion quarterly revenue, signaling robust demand despite regulatory scrutiny over export controls in China.",
+      "summary": "The week was dominated by heightened regulatory scrutiny on NVIDIA following congressional testimony and a DOJ probe into alleged chip exports, causing its stock to fall over 4% while AMD and Intel shares slid.",
       "url": "ai/reports/2026-W49/index.html",
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E4901_short.mp4",
@@ -112,7 +112,7 @@
       "date": "2026-12-03",
       "url": "ai/podcast/S2026-E4901.mp3",
       "reportUrl": "ai/reports/2026-W49/index.html",
-      "summary": "NVIDIA dominates the week with the launch of its Vera Rubin NVL72 Space Computing Platform and a record $115.8 billion quarterly revenue, signaling robust demand despite regulatory scrutiny over export controls in China.",
+      "summary": "The week was dominated by heightened regulatory scrutiny on NVIDIA following congressional testimony and a DOJ probe into alleged chip exports, causing its stock to fall over 4% while AMD and Intel shares slid.",
       "logo": "assets/images/ai-logo.png",
       "topics": [
         "ai"
@@ -121,18 +121,18 @@
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2239,
+      "articlesCollected": 2220,
       "sourcesConfigured": 137,
-      "sourcesSuccessful": 131,
-      "healthScore": 77,
-      "otherPercentage": 11.43
+      "sourcesSuccessful": 122,
+      "healthScore": 83,
+      "otherPercentage": 11.04
     },
     "quantum": {
-      "articlesCollected": 985,
-      "sourcesConfigured": 71,
-      "sourcesSuccessful": 65,
-      "healthScore": 43,
-      "otherPercentage": 21.02
+      "articlesCollected": 1052,
+      "sourcesConfigured": 78,
+      "sourcesSuccessful": 67,
+      "healthScore": 57,
+      "otherPercentage": 14.64
     }
   },
   "topicFocus": {
