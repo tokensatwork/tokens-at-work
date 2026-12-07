@@ -1,0 +1,200 @@
+{
+  "topics": {
+    "ai": "AI Infrastructure",
+    "quantum": "Quantum Computing"
+  },
+  "platforms": {
+    "rss": "https://media.rss.com/tokens-at-work/feed.xml",
+    "spotify": "https://media.rss.com/tokens-at-work/feed.xml",
+    "amazon": "https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work"
+  },
+  "metrics": {
+    "sources": "210",
+    "topics": "2",
+    "reports": "6",
+    "episodes": "6",
+    "articles": "3466"
+  },
+  "reports": [
+    {
+      "id": "ai-2026-W48",
+      "topic": "ai",
+      "logo": "assets/images/ai-logo.png",
+      "title": "The AI Infrastructure Signal Report · 2026-W48",
+      "week": "2026-W48",
+      "date": "2026-12-06",
+      "summary": "The week was dominated by a sharp divergence in sentiment regarding major AI chip vendors, with NVIDIA and AMD facing significant pressure from global export controls that halted server shipments to Southeast Asia (Thailand, Indonesia) and China.",
+      "url": "ai/reports/2026-W48/index.html",
+      "minutes": 8,
+      "status": "published",
+      "videoUrl": "ai/video/S2026-E4801_short.mp4"
+    },
+    {
+      "id": "quantum-2026-W48",
+      "topic": "quantum",
+      "logo": "assets/images/quantum-logo.png",
+      "title": "The Quantum Signal Report · 2026-W48",
+      "week": "2026-W48",
+      "date": "2026-12-06",
+      "summary": "The week was dominated by a significant shift in hardware validation as scientists announced a new record in quantum error correction, bringing fault-tolerant systems closer to reality.",
+      "url": "quantum/reports/2026-W48/index.html",
+      "minutes": 7,
+      "status": "published",
+      "videoUrl": "quantum/video/S2026-E4802_short.mp4"
+    },
+    {
+      "id": "quantum-2026-W49",
+      "topic": "quantum",
+      "week": "2026-W49",
+      "title": "The Quantum Signal Report · 2026-W49",
+      "date": "2026-12-09",
+      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, backed by Nvidia and AMD, which validates the critical path of quantum error correction R&D.",
+      "url": "quantum/reports/2026-W49/index.html",
+      "logo": "assets/images/quantum-logo.png",
+      "videoUrl": "quantum/video/S2026-E4902_short.mp4",
+      "minutes": 8,
+      "status": "published"
+    },
+    {
+      "id": "ai-2026-W49",
+      "topic": "ai",
+      "week": "2026-W49",
+      "title": "The AI Infrastructure Signal Report · 2026-W49",
+      "date": "2026-12-09",
+      "summary": "The week was dominated by significant volatility in semiconductor equities, with NVIDIA, AMD, Intel, and Broadcom shares tumbling up to 14% amid congressional scrutiny of export controls and Jensen Huang's testimony regarding restricted chip smugglin…",
+      "url": "ai/reports/2026-W49/index.html",
+      "logo": "assets/images/ai-logo.png",
+      "videoUrl": "ai/video/S2026-E4901_short.mp4",
+      "minutes": 8,
+      "status": "published"
+    },
+    {
+      "id": "ai-2026-W50",
+      "topic": "ai",
+      "week": "2026-W50",
+      "title": "The AI Infrastructure Signal Report · 2026-W50",
+      "date": "2026-12-11",
+      "summary": "The week was defined by a sharp divergence in AI chip valuations and strategic consolidation.",
+      "url": "ai/reports/2026-W50/index.html",
+      "logo": "assets/images/ai-logo.png",
+      "videoUrl": "ai/video/S2026-E5001_short.mp4",
+      "minutes": 8,
+      "status": "published"
+    },
+    {
+      "id": "quantum-2026-W50",
+      "topic": "quantum",
+      "week": "2026-W50",
+      "title": "The Quantum Signal Report · 2026-W50",
+      "date": "2026-12-11",
+      "summary": "This week's intelligence is dominated by massive capital influxes into fault-tolerant hardware manufacturing and the maturation of post-quantum cryptography (PQC) roadmaps.",
+      "url": "quantum/reports/2026-W50/index.html",
+      "logo": "assets/images/quantum-logo.png",
+      "videoUrl": "quantum/video/S2026-E5002_short.mp4",
+      "minutes": 8,
+      "status": "published"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 48,
+      "title": "The AI Infrastructure Signal Episode · S2026-E4801",
+      "date": "2026-12-06",
+      "url": "ai/podcast/S2026-E4801.mp3",
+      "topics": [
+        "ai"
+      ],
+      "summary": "The week was dominated by a sharp divergence in sentiment regarding major AI chip vendors, with NVIDIA and AMD facing significant pressure from global export controls that halted server shipments to Southeast Asia (Thailand, Indonesia) and China.",
+      "reportUrl": "ai/reports/2026-W48/index.html",
+      "logo": "assets/images/ai-logo.png"
+    },
+    {
+      "number": 48,
+      "title": "The Quantum Signal Episode · S2026-E4802",
+      "date": "2026-12-06",
+      "url": "quantum/podcast/S2026-E4802.mp3",
+      "topics": [
+        "quantum"
+      ],
+      "summary": "The week was dominated by a significant shift in hardware validation as scientists announced a new record in quantum error correction, bringing fault-tolerant systems closer to reality.",
+      "reportUrl": "quantum/reports/2026-W48/index.html",
+      "logo": "assets/images/quantum-logo.png"
+    },
+    {
+      "number": 49,
+      "title": "The Quantum Signal Episode · S2026-E4902",
+      "date": "2026-12-09",
+      "url": "quantum/podcast/S2026-E4902.mp3",
+      "reportUrl": "quantum/reports/2026-W49/index.html",
+      "summary": "The week was dominated by a massive $140 million Series D funding round for Riverlane, backed by Nvidia and AMD, which validates the critical path of quantum error correction R&D.",
+      "logo": "assets/images/quantum-logo.png",
+      "topics": [
+        "quantum"
+      ]
+    },
+    {
+      "number": 49,
+      "title": "The AI Infrastructure Signal Episode · S2026-E4901",
+      "date": "2026-12-09",
+      "url": "ai/podcast/S2026-E4901.mp3",
+      "reportUrl": "ai/reports/2026-W49/index.html",
+      "summary": "The week was dominated by significant volatility in semiconductor equities, with NVIDIA, AMD, Intel, and Broadcom shares tumbling up to 14% amid congressional scrutiny of export controls and Jensen Huang's testimony regarding restricted chip smugglin…",
+      "logo": "assets/images/ai-logo.png",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "number": 50,
+      "title": "The AI Infrastructure Signal Episode · S2026-E5001",
+      "date": "2026-12-11",
+      "url": "ai/podcast/S2026-E5001.mp3",
+      "reportUrl": "ai/reports/2026-W50/index.html",
+      "summary": "The week was defined by a sharp divergence in AI chip valuations and strategic consolidation.",
+      "logo": "assets/images/ai-logo.png",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "number": 50,
+      "title": "The Quantum Signal Episode · S2026-E5002",
+      "date": "2026-12-11",
+      "url": "quantum/podcast/S2026-E5002.mp3",
+      "reportUrl": "quantum/reports/2026-W50/index.html",
+      "summary": "This week's intelligence is dominated by massive capital influxes into fault-tolerant hardware manufacturing and the maturation of post-quantum cryptography (PQC) roadmaps.",
+      "logo": "assets/images/quantum-logo.png",
+      "topics": [
+        "quantum"
+      ]
+    }
+  ],
+  "reportMetrics": {
+    "ai": {
+      "articlesCollected": 2387,
+      "sourcesConfigured": 137,
+      "sourcesSuccessful": 130,
+      "healthScore": 83,
+      "otherPercentage": 8.88
+    },
+    "quantum": {
+      "articlesCollected": 1079,
+      "sourcesConfigured": 78,
+      "sourcesSuccessful": 69,
+      "healthScore": 62,
+      "otherPercentage": 16.5
+    }
+  },
+  "topicFocus": {
+    "ai": "AI infrastructure, HPC, advanced networking, semiconductors, and quantum computing",
+    "quantum": "quantum computing, quantum hardware, and post-quantum cryptography"
+  },
+  "topicIndex": {
+    "ai": 1,
+    "quantum": 2
+  },
+  "topicReportName": {
+    "ai": "The AI Infrastructure Signal",
+    "quantum": "The Quantum Signal"
+  }
+}

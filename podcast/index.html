@@ -1,0 +1,74 @@
+<!--
+  Version: 1.5 (2026-12-04)
+  Changelog:
+  
+    v1.5  2026-12-04  Updated hero H1 and lede.
+    v1.4  2026-11-29  Added has-player class (hides Listen link,
+                       shows platform links).
+    v1.3  2026-11-29  Added inline audio player per episode row
+                       (data-podcast-player flag).
+    v1.2  2026-11-29  Added generic.png on right side of page-hero
+                       (same 2-column layout as topic pages).
+    v1.1  2026-11-29  Added menu-toggle button (mobile nav).
+    v1.0  2026-11-27  Initial release.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1017">
+  <title>Podcast — Tokens at Work</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark">T.</span><span>tokens <span class="brand-at">at</span> work</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="../ai/index.html">AI Infrastructure</a>
+        <a href="../quantum/index.html">Quantum</a>
+        <a href="../archive/index.html">Archive</a>
+        <a href="index.html">Podcast</a>
+        <a href="../about/index.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero container">
+      <div>
+        <p class="eyebrow">PODCAST</p>
+        <h1>Research-driven podcasts.</h1>
+        <p class="hero-lede">Zero filler ~10 minutes.  Every episode is built from in-depth research across 210+ curated sources — then distilled into a conversation you can actually listen to on the way to work. The audio companion to each written report.</p>
+      </div>
+      <div class="page-hero-visual">
+        <img src="../assets/images/generic.png" alt="Tokens at Work Podcast">
+      </div>
+    </section>
+
+    <section class="section container">
+      <div data-episode-list data-podcast-player class="has-player"><p>Loading episodes…</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="../index.html">TOKENS AT WORK</a>
+      <div class="footer-links">
+        <a href="../about/index.html">About</a>
+        <a href="../archive/index.html">Archive</a>
+        <a href="index.html">Podcast</a>
+        <a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon</a>
+        <a href="https://media.rss.com/tokens-at-work/feed.xml" target="_blank" rel="noopener">RSS</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span data-year>2026</span> TOKENS AT WORK</div>
+  </footer>
+</body>
+</html>   
