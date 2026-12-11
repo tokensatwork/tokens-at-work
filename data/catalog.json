@@ -14,7 +14,7 @@
     "topics": "3",
     "reports": "7",
     "episodes": "7",
-    "articles": "4984"
+    "articles": "5006"
   },
   "reports": [
     {
@@ -88,42 +88,42 @@
       "topic": "ai",
       "week": "2026-W50",
       "title": "The AI Infrastructure Signal Report · 2026-W50",
-      "date": "2026-12-11",
-      "summary": "The week was defined by a sharp divergence in AI chip valuations and strategic consolidation.",
+      "date": "2026-12-12",
+      "summary": "Broadcom dominates the week with a massive 245% year-over-year surge in Q4 AI semiconductor revenue and raised FY2027 guidance to $125 billion, driving its stock higher while NVIDIA faces headwinds from supply chain leaks and geopolitical scrutiny.",
       "url": "ai/reports/2026-W50/index.html",
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E5001_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "m61rgDjHdls",
+      "youtubeLongId": "",
       "youtubePlaylistId": "PLW9QEOuAe8oA",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
-      "youtubeShortId": "ImNFxxXX3uk"
+      "youtubeShortId": ""
     },
     {
       "id": "quantum-2026-W50",
       "topic": "quantum",
       "week": "2026-W50",
       "title": "The Quantum Signal Report · 2026-W50",
-      "date": "2026-12-11",
-      "summary": "This week's intelligence is dominated by massive capital influxes into fault-tolerant hardware manufacturing and the maturation of post-quantum cryptography (PQC) roadmaps.",
+      "date": "2026-12-12",
+      "summary": "This week's dominant theme is the aggressive capital deployment required to reach fault-tolerance, highlighted by Atom Computing raising $355 million at a $5.9 billion valuation and Rigetti securing a UK government contract for a full-stack testbed.",
       "url": "quantum/reports/2026-W50/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E5002_short.mp4",
       "minutes": 8,
       "status": "published",
       "youtubePlaylistId": "PLTBe5XlQu5U4",
-      "youtubeLongId": "PcgMNQk5xHw",
+      "youtubeLongId": "",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
-      "youtubeShortId": "dpbDGQYo8qo"
+      "youtubeShortId": ""
     },
     {
       "id": "sandbox-2026-W50",
       "topic": "sandbox",
       "week": "2026-W50",
       "title": "The Computational Biosystems Signal Report · 2026-W50",
-      "date": "2026-12-11",
-      "summary": "This week is dominated by the release of AlphaFold Kinome, a transformative tool from Google DeepMind that maps cell signaling networks across six species with 150 million predictions, fundamentally shifting how researchers understand kinase-substrat…",
+      "date": "2026-12-12",
+      "summary": "This week's computational biology landscape is dominated by the release of AlphaFold Kinome, a massive expansion of the AlphaFold Database featuring 150 million kinase signaling predictions across six species.",
       "url": "sandbox/reports/2026-W50/index.html",
       "logo": "assets/images/sandbox-logo.png",
       "videoUrl": "sandbox/video/S2026-E5003_short.mp4",
@@ -187,10 +187,10 @@
     {
       "number": 50,
       "title": "The AI Infrastructure Signal Episode · S2026-E5001",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "url": "ai/podcast/S2026-E5001.mp3",
       "reportUrl": "ai/reports/2026-W50/index.html",
-      "summary": "The week was defined by a sharp divergence in AI chip valuations and strategic consolidation.",
+      "summary": "Broadcom dominates the week with a massive 245% year-over-year surge in Q4 AI semiconductor revenue and raised FY2027 guidance to $125 billion, driving its stock higher while NVIDIA faces headwinds from supply chain leaks and geopolitical scrutiny.",
       "logo": "assets/images/ai-logo.png",
       "topics": [
         "ai"
@@ -199,10 +199,10 @@
     {
       "number": 50,
       "title": "The Quantum Signal Episode · S2026-E5002",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "url": "quantum/podcast/S2026-E5002.mp3",
       "reportUrl": "quantum/reports/2026-W50/index.html",
-      "summary": "This week's intelligence is dominated by massive capital influxes into fault-tolerant hardware manufacturing and the maturation of post-quantum cryptography (PQC) roadmaps.",
+      "summary": "This week's dominant theme is the aggressive capital deployment required to reach fault-tolerance, highlighted by Atom Computing raising $355 million at a $5.9 billion valuation and Rigetti securing a UK government contract for a full-stack testbed.",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -211,10 +211,10 @@
     {
       "number": 50,
       "title": "The Computational Biosystems Signal Episode · S2026-E5003",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "url": "sandbox/podcast/S2026-E5003.mp3",
       "reportUrl": "sandbox/reports/2026-W50/index.html",
-      "summary": "This week is dominated by the release of AlphaFold Kinome, a transformative tool from Google DeepMind that maps cell signaling networks across six species with 150 million predictions, fundamentally shifting how researchers understand kinase-substrat…",
+      "summary": "This week's computational biology landscape is dominated by the release of AlphaFold Kinome, a massive expansion of the AlphaFold Database featuring 150 million kinase signaling predictions across six species.",
       "logo": "assets/images/sandbox-logo.png",
       "topics": [
         "sandbox"
@@ -223,25 +223,25 @@
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2403,
+      "articlesCollected": 2425,
       "sourcesConfigured": 137,
-      "sourcesSuccessful": 132,
-      "healthScore": 84,
-      "otherPercentage": 8.74
+      "sourcesSuccessful": 133,
+      "healthScore": 83,
+      "otherPercentage": 9.15
     },
     "quantum": {
-      "articlesCollected": 1079,
+      "articlesCollected": 1083,
       "sourcesConfigured": 78,
-      "sourcesSuccessful": 69,
+      "sourcesSuccessful": 70,
       "healthScore": 62,
-      "otherPercentage": 16.5
+      "otherPercentage": 16.44
     },
     "sandbox": {
-      "articlesCollected": 1502,
+      "articlesCollected": 1498,
       "sourcesConfigured": 39,
-      "sourcesSuccessful": 38,
-      "healthScore": 44,
-      "otherPercentage": 48.2
+      "sourcesSuccessful": 35,
+      "healthScore": 43,
+      "otherPercentage": 48.26
     }
   },
   "topicFocus": {
