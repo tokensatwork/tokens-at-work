@@ -1,7 +1,8 @@
 {
   "topics": {
     "ai": "AI Infrastructure",
-    "quantum": "Quantum Computing"
+    "quantum": "Quantum Computing",
+    "sandbox": "Computational Biosystems"
   },
   "platforms": {
     "rss": "https://media.rss.com/tokens-at-work/feed.xml",
@@ -9,11 +10,11 @@
     "amazon": "https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work"
   },
   "metrics": {
-    "sources": "210",
-    "topics": "2",
-    "reports": "6",
-    "episodes": "6",
-    "articles": "3466"
+    "sources": "245",
+    "topics": "3",
+    "reports": "7",
+    "episodes": "7",
+    "articles": "4984"
   },
   "reports": [
     {
@@ -115,6 +116,23 @@
       "youtubeLongId": "PcgMNQk5xHw",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
       "youtubeShortId": "dpbDGQYo8qo"
+    },
+    {
+      "id": "sandbox-2026-W50",
+      "topic": "sandbox",
+      "week": "2026-W50",
+      "title": "The Computational Biosystems Signal Report · 2026-W50",
+      "date": "2026-12-11",
+      "summary": "This week is dominated by the release of AlphaFold Kinome, a transformative tool from Google DeepMind that maps cell signaling networks across six species with 150 million predictions, fundamentally shifting how researchers understand kinase-substrat…",
+      "url": "sandbox/reports/2026-W50/index.html",
+      "logo": "assets/images/sandbox-logo.png",
+      "videoUrl": "sandbox/video/S2026-E5003_short.mp4",
+      "minutes": 8,
+      "status": "published",
+      "youtubeLongId": "",
+      "youtubeShortId": "",
+      "youtubePlaylistId": "PLCmxDs5sRcjE",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     }
   ],
   "episodes": [
@@ -189,15 +207,27 @@
       "topics": [
         "quantum"
       ]
+    },
+    {
+      "number": 50,
+      "title": "The Computational Biosystems Signal Episode · S2026-E5003",
+      "date": "2026-12-11",
+      "url": "sandbox/podcast/S2026-E5003.mp3",
+      "reportUrl": "sandbox/reports/2026-W50/index.html",
+      "summary": "This week is dominated by the release of AlphaFold Kinome, a transformative tool from Google DeepMind that maps cell signaling networks across six species with 150 million predictions, fundamentally shifting how researchers understand kinase-substrat…",
+      "logo": "assets/images/sandbox-logo.png",
+      "topics": [
+        "sandbox"
+      ]
     }
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2387,
+      "articlesCollected": 2403,
       "sourcesConfigured": 137,
-      "sourcesSuccessful": 130,
-      "healthScore": 83,
-      "otherPercentage": 8.88
+      "sourcesSuccessful": 132,
+      "healthScore": 84,
+      "otherPercentage": 8.74
     },
     "quantum": {
       "articlesCollected": 1079,
@@ -205,18 +235,28 @@
       "sourcesSuccessful": 69,
       "healthScore": 62,
       "otherPercentage": 16.5
+    },
+    "sandbox": {
+      "articlesCollected": 1502,
+      "sourcesConfigured": 39,
+      "sourcesSuccessful": 38,
+      "healthScore": 44,
+      "otherPercentage": 48.2
     }
   },
   "topicFocus": {
     "ai": "AI infrastructure, HPC, advanced networking, semiconductors, and quantum computing",
-    "quantum": "quantum computing, quantum hardware, and post-quantum cryptography"
+    "quantum": "quantum computing, quantum hardware, and post-quantum cryptography",
+    "sandbox": "computational biology, bioinformatics, medical imaging AI, plant phenotyping, deep learning for biosystems, and mathematical modeling"
   },
   "topicIndex": {
     "ai": 1,
-    "quantum": 2
+    "quantum": 2,
+    "sandbox": 3
   },
   "topicReportName": {
     "ai": "The AI Infrastructure Signal",
-    "quantum": "The Quantum Signal"
+    "quantum": "The Quantum Signal",
+    "sandbox": "The Computational Biosystems Signal"
   }
 }

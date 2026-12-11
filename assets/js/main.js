@@ -1,8 +1,11 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.29 (2026-12-11)
+// Version: 2.30 (2026-12-11)
 //
 // Changelog:
+//   v2.30 (2026-12-11)  Fixed sandbox link path: sandbox/index.html →
+//                       ../sandbox/index.html (resolves correctly from
+//                       archive page).
 //   v2.29 (2026-12-11)  Sandbox placeholder: clickable link to sandbox page
 //                       with logo (replaces "+" placeholder).
 //   v2.28 (2026-12-11)  Archive: "Watch ↗" link to long-form YouTube
@@ -211,7 +214,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             <a class="card-read-link" href="${escapeHtml(siteUrl(r.url))}">Read ↗</a>
           </div>`
         ).join('')}
-        <a href="sandbox/index.html" class="featured-card featured-placeholder" style="text-decoration:none">
+        <a href="../sandbox/index.html" class="featured-card featured-placeholder" style="text-decoration:none">
           <img class="card-logo" src="${escapeHtml(siteUrl('assets/images/sandbox-logo.png'))}" alt="Sandbox" width="100" height="100">
           <p class="featured-topic">SANDBOX</p>
           <p class="featured-week mono">UNDER CONSTRUCTION</p>
