@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.28 (2026-12-11)
+// Version: 2.29 (2026-12-11)
 //
 // Changelog:
+//   v2.29 (2026-12-11)  Sandbox placeholder: clickable link to sandbox page
+//                       with logo (replaces "+" placeholder).
 //   v2.28 (2026-12-11)  Archive: "Watch ↗" link to long-form YouTube
 //                       (from catalog youtubeLongId).
 //   v2.27 (2026-12-11)  Report card/row: "Watch ↗" link to long-form
@@ -209,12 +211,12 @@ document.addEventListener('DOMContentLoaded', async () => {
             <a class="card-read-link" href="${escapeHtml(siteUrl(r.url))}">Read ↗</a>
           </div>`
         ).join('')}
-        <div class="featured-card featured-placeholder">
-          <div class="placeholder-logo" aria-hidden="true">+</div>
+        <a href="sandbox/index.html" class="featured-card featured-placeholder" style="text-decoration:none">
+          <img class="card-logo" src="${escapeHtml(siteUrl('assets/images/sandbox-logo.png'))}" alt="Sandbox" width="100" height="100">
           <p class="featured-topic">SANDBOX</p>
-          <p class="featured-week mono">COMING SOON</p>
-          <p class="featured-coming">Coming Soon…</p>
-        </div></div>`
+          <p class="featured-week mono">UNDER CONSTRUCTION</p>
+          <p class="featured-coming">Testing ideas &amp; future directions…</p>
+        </a></div>`
       : '<p class="empty-state">No reports published yet.</p>';
   });
 
