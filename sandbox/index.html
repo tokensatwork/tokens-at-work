@@ -1,7 +1,8 @@
 <!--
-  Version: 1.0 (2026-12-11)
+  Version: 1.1 (2026-12-11)
   Changelog:
-    v1.0  2026-12-11  Initial release. Sandbox / under-construction page.
+    v1.1  2026-12-11  Converted to topic template (catalog-driven).
+    v1.0  2026-12-11  Initial release. Static sandbox page.
 -->
 <!doctype html>
 <html lang="en">
@@ -10,7 +11,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Sandbox — testing ideas, future directions, and experiments for Tokens at Work.">
   <meta name="theme-color" content="#0b1017">
-  <title>Sandbox — Tokens at Work</title>
+  <title>Topic — Tokens at Work</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script src="../assets/js/main.js" defer></script>
 </head>
@@ -34,34 +35,30 @@
   <main id="main">
     <section class="page-hero container">
       <div>
-        <p class="section-kicker">COVERAGE AREA / 03</p>
-        <h1>Sandbox</h1>
-        <p class="hero-lede">Under construction. This is where we test new ideas, experiment with formats, and explore future directions for Tokens at Work. Nothing here is production — expect rough edges, half-finished concepts, and the occasional wild idea.</p>
-        <div class="report-metrics">
-          <div class="report-metric"><strong>—</strong><span>STATUS</span></div>
-        </div>
+        <p class="section-kicker" data-topic-kicker></p>
+        <h1 data-topic-name></h1>
+        <p class="hero-lede" data-topic-tagline></p>
+        <div data-report-metrics></div>
       </div>
       <div class="page-hero-visual">
-        <img src="../assets/images/sandbox-logo.png" alt="Sandbox">
+        <img data-topic-logo src="../assets/images/sandbox-logo.png" alt="">
       </div>
     </section>
 
     <section class="section section-border">
       <div class="container">
         <div class="section-heading">
-          <h2>Experiments</h2>
+          <h2>Reports</h2>
         </div>
-        <p class="empty-state" style="margin-top:1rem">No experiments published yet. Check back soon.</p>
+        <div data-topic-reports><p>Loading reports…</p></div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>What's coming</h2>
-        <div class="about-intro" style="margin-top:1rem">
-          <p style="color:var(--muted);line-height:1.8">This space is for testing new report formats, exploring emerging topics before they earn a full coverage area, and prototyping tools that might one day become part of the main pipeline. If something here looks interesting, reach out — feedback shapes what stays and what gets scrapped.</p>
-        </div>
-      </div>
+    <section class="section container has-player" id="podcast">
+      <div class="section-kicker">LATEST PODCAST BRIEFING</div>
+      <div data-topic-episode><p>Loading latest episode…</p></div>
+      <div data-topic-audio></div>
+      <a class="text-link" href="../podcast/index.html">All episodes →</a>
     </section>
   </main>
 
