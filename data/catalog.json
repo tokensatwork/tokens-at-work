@@ -27,7 +27,10 @@
       "url": "ai/reports/2026-W48/index.html",
       "minutes": 8,
       "status": "published",
-      "videoUrl": "ai/video/S2026-E4801_short.mp4"
+      "videoUrl": "ai/video/S2026-E4801_short.mp4",
+      "youtubeLongId": "DYoo4LkhIeU",
+      "youtubePlaylistId": "PLW9QEOuAe8oA",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     },
     {
       "id": "quantum-2026-W48",
@@ -40,7 +43,10 @@
       "url": "quantum/reports/2026-W48/index.html",
       "minutes": 7,
       "status": "published",
-      "videoUrl": "quantum/video/S2026-E4802_short.mp4"
+      "videoUrl": "quantum/video/S2026-E4802_short.mp4",
+      "youtubePlaylistId": "PLTBe5XlQu5U4",
+      "youtubeLongId": "rxQr1a_rzvQ",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     },
     {
       "id": "quantum-2026-W49",
@@ -53,7 +59,11 @@
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
       "minutes": 8,
-      "status": "published"
+      "status": "published",
+      "youtubePlaylistId": "PLTBe5XlQu5U4",
+      "youtubeLongId": "fUUsgWjMfe0",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
+      "youtubeShortId": "ZQg47wDg8b0"
     },
     {
       "id": "ai-2026-W49",
@@ -66,7 +76,11 @@
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E4901_short.mp4",
       "minutes": 8,
-      "status": "published"
+      "status": "published",
+      "youtubeLongId": "Tee0OiRg5iY",
+      "youtubePlaylistId": "PLW9QEOuAe8oA",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
+      "youtubeShortId": "fKk3uqIShic"
     },
     {
       "id": "ai-2026-W50",
@@ -79,7 +93,11 @@
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E5001_short.mp4",
       "minutes": 8,
-      "status": "published"
+      "status": "published",
+      "youtubeLongId": "m61rgDjHdls",
+      "youtubePlaylistId": "PLW9QEOuAe8oA",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
+      "youtubeShortId": "ImNFxxXX3uk"
     },
     {
       "id": "quantum-2026-W50",
@@ -92,7 +110,11 @@
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E5002_short.mp4",
       "minutes": 8,
-      "status": "published"
+      "status": "published",
+      "youtubePlaylistId": "PLTBe5XlQu5U4",
+      "youtubeLongId": "PcgMNQk5xHw",
+      "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
+      "youtubeShortId": "dpbDGQYo8qo"
     }
   ],
   "episodes": [

@@ -1,8 +1,11 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.26 (2026-12-06)
+// Version: 2.27 (2026-12-11)
 //
 // Changelog:
+//   v2.27 (2026-12-11)  Report card/row: "Watch ↗" link to long-form
+//                       YouTube video (from catalog youtubeLongId).
+//                       reportRow: wrapped links in .row-links for stacking.
 //   v2.26 (2026-12-06)  Report row: logo wraps in card-logo-link with
 //                       ▶ SHORT badge (matches podcast area).
 //   v2.25 (2026-12-06)  Report row: "Watch short ▶" link (video cross-ref).
@@ -24,6 +27,7 @@
 //   Required: topics, reports[], episodes[], metrics{}
 //   Optional: topicFocus{}, topicIndex{}, reportMetrics{}
 //   Report optional: videoUrl (path to short-form MP4, relative to site root)
+//   Report optional: youtubeLongId (YouTube video ID for long-form)
 //   Episode optional: reportUrl (cross-references report.videoUrl)
 // =============================================================================
 
@@ -109,14 +113,20 @@ document.addEventListener('DOMContentLoaded', async () => {
           return `<a href="${escapeHtml(siteUrl(href))}" class="card-read-link">Listen here ▶</a>`;
         })()
       : '';
-    return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-read-link">Read report →</a>${listenLink}</div></article>`;
+    const watchLink = report.youtubeLongId
+      ? `<a href="https://www.youtube.com/watch?v=${escapeHtml(report.youtubeLongId)}" target="_blank" rel="noopener" class="card-read-link">Watch ↗</a>`
+      : '';
+    return `<article class="report-card">${logo}<div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span><span class="mono">${escapeHtml(report.week)}</span></div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p><div class="card-footer"><span>${report.minutes ? `${escapeHtml(report.minutes)} MIN READ · ` : ''}WEEKLY INTELLIGENCE</span><a href="${escapeHtml(siteUrl(report.url))}" class="card-read-link">Read report →</a>${listenLink}${watchLink}</div></article>`;
   };
 
   const reportRow = (report) => {
     const logo = report.videoUrl
       ? `<a href="${escapeHtml(siteUrl(report.videoUrl))}" target="_blank" rel="noopener" class="card-logo-link" aria-label="Watch short video">${logoImg(report.logo)}<span class="video-badge">▶ SHORT</span></a>`
       : logoImg(report.logo);
-    return `<article class="episode-row">${logo}<span class="mono">${escapeHtml(report.week)}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span>${report.minutes ? `<span class="mono">${escapeHtml(report.minutes)} MIN READ</span>` : ''}</div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p></div><a class="text-link" href="${escapeHtml(siteUrl(report.url))}">Read ↗</a></article>`;
+    const watchLink = report.youtubeLongId
+      ? `<a href="https://www.youtube.com/watch?v=${escapeHtml(report.youtubeLongId)}" target="_blank" rel="noopener" class="card-read-link">Watch ↗</a>`
+      : '';
+    return `<article class="episode-row">${logo}<span class="mono">${escapeHtml(report.week)}</span><div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(report.topic)}">${escapeHtml(topicName(report.topic).toUpperCase())}</span>${report.minutes ? `<span class="mono">${escapeHtml(report.minutes)} MIN READ</span>` : ''}</div><h3><a href="${escapeHtml(siteUrl(report.url))}" class="card-title-link">${escapeHtml(report.title)}</a></h3><p>${escapeHtml(report.summary || '')}</p></div><div class="row-links"><a class="text-link" href="${escapeHtml(siteUrl(report.url))}">Read ↗</a>${watchLink}</div></article>`;
   };
 
   const episodeCard = (ep) => {
