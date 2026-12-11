@@ -1,8 +1,12 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.30 (2026-12-11)
+// Version: 2.31 (2026-12-16)
 //
 // Changelog:
+//   v2.31 (2026-12-16)  episodeCard: added "Watch ↗" link to long-form
+//                       YouTube video (from matched report's youtubeLongId).
+//                       Wrapped action links in .row-links for consistent
+//                       stacking (matches reportRow layout).
 //   v2.30 (2026-12-11)  Fixed sandbox link path: sandbox/index.html →
 //                       ../sandbox/index.html (resolves correctly from
 //                       archive page).
@@ -143,7 +147,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     const logo = matchReport && matchReport.videoUrl
       ? `<a href="${escapeHtml(siteUrl(matchReport.videoUrl))}" target="_blank" rel="noopener" class="card-logo-link" aria-label="Watch short video">${logoImg(ep.logo)}<span class="video-badge">▶ SHORT</span></a>`
       : logoImg(ep.logo);
-    return `<article class="episode-row">${logo}<div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div>${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen here ↗</a>` : ''}</article>`;
+    const watchLink = matchReport && matchReport.youtubeLongId
+      ? `<a href="https://www.youtube.com/watch?v=${escapeHtml(matchReport.youtubeLongId)}" target="_blank" rel="noopener" class="text-link">Watch ↗</a>`
+      : '';
+    return `<article class="episode-row">${logo}<div class="episode-content"><div class="card-topline"><span class="topic-tag ${tagClass(topic)}">${escapeHtml(topicName(topic).toUpperCase())}</span></div><h3><a href="${escapeHtml(siteUrl(ep.reportUrl ? ep.reportUrl : ep.url))}" class="card-title-link">${escapeHtml(ep.title)}</a></h3><p>${escapeHtml(ep.summary || '')}</p></div><div class="row-links">${ep.url ? `<a class="text-link" href="${escapeHtml(siteUrl(listenHref))}">Listen here ↗</a>` : ''}${watchLink}</div></article>`;
   };
 
   const platformLinks = () => `<div class="episode-platforms"><a href="https://open.spotify.com/show/3bOcmE7u4HKrQO4NXwn1r5" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.amazon.com/podcasts/a71db7b2-f0c7-4c31-a400-b7e5cb474611/tokens-at-work" target="_blank" rel="noopener">Amazon ↗</a></div>`;
