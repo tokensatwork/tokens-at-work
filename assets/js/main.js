@@ -1,8 +1,10 @@
 // =============================================================================
 // Tokens at Work — Site Scripts
-// Version: 2.27 (2026-12-11)
+// Version: 2.28 (2026-12-11)
 //
 // Changelog:
+//   v2.28 (2026-12-11)  Archive: "Watch ↗" link to long-form YouTube
+//                       (from catalog youtubeLongId).
 //   v2.27 (2026-12-11)  Report card/row: "Watch ↗" link to long-form
 //                       YouTube video (from catalog youtubeLongId).
 //                       reportRow: wrapped links in .row-links for stacking.
@@ -251,7 +253,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     </span>
                     ${r.summary ? `<p class="archive-summary">${escapeHtml(r.summary)}</p>` : ''}
                   </div>
-                  <a class="card-read-link" href="${escapeHtml(siteUrl(r.url))}">Read report →</a>
+                  <div class="row-links"><a class="card-read-link" href="${escapeHtml(siteUrl(r.url))}">Read report →</a>${r.youtubeLongId ? `<a href="https://www.youtube.com/watch?v=${escapeHtml(r.youtubeLongId)}" target="_blank" rel="noopener" class="card-read-link">Watch ↗</a>` : ''}</div>
                 </div>
               </div>`
             ).join('')}</div>`
