@@ -14,7 +14,7 @@
     "topics": "3",
     "reports": "10",
     "episodes": "10",
-    "articles": "4371"
+    "articles": "4433"
   },
   "reports": [
     {
@@ -56,83 +56,83 @@
       "topic": "quantum",
       "week": "2026-W49",
       "title": "The Quantum Signal Report · 2026-W49",
-      "date": "2026-12-16",
-      "summary": "This week was defined by two interlocking forces: the NSA's directive urging immediate post-quantum cryptography migration for National Security Systems, and a cascading round of quantum-sector equity rallies triggered by that directive alongside Ant…",
+      "date": "2026-12-19",
+      "summary": "The dominant story this week is the convergence of post-quantum cryptography urgency and quantum computing investment.",
       "url": "quantum/reports/2026-W49/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E4902_short.mp4",
       "minutes": 8,
       "status": "published",
       "youtubePlaylistId": "PLTBe5XlQu5U4",
-      "youtubeLongId": "jmuEW727PRk",
+      "youtubeLongId": "",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
-      "youtubeShortId": "SyhSaVnKjKQ"
+      "youtubeShortId": ""
     },
     {
       "id": "ai-2026-W49",
       "topic": "ai",
       "week": "2026-W49",
       "title": "The AI Infrastructure Signal Report · 2026-W49",
-      "date": "2026-12-16",
-      "summary": "NVIDIA dominated a turbulent week on multiple fronts: Vera Rubin NVL72 hit general availability on AWS, a space computing platform was unveiled with SpaceX, and CEO Jensen Huang faced congressional scrutiny over export control compliance—triggering a…",
+      "date": "2026-12-19",
+      "summary": "Congressional scrutiny of AI chip exports dominated the week as Jensen Huang faced closed-door testimony on export control compliance, triggering a selloff that dragged NVIDIA, AMD, Intel, and Broadcom shares down as much as 14% on December 3.",
       "url": "ai/reports/2026-W49/index.html",
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E4901_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "1MRfqN3QXvU",
+      "youtubeLongId": "",
       "youtubePlaylistId": "PLW9QEOuAe8oA",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
-      "youtubeShortId": "aW7u63LriF0"
+      "youtubeShortId": ""
     },
     {
       "id": "ai-2026-W50",
       "topic": "ai",
       "week": "2026-W50",
       "title": "The AI Infrastructure Signal Report · 2026-W50",
-      "date": "2026-12-16",
-      "summary": "NVIDIA dominated the week across three fronts: the Vera Rubin NVL72 platform produced its first public performance benchmarks (8× GB300 throughput for Kimi K3.1 Pro inference, 4× pretraining speedup from Meta's TorchTitan), the company's orbital data…",
+      "date": "2026-12-19",
+      "summary": "The dominant theme this week is AI-RAN convergence: Nokia, NVIDIA, SK Telecom, KT, Ericsson, and Ooredoo all announced or advanced AI-RAN deployments spanning live commercial 5G networks, digital twin experimentation, and a government-backed research…",
       "url": "ai/reports/2026-W50/index.html",
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E5001_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "ExLv2_7VpiY",
+      "youtubeLongId": "",
       "youtubePlaylistId": "PLW9QEOuAe8oA",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
-      "youtubeShortId": "wAF4YvswMyM"
+      "youtubeShortId": ""
     },
     {
       "id": "quantum-2026-W50",
       "topic": "quantum",
       "week": "2026-W50",
       "title": "The Quantum Signal Report · 2026-W50",
-      "date": "2026-12-16",
-      "summary": "Three themes dominated the week. First, a wave of funding activity validated the fault-tolerant quantum computing thesis: Atom Computing raised $355 million in a Series D at a ~$5.9–6 billion valuation, IQM raised €82.5 million in its first public of…",
+      "date": "2026-12-19",
+      "summary": "This week's quantum sector was defined by three converging forces: a wave of capital raises and government contract awards, a broadening of post-quantum cryptography adoption across global financial regulators, and continued advances in error-correct…",
       "url": "quantum/reports/2026-W50/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E5002_short.mp4",
       "minutes": 8,
       "status": "published",
       "youtubePlaylistId": "PLTBe5XlQu5U4",
-      "youtubeLongId": "eR601FjXlek",
+      "youtubeLongId": "",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE",
-      "youtubeShortId": "URQ7xhd5tmI"
+      "youtubeShortId": ""
     },
     {
       "id": "sandbox-2026-W50",
       "topic": "sandbox",
       "week": "2026-W50",
       "title": "The Computational Biosystems Signal Report · 2026-W50",
-      "date": "2026-12-16",
-      "summary": "The dominant story this week is Google DeepMind's release of AlphaFold Kinome, a dataset of approximately 150 million kinase–substrate interaction predictions across six species, now integrated into the AlphaFold Database and representing the largest…",
+      "date": "2026-12-19",
+      "summary": "The dominant story this week is Google DeepMind's release of AlphaFold Kinome, generating approximately 150–154 million kinase–substrate predictions across six species and integrating them into the AlphaFold Database.",
       "url": "sandbox/reports/2026-W50/index.html",
       "logo": "assets/images/sandbox-logo.png",
       "videoUrl": "sandbox/video/S2026-E5003_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "oOY24zz1zXo",
-      "youtubeShortId": "1k9QwUz-y54",
+      "youtubeLongId": "",
+      "youtubeShortId": "",
       "youtubePlaylistId": "PLCmxDs5sRcjE",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     },
@@ -142,14 +142,14 @@
       "week": "2026-W51",
       "title": "The AI Infrastructure Signal Report · 2026-W51",
       "date": "2026-12-16",
-      "summary": "Three dominant themes shaped this week. First, NVIDIA paused some China-bound AI chip shipments permitted under existing U.S.",
+      "summary": "Three forces dominated this week: escalating US-China AI chip tensions, accelerating private-market AI infrastructure funding, and the emergence of domestic Chinese accelerator alternatives filling the NVIDIA vacuum.",
       "url": "ai/reports/2026-W51/index.html",
       "logo": "assets/images/ai-logo.png",
       "videoUrl": "ai/video/S2026-E5101_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "RK73joGz7N0",
-      "youtubeShortId": "51UjCw3fJX4",
+      "youtubeLongId": "",
+      "youtubeShortId": "",
       "youtubePlaylistId": "PLW9QEOuAe8oA",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     },
@@ -159,14 +159,14 @@
       "week": "2026-W51",
       "title": "The Quantum Signal Report · 2026-W51",
       "date": "2026-12-16",
-      "summary": "Government funding dominated the quantum landscape this week, with the UK's ProQure program selecting both Rigetti and IQM for Phase 1 of a GBP 14 million consortium, while Tennessee committed $43 million through its QUBIT program for statewide quant…",
+      "summary": "The dominant theme this week is commercial traction: D-Wave announced a $15 million purchase agreement for a gate-model quantum computer from QuantumCT while simultaneously pursuing the acquisition of defense contractor Davidson Technologies to expan…",
       "url": "quantum/reports/2026-W51/index.html",
       "logo": "assets/images/quantum-logo.png",
       "videoUrl": "quantum/video/S2026-E5102_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "cJio6ysyK6o",
-      "youtubeShortId": "By015d4Nvo8",
+      "youtubeLongId": "",
+      "youtubeShortId": "",
       "youtubePlaylistId": "PLTBe5XlQu5U4",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     },
@@ -176,14 +176,14 @@
       "week": "2026-W51",
       "title": "The Computational Biosystems Signal Report · 2026-W51",
       "date": "2026-12-16",
-      "summary": "The dominant theme this week is Google DeepMind's AlphaFold Kinome release, which maps ~150 million kinase-substrate predictions across six species using 3D structural information — a landmark extension from static structure prediction to functional …",
+      "summary": "The dominant theme this week is Google/DeepMind's compound announcement around Gemini 4 accelerating scientific discovery, most notably boosting AlphaFold accuracy on CASP17 targets and releasing an AlphaFold Kinome database containing 154.7 million …",
       "url": "sandbox/reports/2026-W51/index.html",
       "logo": "assets/images/sandbox-logo.png",
       "videoUrl": "sandbox/video/S2026-E5103_short.mp4",
       "minutes": 8,
       "status": "published",
-      "youtubeLongId": "VNTlUrgE83I",
-      "youtubeShortId": "nXbFysMFWnw",
+      "youtubeLongId": "",
+      "youtubeShortId": "",
       "youtubePlaylistId": "PLCmxDs5sRcjE",
       "youtubeShortsPlaylistId": "PLQE-E9NjyOhE"
     }
@@ -216,10 +216,10 @@
     {
       "number": 49,
       "title": "The Quantum Signal Episode · S2026-E4902",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "url": "quantum/podcast/S2026-E4902.mp3",
       "reportUrl": "quantum/reports/2026-W49/index.html",
-      "summary": "This week was defined by two interlocking forces: the NSA's directive urging immediate post-quantum cryptography migration for National Security Systems, and a cascading round of quantum-sector equity rallies triggered by that directive alongside Ant…",
+      "summary": "The dominant story this week is the convergence of post-quantum cryptography urgency and quantum computing investment.",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -228,10 +228,10 @@
     {
       "number": 49,
       "title": "The AI Infrastructure Signal Episode · S2026-E4901",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "url": "ai/podcast/S2026-E4901.mp3",
       "reportUrl": "ai/reports/2026-W49/index.html",
-      "summary": "NVIDIA dominated a turbulent week on multiple fronts: Vera Rubin NVL72 hit general availability on AWS, a space computing platform was unveiled with SpaceX, and CEO Jensen Huang faced congressional scrutiny over export control compliance—triggering a…",
+      "summary": "Congressional scrutiny of AI chip exports dominated the week as Jensen Huang faced closed-door testimony on export control compliance, triggering a selloff that dragged NVIDIA, AMD, Intel, and Broadcom shares down as much as 14% on December 3.",
       "logo": "assets/images/ai-logo.png",
       "topics": [
         "ai"
@@ -240,10 +240,10 @@
     {
       "number": 50,
       "title": "The AI Infrastructure Signal Episode · S2026-E5001",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "url": "ai/podcast/S2026-E5001.mp3",
       "reportUrl": "ai/reports/2026-W50/index.html",
-      "summary": "NVIDIA dominated the week across three fronts: the Vera Rubin NVL72 platform produced its first public performance benchmarks (8× GB300 throughput for Kimi K3.1 Pro inference, 4× pretraining speedup from Meta's TorchTitan), the company's orbital data…",
+      "summary": "The dominant theme this week is AI-RAN convergence: Nokia, NVIDIA, SK Telecom, KT, Ericsson, and Ooredoo all announced or advanced AI-RAN deployments spanning live commercial 5G networks, digital twin experimentation, and a government-backed research…",
       "logo": "assets/images/ai-logo.png",
       "topics": [
         "ai"
@@ -252,10 +252,10 @@
     {
       "number": 50,
       "title": "The Quantum Signal Episode · S2026-E5002",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "url": "quantum/podcast/S2026-E5002.mp3",
       "reportUrl": "quantum/reports/2026-W50/index.html",
-      "summary": "Three themes dominated the week. First, a wave of funding activity validated the fault-tolerant quantum computing thesis: Atom Computing raised $355 million in a Series D at a ~$5.9–6 billion valuation, IQM raised €82.5 million in its first public of…",
+      "summary": "This week's quantum sector was defined by three converging forces: a wave of capital raises and government contract awards, a broadening of post-quantum cryptography adoption across global financial regulators, and continued advances in error-correct…",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -264,10 +264,10 @@
     {
       "number": 50,
       "title": "The Computational Biosystems Signal Episode · S2026-E5003",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "url": "sandbox/podcast/S2026-E5003.mp3",
       "reportUrl": "sandbox/reports/2026-W50/index.html",
-      "summary": "The dominant story this week is Google DeepMind's release of AlphaFold Kinome, a dataset of approximately 150 million kinase–substrate interaction predictions across six species, now integrated into the AlphaFold Database and representing the largest…",
+      "summary": "The dominant story this week is Google DeepMind's release of AlphaFold Kinome, generating approximately 150–154 million kinase–substrate predictions across six species and integrating them into the AlphaFold Database.",
       "logo": "assets/images/sandbox-logo.png",
       "topics": [
         "sandbox"
@@ -279,7 +279,7 @@
       "date": "2026-12-16",
       "url": "ai/podcast/S2026-E5101.mp3",
       "reportUrl": "ai/reports/2026-W51/index.html",
-      "summary": "Three dominant themes shaped this week. First, NVIDIA paused some China-bound AI chip shipments permitted under existing U.S.",
+      "summary": "Three forces dominated this week: escalating US-China AI chip tensions, accelerating private-market AI infrastructure funding, and the emergence of domestic Chinese accelerator alternatives filling the NVIDIA vacuum.",
       "logo": "assets/images/ai-logo.png",
       "topics": [
         "ai"
@@ -291,7 +291,7 @@
       "date": "2026-12-16",
       "url": "quantum/podcast/S2026-E5102.mp3",
       "reportUrl": "quantum/reports/2026-W51/index.html",
-      "summary": "Government funding dominated the quantum landscape this week, with the UK's ProQure program selecting both Rigetti and IQM for Phase 1 of a GBP 14 million consortium, while Tennessee committed $43 million through its QUBIT program for statewide quant…",
+      "summary": "The dominant theme this week is commercial traction: D-Wave announced a $15 million purchase agreement for a gate-model quantum computer from QuantumCT while simultaneously pursuing the acquisition of defense contractor Davidson Technologies to expan…",
       "logo": "assets/images/quantum-logo.png",
       "topics": [
         "quantum"
@@ -303,7 +303,7 @@
       "date": "2026-12-16",
       "url": "sandbox/podcast/S2026-E5103.mp3",
       "reportUrl": "sandbox/reports/2026-W51/index.html",
-      "summary": "The dominant theme this week is Google DeepMind's AlphaFold Kinome release, which maps ~150 million kinase-substrate predictions across six species using 3D structural information — a landmark extension from static structure prediction to functional …",
+      "summary": "The dominant theme this week is Google/DeepMind's compound announcement around Gemini 4 accelerating scientific discovery, most notably boosting AlphaFold accuracy on CASP17 targets and releasing an AlphaFold Kinome database containing 154.7 million …",
       "logo": "assets/images/sandbox-logo.png",
       "topics": [
         "sandbox"
@@ -312,25 +312,25 @@
   ],
   "reportMetrics": {
     "ai": {
-      "articlesCollected": 2492,
+      "articlesCollected": 2554,
       "sourcesConfigured": 137,
-      "sourcesSuccessful": 125,
-      "healthScore": 84,
-      "otherPercentage": 9.07
+      "sourcesSuccessful": 129,
+      "healthScore": 85,
+      "otherPercentage": 8.93
     },
     "quantum": {
-      "articlesCollected": 1038,
+      "articlesCollected": 1029,
       "sourcesConfigured": 78,
-      "sourcesSuccessful": 74,
-      "healthScore": 63,
-      "otherPercentage": 14.74
+      "sourcesSuccessful": 69,
+      "healthScore": 65,
+      "otherPercentage": 13.99
     },
     "sandbox": {
-      "articlesCollected": 841,
+      "articlesCollected": 850,
       "sourcesConfigured": 39,
       "sourcesSuccessful": 35,
-      "healthScore": 38,
-      "otherPercentage": 55.89
+      "healthScore": 39,
+      "otherPercentage": 56.94
     }
   },
   "topicFocus": {
